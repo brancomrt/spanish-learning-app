@@ -3,197 +3,207 @@ package com.spanishlearning.app.domain.lesson
 import com.spanishlearning.app.domain.model.QuestionType
 
 /**
- * Conteúdo de uma MiniLesson gramatical para um tipo de pergunta específico em Espanhol de TI.
+ * Conteúdo de uma MiniLesson gramatical para um tipo de pergunta específico em espanhol.
  *
- * Cobre todos os 13 QuestionTypes com foco na comunicação técnica profissional na América Latina.
+ * Requisito 15.9: definido inteiramente em código Kotlin.
+ * Requisito 15.10: cobre todos os 13 QuestionTypes suportados.
+ * Requisito 15.11: explicações em português; fórmulas e exemplos em espanhol.
  */
 sealed class LessonContent(
     val questionType: QuestionType,
     val titlePt: String,
     val ruleExplanationPt: String,
     val structuralFormula: String,
-    val examples: List<String>
+    val examples: List<String>,
+    val britishVsAmerican: String? = null
 ) {
-    // ---- Wh-questions ----
+    // ---- Interrogativas ----
 
     object WhatLesson : LessonContent(
         questionType = QuestionType.WH_WHAT,
         titlePt = "Perguntas com QUÉ",
-        ruleExplanationPt = "Usamos 'Qué' para perguntar sobre coisas, especificações ou ações em geral. " +
-            "Em espanhol, o verbo conjugado vem logo em seguida da partícula interrogativa. " +
-            "A palavra 'qué' leva acento quando é interrogativa.",
-        structuralFormula = "¿Qué + verbo + (sujeito) + complemento?",
+        ruleExplanationPt = "Usamos '¿Qué...?' para perguntar sobre coisas, definições ou ações em geral. " +
+            "Em espanhol, não existe verbo auxiliar como 'do/does' — o verbo principal é conjugado diretamente. " +
+            "Lembre-se de usar sempre '¿' no início e '?' no fim.",
+        structuralFormula = "¿Qué + verbo conjugado + (complemento)?",
         examples = listOf(
-            "¿Qué especificaciones tiene tu computadora?",
-            "¿Qué hiciste en la daily de hoy?"
-        )
+            "¿Qué haces en tu tiempo libre?",
+            "¿Qué es esto?"
+        ),
+        britishVsAmerican = """
+            🇪🇸 "Qué" pergunta sobre objetos/definições: "¿Qué es esto?"
+            🇲🇽 Em muitas regiões da América Latina também se ouve "¿Qué pasa?" no dia a dia.
+            
+            Atenção: para perguntar o nome, o natural em espanhol é "¿Cómo te llamas?" ou "¿Cuál es tu nombre?".
+        """.trimIndent()
     )
 
     object WhereLesson : LessonContent(
         questionType = QuestionType.WH_WHERE,
         titlePt = "Perguntas com DÓNDE",
-        ruleExplanationPt = "Usamos 'Dónde' ou 'Adónde' para perguntar sobre lugar, repositório, branch ou servidores. " +
-            "Leva acento na função interrogativa.",
-        structuralFormula = "¿Dónde + verbo + (sujeito) + complemento?",
+        ruleExplanationPt = "Usamos '¿Dónde...?' para perguntar sobre lugar ou localização (sempre com acento em perguntas). " +
+            "Para direção/destino, podemos usar '¿Adónde...?'. " +
+            "Funciona igualmente no presente, passado e futuro.",
+        structuralFormula = "¿(Preposición) + dónde + verbo conjugado + (sujeto)?",
         examples = listOf(
-            "¿Dónde está el ticket en el tablero?",
-            "¿Dónde está el cuello de botella?"
+            "¿Dónde vives?",
+            "¿Dónde está la estación más cercana?"
         )
     )
 
     object WhenLesson : LessonContent(
         questionType = QuestionType.WH_WHEN,
         titlePt = "Perguntas com CUÁNDO",
-        ruleExplanationPt = "Usamos 'Cuándo' ou 'A qué hora' para perguntar sobre tempo, prazos de sprint ou momentos de deploy. " +
-            "Combina-se com verbos no presente, pretérito ou futuro.",
-        structuralFormula = "¿Cuándo + verbo + complemento? / ¿A qué hora + verbo?",
+        ruleExplanationPt = "Usamos '¿Cuándo...?' para perguntar sobre tempo, data ou momento. " +
+            "Em perguntas diretas ou indiretas, 'cuándo' sempre leva acento gráfico. " +
+            "O verbo vem logo após a palavra interrogativa.",
+        structuralFormula = "¿Cuándo + verbo conjugado + (sujeto) + (complemento)?",
         examples = listOf(
-            "¿Cuándo haremos el despliegue a producción?",
-            "¿A qué hora comienza la reunión diaria?"
+            "¿Cuándo empieza la clase?",
+            "¿Cuándo naciste?"
         )
     )
 
     object WhoLesson : LessonContent(
         questionType = QuestionType.WH_WHO,
-        titlePt = "Perguntas com QUIÉN / QUIÉNES",
-        ruleExplanationPt = "Usamos 'Quién' (singular) ou 'Quiénes' (plural) para identificar responsáveis por tarefas, PRs ou incidentes. " +
-            "Concorda em número com o sujeito da oração.",
-        structuralFormula = "¿Quién / Quiénes + verbo + complemento?",
+        titlePt = "Perguntas com QUIÉN",
+        ruleExplanationPt = "Usamos '¿Quién...?' (singular) ou '¿Quiénes...?' (plural) para perguntar sobre pessoas. " +
+            "Quando precedido por preposição (a, de, con, para), ela vem antes de 'quién'. " +
+            "O verbo concorda em número com o sujeito.",
+        structuralFormula = "¿(Preposición) + quién/quiénes + verbo conjugado?",
         examples = listOf(
-            "¿Quién revisó mi pull request?",
-            "¿Quiénes lideran el squad de backend?"
+            "¿Quién es tu profesor de español?",
+            "¿Quién te llamó esta mañana?"
         )
     )
 
     object WhyLesson : LessonContent(
         questionType = QuestionType.WH_WHY,
         titlePt = "Perguntas com POR QUÉ",
-        ruleExplanationPt = "Usamos 'Por qué' (duas palavras e com acento) para perguntar a causa de falhas, exceções ou decisões de arquitetura. " +
-            "Para responder afirmativamente a causa, usa-se 'porque' (junto e sem acento).",
-        structuralFormula = "¿Por qué + verbo + complemento?",
+        ruleExplanationPt = "Usamos '¿Por qué...?' (separado e com acento) para perguntar sobre motivos ou razões. " +
+            "Na resposta, usamos 'Porque...' (junto e sem acento). " +
+            "É uma distinção ortográfica muito importante no espanhol.",
+        structuralFormula = "¿Por qué + verbo conjugado + (sujeto) + (complemento)?",
         examples = listOf(
-            "¿Por qué se cayó el servidor?",
-            "¿Por qué falló la prueba unitaria?"
+            "¿Por qué llegas tarde hoy?",
+            "¿Por qué se fue tan temprano?"
         )
     )
 
     object HowLesson : LessonContent(
         questionType = QuestionType.WH_HOW,
         titlePt = "Perguntas com CÓMO",
-        ruleExplanationPt = "Usamos 'Cómo' para perguntar sobre processos, métodos de implementação ou passos para reprodução de bugs. " +
-            "Leva acento na função interrogativa.",
-        structuralFormula = "¿Cómo + verbo + complemento?",
+        ruleExplanationPt = "Usamos '¿Cómo...?' para perguntar sobre maneira, modo, estado ou nome ('¿Cómo te llamas?'). " +
+            "Assim como os demais interrogativos, sempre leva acento em perguntas. " +
+            "É uma das palavras mais usadas na conversação em espanhol.",
+        structuralFormula = "¿Cómo + verbo conjugado + (sujeto) + (complemento)?",
         examples = listOf(
-            "¿Cómo se reproduce el bug?",
-            "¿Cómo podemos desacoplar los microservicios?"
+            "¿Cómo vas al trabajo?",
+            "¿Cómo estuvo tu día hoy?"
         )
     )
 
     object HowMuchLesson : LessonContent(
         questionType = QuestionType.WH_HOW_MUCH,
         titlePt = "Perguntas com CUÁNTO / CUÁNTA",
-        ruleExplanationPt = "Usamos 'Cuánto' ou 'Cuánta' para grandezas contínuas e não contáveis, como tempo de estimativa, memória ou latência. " +
-            "Concorda em gênero com o substantivo.",
-        structuralFormula = "¿Cuánto / Cuánta + substantivo + verbo?",
+        ruleExplanationPt = "Usamos '¿Cuánto...?' (masculino) ou '¿Cuánta...?' (feminino) para substantivos incontáveis e preços. " +
+            "Diferente do inglês, em espanhol o interrogativo concorda em gênero com o substantivo. " +
+            "Para perguntar preços, podemos usar '¿Cuánto cuesta?' ou '¿Cuánto es?'.",
+        structuralFormula = "¿Cuánto/a + (sustantivo) + verbo conjugado?",
         examples = listOf(
-            "¿Cuánto tiempo estiman para esta épica?",
-            "¿Cuánta memoria RAM consume el contenedor?"
-        )
+            "¿Cuánto cuesta este libro?",
+            "¿Cuánto tiempo tenemos?"
+        ),
+        britishVsAmerican = """
+            🇪🇸 España: "¿Cuánto vale?" e "¿Cuánto cuesta?" são muito comuns (euros €).
+            🇲🇽 México / LATAM: "¿Cuánto cuesta?" e "¿Cuánto es?" são os mais usados.
+        """.trimIndent()
     )
 
     object HowManyLesson : LessonContent(
         questionType = QuestionType.WH_HOW_MANY,
         titlePt = "Perguntas com CUÁNTOS / CUÁNTAS",
-        ruleExplanationPt = "Usamos 'Cuántos' ou 'Cuántas' para quantidades contáveis, como número de sprints, tickets, commits ou servidores. " +
-            "Concorda em gênero e número.",
-        structuralFormula = "¿Cuántos / Cuántas + substantivo + verbo?",
+        ruleExplanationPt = "Usamos '¿Cuántos...?' (masculino) ou '¿Cuántas...?' (feminino) para perguntar sobre quantidades contáveis. " +
+            "O interrogativo e o substantivo ficam no plural e concordam em gênero. " +
+            "Para perguntar idade, usa-se '¿Cuántos años tienes?'.",
+        structuralFormula = "¿Cuántos/as + sustantivo plural + verbo conjugado?",
         examples = listOf(
-            "¿Cuántos sprints tomará el desarrollo?",
-            "¿Cuántos pods están activos en el cluster?"
+            "¿Cuántas personas hay en tu familia?",
+            "¿Cuántos libros leíste el año pasado?"
         )
     )
 
     object WhichLesson : LessonContent(
         questionType = QuestionType.WH_WHICH,
         titlePt = "Perguntas com CUÁL / CUÁLES",
-        ruleExplanationPt = "Usamos 'Cuál' (ou 'Cuáles') para escolher entre opções ou perguntar por identificadores como branches, endpoints ou nomes. " +
-            "Em espanhol, usa-se 'cuál es' em vez de 'qué es' quando se pergunta por uma informação específica.",
-        structuralFormula = "¿Cuál / Cuáles + es/son + complemento?",
+        ruleExplanationPt = "Usamos '¿Cuál...?' ou '¿Cuáles...?' para perguntar sobre uma escolha entre opções ou identificar algo específico. " +
+            "Diferente do português, '¿Cuál es tu nombre?' e '¿Cuál es tu número?' são muito mais comuns que 'Qué'. " +
+            "Na Espanha, antes de substantivo costuma-se preferir '¿Qué...?' ('¿Qué color prefieres?').",
+        structuralFormula = "¿Cuál / Cuáles + verbo conjugado + (complemento)?",
         examples = listOf(
-            "¿Cuál es tu rama de trabajo?",
-            "¿Cuál es el plan de acción del post-mortem?"
+            "¿Cuál es tu color favorito?",
+            "¿Cuáles son tus opciones?"
         )
     )
 
-    // ---- Outros tipos ----
+    // ---- Outros tipos de pergunta ----
 
     object YesNoLesson : LessonContent(
         questionType = QuestionType.YES_NO,
-        titlePt = "Perguntas de Sim/Não",
-        ruleExplanationPt = "Perguntas diretas de confirmação cuja resposta esperada é 'Sí' ou 'No'. " +
-            "Em espanhol, iniciam-se diretamente com o verbo conjugado, sem necessidade de auxiliares como o 'do' do inglês.",
-        structuralFormula = "¿(Verbo conjugado) + (sujeito) + complemento?",
+        titlePt = "Perguntas de Sim ou Não",
+        ruleExplanationPt = "As perguntas de Sim ou Não em espanhol NÃO precisam de verbo auxiliar como no inglês. " +
+            "Muitas vezes têm a mesma ordem de uma frase afirmativa, mudando apenas a entonação e os sinais '¿...?'. " +
+            "A resposta começa com 'Sí' ou 'No'.",
+        structuralFormula = "¿Verbo conjugado + (sujeto) + complemento?",
         examples = listOf(
-            "¿Tienes acceso a la VPN?",
-            "¿Pudiste revisar mi pull request?"
+            "¿Hablas español?",
+            "¿Eres estudiante?"
         )
     )
 
     object TagLesson : LessonContent(
         questionType = QuestionType.TAG,
-        titlePt = "Tag Questions (Confirmação)",
-        ruleExplanationPt = "Uma declaração afirmativa ou negativa seguida por uma confirmação curta ao final. " +
-            "Em espanhol usa-se ', ¿verdad?', ', ¿no?' ou ', ¿cierto?'.",
-        structuralFormula = "Afirmação + , ¿verdad? / , ¿no? / , ¿cierto?",
+        titlePt = "Perguntas de Confirmação (Tag)",
+        ruleExplanationPt = "Em espanhol, perguntas de confirmação adicionam expressões curtas ao final da frase, após uma vírgula. " +
+            "As mais usadas são '¿verdad?', '¿no?' e '¿cierto?'. " +
+            "Diferente do inglês, a forma é invariável — não muda conforme o verbo ou tempo verbal.",
+        structuralFormula = "Afirmación + , + ¿verdad? / ¿no? / ¿cierto?",
         examples = listOf(
-            "Hiciste el deploy a develop, ¿verdad?",
-            "El servidor ya está en línea, ¿no?"
-        )
+            "Hace frío hoy, ¿verdad?",
+            "Te gusta el café, ¿no?"
+        ),
+        britishVsAmerican = """
+            🇪🇸 España: "¿no?" e "¿verdad?" são muito comuns no cotidiano.
+            🇲🇽 México / LATAM: "¿verdad?", "¿no?" e "¿cierto?" são amplamente usados.
+        """.trimIndent()
     )
 
     object IndirectLesson : LessonContent(
         questionType = QuestionType.INDIRECT,
-        titlePt = "Perguntas Indiretas e Formais",
-        ruleExplanationPt = "Usadas para soar mais cordial e respeitoso em reuniões ou mensagens com a equipe. " +
-            "Iniciam-se com '¿Podrías decirme...?', '¿Sabes si...?' ou '¿Sería posible...?'.",
-        structuralFormula = "¿Podrías decirme / Sabes si + oração afirmativa?",
+        titlePt = "Perguntas Indiretas",
+        ruleExplanationPt = "As perguntas indiretas são mais educadas e formais do que as diretas. " +
+            "Começam com expressões como '¿Podrías decirme...?', '¿Sabes...?' ou 'Quisiera saber...'. " +
+            "Lembre-se de manter o acento na palavra interrogativa interna (dónde, cuándo, qué).",
+        structuralFormula = "Frase introductoria + interrogativo + sujeto + verbo?",
         examples = listOf(
-            "¿Podrías decirme dónde está la documentación?",
-            "¿Sabes si ya aprobaron el pull request?"
-        )
+            "¿Podrías decirme dónde está la biblioteca?",
+            "¿Sabes qué hora es?"
+        ),
+        britishVsAmerican = """
+            🇪🇸 España: "¿Me podría decir...?" (usted) ou "¿Me puedes decir...?" (tú).
+            🇲🇽 LATAM: "¿Podría decirme...?" e "¿Disculpe, sabe...?" são formas muito educadas.
+        """.trimIndent()
     )
 
     object ChoiceLesson : LessonContent(
         questionType = QuestionType.CHOICE,
-        titlePt = "Perguntas de Escolha",
-        ruleExplanationPt = "Oferecem duas ou mais opções claras usando a conjunção 'o'. " +
-            "Muito frequentes em decisões de arquitetura e priorização de tarefas.",
-        structuralFormula = "¿Prefieres [opção A] o [opção B]?",
+        titlePt = "Perguntas de Escolha (¿A o B?)",
+        ruleExplanationPt = "As perguntas de escolha apresentam duas ou mais alternativas ligadas pela conjunção 'o' (ou 'u' antes de palavras que começam com som 'o'). " +
+            "Seguem a mesma estrutura das perguntas diretas, oferecendo opções claras ao ouvinte.",
+        structuralFormula = "¿Verbo + opción A + o + opción B?",
         examples = listOf(
-            "¿Usamos PostgreSQL o MongoDB para este servicio?",
-            "¿Hacemos el deploy hoy o mañana por la mañana?"
+            "¿Prefieres té o café?",
+            "¿Quieres estudiar por la mañana o por la tarde?"
         )
     )
-
-    companion object {
-        /**
-         * Retorna a LessonContent correspondente a um [QuestionType].
-         * Cobre exaustivamente todos os 13 QuestionTypes.
-         */
-        fun forType(type: QuestionType): LessonContent = when (type) {
-            QuestionType.WH_WHAT     -> WhatLesson
-            QuestionType.WH_WHERE    -> WhereLesson
-            QuestionType.WH_WHEN     -> WhenLesson
-            QuestionType.WH_WHO      -> WhoLesson
-            QuestionType.WH_WHY      -> WhyLesson
-            QuestionType.WH_HOW      -> HowLesson
-            QuestionType.WH_HOW_MUCH -> HowMuchLesson
-            QuestionType.WH_HOW_MANY -> HowManyLesson
-            QuestionType.WH_WHICH    -> WhichLesson
-            QuestionType.YES_NO      -> YesNoLesson
-            QuestionType.TAG         -> TagLesson
-            QuestionType.INDIRECT    -> IndirectLesson
-            QuestionType.CHOICE      -> ChoiceLesson
-        }
-    }
 }

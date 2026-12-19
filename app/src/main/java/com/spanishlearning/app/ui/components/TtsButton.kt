@@ -65,7 +65,7 @@ fun TtsButton(
     ) {
         Icon(
             imageVector = if (isSpeaking) Icons.Filled.VolumeOff else Icons.Filled.VolumeUp,
-            contentDescription = if (isSpeaking) "Parar áudio" else "Ouvir em inglês",
+            contentDescription = if (isSpeaking) "Parar áudio" else "Ouvir em espanhol",
             tint = when (state) {
                 TtsState.SPEAKING -> MaterialTheme.colorScheme.primary
                 TtsState.IDLE     -> MaterialTheme.colorScheme.onSurface

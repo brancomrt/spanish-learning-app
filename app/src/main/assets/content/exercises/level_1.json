@@ -1,57 +1,45 @@
 [
   {
-    "id": 1001,
+    "id": 1,
     "level_id": 1,
     "category_id": 1,
-    "answer_text": "Me llamo Carlos y soy de Bogotá, Colombia.",
-    "context_text": "Pergunte o nome da pessoa em espanhol.",
+    "answer_text": "Me llamo María.",
+    "context_text": null,
     "question_type": "WH_HOW",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - presentaciones",
+    "grammar_focus": "presente - llamarse",
     "difficulty_score": 1,
-    "xp_reward": 15,
+    "xp_reward": 10,
     "sort_order": 1,
     "accepted_answers": [
       {
-        "id": 10011,
+        "id": 101,
         "question_text": "¿Cómo te llamas?",
         "is_primary": true,
-        "match_threshold": 0.8
+        "match_threshold": 0.85
       },
       {
-        "id": 10012,
-        "question_text": "Cómo te llamas",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10013,
+        "id": 102,
         "question_text": "¿Cuál es tu nombre?",
         "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10014,
-        "question_text": "¿Cómo se llama usted?",
-        "is_primary": false,
-        "match_threshold": 0.78
+        "match_threshold": 0.8
       }
     ],
     "hints": [
       {
-        "id": 10011,
+        "id": 101,
         "hint_order": 1,
-        "hint_text": "Use '¿Cómo...?' com o verbo reflexivo 'llamarse' ou '¿Cuál es...?'",
+        "hint_text": "Use uma pergunta com 'Cómo' ou 'Cuál'.",
         "hint_type": "structural"
       },
       {
-        "id": 10012,
+        "id": 102,
         "hint_order": 2,
-        "hint_text": "Comece com: '¿Cómo te llamas?' ou '¿Cuál es tu nombre?'",
+        "hint_text": "Comece com '¿Cómo te...?' ou '¿Cuál es...?'.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10013,
+        "id": 103,
         "hint_order": 3,
         "hint_text": "¿Cómo te llamas?",
         "hint_type": "answer"
@@ -59,58 +47,46 @@
     ]
   },
   {
-    "id": 1002,
+    "id": 2,
     "level_id": 1,
     "category_id": 1,
-    "answer_text": "Vivo en un departamento cerca del centro de Lima.",
-    "context_text": "Pergunte onde a pessoa mora atualmente.",
+    "answer_text": "Vivo en Madrid.",
+    "context_text": null,
     "question_type": "WH_WHERE",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - origen y residencia",
+    "grammar_focus": "presente - vivir",
     "difficulty_score": 1,
-    "xp_reward": 15,
+    "xp_reward": 10,
     "sort_order": 2,
     "accepted_answers": [
       {
-        "id": 10021,
+        "id": 201,
         "question_text": "¿Dónde vives?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 202,
+        "question_text": "¿En qué ciudad vives?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10022,
-        "question_text": "Dónde vives",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10023,
-        "question_text": "¿Dónde vives actualmente?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10024,
-        "question_text": "¿En qué parte vives?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10021,
+        "id": 201,
         "hint_order": 1,
-        "hint_text": "Use o interrogativo de lugar '¿Dónde...?' com o verbo 'vivir'.",
+        "hint_text": "Pergunte sobre o lugar onde a pessoa mora.",
         "hint_type": "structural"
       },
       {
-        "id": 10022,
+        "id": 202,
         "hint_order": 2,
-        "hint_text": "Estrutura: '¿Dónde vives?'",
+        "hint_text": "Use 'Dónde' + verbo 'vivir'.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10023,
+        "id": 203,
         "hint_order": 3,
         "hint_text": "¿Dónde vives?",
         "hint_type": "answer"
@@ -118,1575 +94,379 @@
     ]
   },
   {
-    "id": 1003,
+    "id": 3,
     "level_id": 1,
     "category_id": 1,
-    "answer_text": "Me despierto todos los días a las siete de la mañana.",
-    "context_text": "Pergunte a que horas a pessoa acorda todos os dias.",
-    "question_type": "WH_WHEN",
+    "answer_text": "Soy de Brasil.",
+    "context_text": null,
+    "question_type": "WH_WHERE",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - horarios y rutinas",
+    "grammar_focus": "ser - origen",
     "difficulty_score": 1,
-    "xp_reward": 15,
+    "xp_reward": 10,
     "sort_order": 3,
     "accepted_answers": [
       {
-        "id": 10031,
-        "question_text": "¿A qué hora te despiertas?",
+        "id": 301,
+        "question_text": "¿De dónde eres?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 302,
+        "question_text": "¿Cuál es tu país de origen?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10032,
-        "question_text": "A qué hora te despiertas",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10033,
-        "question_text": "¿A qué hora te levantas?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10034,
-        "question_text": "¿Cuándo te despiertas?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10031,
+        "id": 301,
         "hint_order": 1,
-        "hint_text": "Para perguntar horários específicos em espanhol, use '¿A qué hora...?'",
+        "hint_text": "Use preposição + palavra interrogativa de lugar.",
         "hint_type": "structural"
       },
       {
-        "id": 10032,
+        "id": 302,
         "hint_order": 2,
-        "hint_text": "Use o verbo 'despertarse' ou 'levantarse': '¿A qué hora te despiertas?'",
+        "hint_text": "Comece com '¿De dónde...?'",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10033,
+        "id": 303,
         "hint_order": 3,
-        "hint_text": "¿A qué hora te despiertas?",
+        "hint_text": "¿De dónde eres?",
         "hint_type": "answer"
       }
     ]
   },
   {
-    "id": 1004,
+    "id": 4,
     "level_id": 1,
     "category_id": 1,
-    "answer_text": "Sí, tomo una taza de café sin azúcar todas las mañanas.",
-    "context_text": "Pergunte se a pessoa toma café pela manhã.",
+    "answer_text": "Sí, hablo español un poco.",
+    "context_text": null,
     "question_type": "YES_NO",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "sí/no - hábitos cotidianos",
+    "grammar_focus": "presente - hablar",
     "difficulty_score": 1,
-    "xp_reward": 15,
+    "xp_reward": 10,
     "sort_order": 4,
     "accepted_answers": [
       {
-        "id": 10041,
-        "question_text": "¿Tomas café por la mañana?",
+        "id": 401,
+        "question_text": "¿Hablas español?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 402,
+        "question_text": "¿Sabes hablar español?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10042,
-        "question_text": "Tomas café por la mañana",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10043,
-        "question_text": "¿Tomas café todas las mañanas?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10044,
-        "question_text": "¿Bebes café en la mañana?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10041,
+        "id": 401,
         "hint_order": 1,
-        "hint_text": "Em espanhol, perguntas de sim/não iniciam diretamente com o verbo conjugado.",
+        "hint_text": "Formule uma pergunta de Sim ou Não.",
         "hint_type": "structural"
       },
       {
-        "id": 10042,
+        "id": 402,
         "hint_order": 2,
-        "hint_text": "Use o verbo 'tomar': '¿Tomas café por la mañana?'",
+        "hint_text": "Use o verbo 'hablar' na 2ª pessoa.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10043,
+        "id": 403,
         "hint_order": 3,
-        "hint_text": "¿Tomas café por la mañana?",
+        "hint_text": "¿Hablas español?",
         "hint_type": "answer"
       }
     ]
   },
   {
-    "id": 1005,
+    "id": 5,
     "level_id": 1,
-    "category_id": 1,
-    "answer_text": "Los fines de semana me gusta salir a caminar y ver películas.",
-    "context_text": "Pergunte o que a pessoa gosta de fazer nos fins de semana.",
-    "question_type": "WH_WHAT",
+    "category_id": 2,
+    "answer_text": "Trabajo en una oficina.",
+    "context_text": null,
+    "question_type": "WH_WHERE",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - tiempo libre",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 5,
+    "grammar_focus": "presente - trabajar",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 1,
     "accepted_answers": [
       {
-        "id": 10051,
-        "question_text": "¿Qué te gusta hacer los fines de semana?",
+        "id": 501,
+        "question_text": "¿Dónde trabajas?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 502,
+        "question_text": "¿En qué lugar trabajas?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10052,
-        "question_text": "Qué te gusta hacer los fines de semana",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10053,
-        "question_text": "¿Qué haces los fines de semana?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10054,
-        "question_text": "¿Qué te gusta hacer en tu tiempo libre?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10051,
+        "id": 501,
         "hint_order": 1,
-        "hint_text": "Use '¿Qué...?' seguido de 'te gusta hacer' ou 'haces'.",
+        "hint_text": "Pergunte sobre o local de trabalho.",
         "hint_type": "structural"
       },
       {
-        "id": 10052,
+        "id": 502,
         "hint_order": 2,
-        "hint_text": "Comece com: '¿Qué te gusta hacer los fines de semana?'",
+        "hint_text": "Use 'Dónde' + 'trabajas'.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10053,
+        "id": 503,
         "hint_order": 3,
-        "hint_text": "¿Qué te gusta hacer los fines de semana?",
+        "hint_text": "¿Dónde trabajas?",
         "hint_type": "answer"
       }
     ]
   },
   {
-    "id": 1006,
+    "id": 6,
     "level_id": 1,
-    "category_id": 1,
-    "answer_text": "Tengo dos hermanos mayores y una hermana menor.",
-    "context_text": "Pergunte quantos irmãos a pessoa tem.",
+    "category_id": 2,
+    "answer_text": "La reunión empieza a las nueve.",
+    "context_text": null,
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "presente - empezar",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 2,
+    "accepted_answers": [
+      {
+        "id": 601,
+        "question_text": "¿Cuándo empieza la reunión?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 602,
+        "question_text": "¿A qué hora empieza la reunión?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 601,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre tempo/horário.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 602,
+        "hint_order": 2,
+        "hint_text": "Use 'Cuándo' ou 'A qué hora'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 603,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo empieza la reunión?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "Voy a viajar en tren.",
+    "context_text": null,
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "futuro - ir a",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 701,
+        "question_text": "¿Cómo vas a viajar?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 702,
+        "question_text": "¿En qué vas a viajar?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 701,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o meio ou maneira.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 702,
+        "hint_order": 2,
+        "hint_text": "Use 'Cómo' + 'vas a viajar'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 703,
+        "hint_order": 3,
+        "hint_text": "¿Cómo vas a viajar?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Esto es un bolígrafo azul.",
+    "context_text": null,
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ser - objetos",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 801,
+        "question_text": "¿Qué es esto?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 802,
+        "question_text": "¿Qué objeto es este?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 801,
+        "hint_order": 1,
+        "hint_text": "Pergunte o que é o objeto.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 802,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué es...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 803,
+        "hint_order": 3,
+        "hint_text": "¿Qué es esto?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "Tengo veinticinco años.",
+    "context_text": null,
     "question_type": "WH_HOW_MANY",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - familia",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 6,
-    "accepted_answers": [
-      {
-        "id": 10061,
-        "question_text": "¿Cuántos hermanos tienes?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10062,
-        "question_text": "Cuántos hermanos tienes",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10063,
-        "question_text": "¿Cuántos hermanos y hermanas tienes?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10064,
-        "question_text": "¿Tienes hermanos?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10061,
-        "hint_order": 1,
-        "hint_text": "Para quantidades contáveis no plural masculino, use '¿Cuántos...?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10062,
-        "hint_order": 2,
-        "hint_text": "Combine '¿Cuántos hermanos' + 'tienes?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10063,
-        "hint_order": 3,
-        "hint_text": "¿Cuántos hermanos tienes?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1007,
-    "level_id": 1,
-    "category_id": 1,
-    "answer_text": "¿De dónde eres y dónde vives ahora?",
-    "context_text": "Responda dizendo que você é do Brasil e mora em São Paulo.",
-    "question_type": "WH_WHERE",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "presente - origen",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 7,
-    "accepted_answers": [
-      {
-        "id": 10071,
-        "question_text": "Soy de Brasil y vivo en São Paulo.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10072,
-        "question_text": "Soy de Brasil y ahora vivo en São Paulo.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10073,
-        "question_text": "Soy brasileño y vivo en São Paulo.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10074,
-        "question_text": "Vengo de Brasil y vivo en São Paulo.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10071,
-        "hint_order": 1,
-        "hint_text": "Use 'Soy de [país]' para origem e 'vivo en [cidade]' para moradia.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10072,
-        "hint_order": 2,
-        "hint_text": "Exemplo: 'Soy de Brasil y vivo en São Paulo.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10073,
-        "hint_order": 3,
-        "hint_text": "Soy de Brasil y vivo en São Paulo.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿De dónde eres y dónde vives ahora?"
-  },
-  {
-    "id": 1008,
-    "level_id": 1,
-    "category_id": 1,
-    "answer_text": "¿Cómo vas al trabajo o a la universidad normalmente?",
-    "context_text": "Responda dizendo que você vai de metrô ou trabalha de casa.",
-    "question_type": "WH_HOW",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "presente - transporte diario",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 8,
-    "accepted_answers": [
-      {
-        "id": 10081,
-        "question_text": "Voy en metro todos los días.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10082,
-        "question_text": "Normalmente voy en autobús.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10083,
-        "question_text": "Trabajo desde casa todos los días.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10084,
-        "question_text": "Voy en auto al trabajo.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10081,
-        "hint_order": 1,
-        "hint_text": "Em espanhol, usa-se a preposição 'en' para meios de transporte ('en metro', 'en autobús').",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10082,
-        "hint_order": 2,
-        "hint_text": "Comece com 'Voy en metro...' ou 'Trabajo desde casa...'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10083,
-        "hint_order": 3,
-        "hint_text": "Voy en metro todos los días.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Cómo vas al trabajo o a la universidad normalmente?"
-  },
-  {
-    "id": 1009,
-    "level_id": 1,
-    "category_id": 1,
-    "answer_text": "Estudio español porque trabajo con equipos de toda Latinoamérica.",
-    "context_text": "Pergunte por que a pessoa estuda espanhol.",
-    "question_type": "WH_WHY",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - aprendizaje de idiomas",
+    "grammar_focus": "tener - edad",
     "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 9,
+    "xp_reward": 10,
+    "sort_order": 1,
     "accepted_answers": [
       {
-        "id": 10091,
-        "question_text": "¿Por qué estudias español?",
+        "id": 901,
+        "question_text": "¿Cuántos años tienes?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 902,
+        "question_text": "¿Qué edad tienes?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10092,
-        "question_text": "Por qué estudias español",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10093,
-        "question_text": "¿Por qué aprendes español?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10094,
-        "question_text": "¿Para qué estudias español?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10091,
+        "id": 901,
         "hint_order": 1,
-        "hint_text": "Na pergunta usa-se '¿Por qué...?' separado e com acento.",
+        "hint_text": "Em espanhol usamos 'tener años' para idade.",
         "hint_type": "structural"
       },
       {
-        "id": 10092,
+        "id": 902,
         "hint_order": 2,
-        "hint_text": "Estrutura: '¿Por qué estudias español?'",
+        "hint_text": "Comece com '¿Cuántos años...?'",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10093,
+        "id": 903,
         "hint_order": 3,
-        "hint_text": "¿Por qué estudias español?",
+        "hint_text": "¿Cuántos años tienes?",
         "hint_type": "answer"
       }
     ]
   },
   {
-    "id": 1010,
+    "id": 10,
     "level_id": 1,
-    "category_id": 1,
-    "answer_text": "¿Sueles cocinar en casa por la noche?",
-    "context_text": "Responda que sim, que você costuma preparar o jantar em casa.",
-    "question_type": "YES_NO",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "sí/no - rutina nocturna",
-    "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 10,
-    "accepted_answers": [
-      {
-        "id": 10101,
-        "question_text": "Sí, suelo cocinar la cena en casa.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10102,
-        "question_text": "Sí, cocino en casa todas las noches.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10103,
-        "question_text": "Sí, preparo la cena en casa.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10104,
-        "question_text": "Sí, me gusta cocinar por la noche.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10101,
-        "hint_order": 1,
-        "hint_text": "O verbo 'soler' + infinitivo significa 'costumar fazer algo'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10102,
-        "hint_order": 2,
-        "hint_text": "Responda: 'Sí, suelo cocinar la cena en casa.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10103,
-        "hint_order": 3,
-        "hint_text": "Sí, suelo cocinar la cena en casa.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Sueles cocinar en casa por la noche?"
-  },
-  {
-    "id": 1011,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Mi computadora tiene dieciséis gigas de memoria RAM y un disco de estado sólido.",
-    "context_text": "Pergunte ao colega quais são as especificações do computador de trabalho dele.",
-    "question_type": "WH_WHAT",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "preguntas con qué - especificaciones TI",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 11,
-    "accepted_answers": [
-      {
-        "id": 10111,
-        "question_text": "¿Qué especificaciones tiene tu computadora?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10112,
-        "question_text": "Qué especificaciones tiene tu computadora",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10113,
-        "question_text": "¿Qué características tiene tu equipo?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10114,
-        "question_text": "¿Cuánta memoria tiene tu computadora?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10111,
-        "hint_order": 1,
-        "hint_text": "Use uma pergunta com '¿Qué especificaciones...?' ou '¿Qué características...?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10112,
-        "hint_order": 2,
-        "hint_text": "Na América Latina usa-se 'computadora' para computador.",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10113,
-        "hint_order": 3,
-        "hint_text": "¿Qué especificaciones tiene tu computadora?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1012,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Sí, ya tengo acceso a la VPN, al correo corporativo y a los repositorios.",
-    "context_text": "Pergunte ao colega se ele já tem acesso à VPN da empresa.",
-    "question_type": "YES_NO",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "sí/no - accesos corporativos",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 12,
-    "accepted_answers": [
-      {
-        "id": 10121,
-        "question_text": "¿Tienes acceso a la VPN?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10122,
-        "question_text": "Tienes acceso a la VPN",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10123,
-        "question_text": "¿Ya tienes acceso a la VPN?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10124,
-        "question_text": "¿Ya te dieron acceso a la VPN?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10121,
-        "hint_order": 1,
-        "hint_text": "Pergunta direta de confirmação com o verbo 'tener'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10122,
-        "hint_order": 2,
-        "hint_text": "Comece com: '¿Tienes acceso a la VPN?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10123,
-        "hint_order": 3,
-        "hint_text": "¿Tienes acceso a la VPN?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1013,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "La reunión diaria con el equipo empieza a las nueve y media de la mañana.",
-    "context_text": "Pergunte a que horas começa a reunião diária (daily) com a equipe.",
-    "question_type": "WH_WHEN",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - horarios de trabajo",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 13,
-    "accepted_answers": [
-      {
-        "id": 10131,
-        "question_text": "¿A qué hora empieza la reunión diaria?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10132,
-        "question_text": "A qué hora empieza la reunión diaria",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10133,
-        "question_text": "¿A qué hora comienza la reunión?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10134,
-        "question_text": "¿Cuándo empieza la reunión con el equipo?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10131,
-        "hint_order": 1,
-        "hint_text": "Use '¿A qué hora empieza...?' ou '¿A qué hora comienza...?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10132,
-        "hint_order": 2,
-        "hint_text": "Vocabulário: 'empezar / comenzar' (começar), 'reunión diaria'.",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10133,
-        "hint_order": 3,
-        "hint_text": "¿A qué hora empieza la reunión diaria?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1014,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Soy desarrollador backend y trabajo en el equipo de pagos.",
-    "context_text": "Pergunte qual é o cargo ou função da pessoa na empresa.",
-    "question_type": "WH_WHICH",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - rol y profesión",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 14,
-    "accepted_answers": [
-      {
-        "id": 10141,
-        "question_text": "¿Cuál es tu rol en la empresa?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10142,
-        "question_text": "Cuál es tu rol en la empresa",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10143,
-        "question_text": "¿A qué te dedicas?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10144,
-        "question_text": "¿En qué trabajas?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10141,
-        "hint_order": 1,
-        "hint_text": "Use '¿Cuál es tu rol...?' ou '¿En qué trabajas?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10142,
-        "hint_order": 2,
-        "hint_text": "Estrutura: '¿Cuál es tu rol en la empresa?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10143,
-        "hint_order": 3,
-        "hint_text": "¿Cuál es tu rol en la empresa?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1015,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Sí, claro, dame un segundo y comparto mi pantalla en la llamada.",
-    "context_text": "Peça ao colega se ele pode compartilhar a tela na chamada.",
-    "question_type": "YES_NO",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "verbos modales - videollamadas",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 15,
-    "accepted_answers": [
-      {
-        "id": 10151,
-        "question_text": "¿Puedes compartir tu pantalla?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10152,
-        "question_text": "Puedes compartir tu pantalla",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10153,
-        "question_text": "¿Puedes compartir pantalla en la llamada?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10154,
-        "question_text": "¿Podrías compartir la pantalla?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10151,
-        "hint_order": 1,
-        "hint_text": "Use o verbo modal 'poder' conjugado na 2ª pessoa ('¿Puedes...?') + infinitivo.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10152,
-        "hint_order": 2,
-        "hint_text": "Expressão chave: 'compartir pantalla' (compartilhar tela).",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10153,
-        "hint_order": 3,
-        "hint_text": "¿Puedes compartir tu pantalla?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1016,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Tres días a la semana trabajo desde casa y dos días voy a la oficina.",
-    "context_text": "Pergunte onde a pessoa trabalha durante a semana.",
-    "question_type": "WH_WHERE",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - oficina y trabajo remoto",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 16,
-    "accepted_answers": [
-      {
-        "id": 10161,
-        "question_text": "¿Dónde trabajas durante la semana?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10162,
-        "question_text": "Dónde trabajas",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10163,
-        "question_text": "¿Trabajas desde casa o en la oficina?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10164,
-        "question_text": "¿Dónde sueles trabajar?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10161,
-        "hint_order": 1,
-        "hint_text": "Use '¿Dónde trabajas...?' para perguntar sobre o local de trabalho.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10162,
-        "hint_order": 2,
-        "hint_text": "Vocabulário: 'trabajar desde casa' (home office), 'la oficina' (o escritório).",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10163,
-        "hint_order": 3,
-        "hint_text": "¿Dónde trabajas durante la semana?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1017,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "¿Me escuchas bien o se corta el audio?",
-    "context_text": "Responda que você escuta perfeitamente e o áudio está claro.",
-    "question_type": "YES_NO",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "sí/no - audio en reuniones",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 17,
-    "accepted_answers": [
-      {
-        "id": 10171,
-        "question_text": "Te escucho perfectamente.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10172,
-        "question_text": "Sí, te escucho muy bien.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10173,
-        "question_text": "Sí, el audio se escucha claro.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10174,
-        "question_text": "Te escucho bien, no se corta.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10171,
-        "hint_order": 1,
-        "hint_text": "Em espanhol, dizemos 'Te escucho bien' (Eu te escuto bem).",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10172,
-        "hint_order": 2,
-        "hint_text": "Responda: 'Sí, te escucho muy bien.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10173,
-        "hint_order": 3,
-        "hint_text": "Te escucho perfectamente.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Me escuchas bien o se corta el audio?"
-  },
-  {
-    "id": 1018,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "¿Qué herramientas usamos para comunicarnos en el proyecto?",
-    "context_text": "Responda que usamos Slack para mensagens e Jira para as tarefas.",
-    "question_type": "WH_WHAT",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "presente - herramientas de trabajo",
-    "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 18,
-    "accepted_answers": [
-      {
-        "id": 10181,
-        "question_text": "Usamos Slack para los mensajes y Jira para las tareas.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10182,
-        "question_text": "Utilizamos Slack y Jira todos los días.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10183,
-        "question_text": "Nos comunicamos por Slack y gestionamos tareas en Jira.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10181,
-        "hint_order": 1,
-        "hint_text": "Use o verbo 'usar' ou 'utilizar' no presente ('usamos').",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10182,
-        "hint_order": 2,
-        "hint_text": "Exemplo: 'Usamos Slack para los mensajes y Jira para las tareas.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10183,
-        "hint_order": 3,
-        "hint_text": "Usamos Slack para los mensajes y Jira para las tareas.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Qué herramientas usamos para comunicarnos en el proyecto?"
-  },
-  {
-    "id": 1019,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "Laura es la líder técnica de nuestra célula de desarrollo.",
-    "context_text": "Pergunte quem é a líder técnica da equipe.",
-    "question_type": "WH_WHO",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - equipo de trabajo",
-    "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 19,
-    "accepted_answers": [
-      {
-        "id": 10191,
-        "question_text": "¿Quién es la líder técnica del equipo?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10192,
-        "question_text": "Quién es la líder técnica",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10193,
-        "question_text": "¿Quién lidera el equipo de desarrollo?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10194,
-        "question_text": "¿Quién es el líder técnico?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10191,
-        "hint_order": 1,
-        "hint_text": "Para perguntar sobre pessoas, use '¿Quién...?' (singular).",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10192,
-        "hint_order": 2,
-        "hint_text": "Estrutura: '¿Quién es la líder técnica del equipo?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10193,
-        "hint_order": 3,
-        "hint_text": "¿Quién es la líder técnica del equipo?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1020,
-    "level_id": 1,
-    "category_id": 2,
-    "answer_text": "¿Cuándo vas a enviar el informe por correo electrónico?",
-    "context_text": "Responda que você vai enviar o relatório hoje à tarde.",
-    "question_type": "WH_WHEN",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "futuro - entregas de trabajo",
-    "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 20,
-    "accepted_answers": [
-      {
-        "id": 10201,
-        "question_text": "Voy a enviar el informe hoy por la tarde.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10202,
-        "question_text": "Lo voy a enviar esta tarde.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10203,
-        "question_text": "Voy a mandar el correo hoy a la tarde.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10201,
-        "hint_order": 1,
-        "hint_text": "Use o futuro perifrástico 'Voy a + infinitivo'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10202,
-        "hint_order": 2,
-        "hint_text": "Vocabulário: 'el informe / el reporte' (o relatório), 'hoy por la tarde'.",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10203,
-        "hint_order": 3,
-        "hint_text": "Voy a enviar el informe hoy por la tarde.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Cuándo vas a enviar el informe por correo electrónico?"
-  },
-  {
-    "id": 1021,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "La puerta de embarque número doce está al final de este pasillo a la derecha.",
-    "context_text": "Pergunte onde fica o portão de embarque número doze.",
-    "question_type": "WH_WHERE",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - aeropuerto",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 21,
-    "accepted_answers": [
-      {
-        "id": 10211,
-        "question_text": "¿Dónde está la puerta de embarque doce?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10212,
-        "question_text": "Dónde está la puerta de embarque",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10213,
-        "question_text": "¿Dónde queda la puerta de embarque número doce?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10214,
-        "question_text": "¿Por dónde está la puerta doce?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10211,
-        "hint_order": 1,
-        "hint_text": "Para localização de lugares, use '¿Dónde está...?' ou '¿Dónde queda...?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10212,
-        "hint_order": 2,
-        "hint_text": "Vocabulário: 'la puerta de embarque' (o portão de embarque).",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10213,
-        "hint_order": 3,
-        "hint_text": "¿Dónde está la puerta de embarque doce?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1022,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "Nuestro vuelo hacia Ciudad de México sale a las cuatro de la tarde.",
-    "context_text": "Pergunte a que horas sai o voo para a Cidade do México.",
-    "question_type": "WH_WHEN",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - vuelos",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 22,
-    "accepted_answers": [
-      {
-        "id": 10221,
-        "question_text": "¿A qué hora sale el vuelo?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10222,
-        "question_text": "A qué hora sale el vuelo",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10223,
-        "question_text": "¿A qué hora sale nuestro vuelo?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10224,
-        "question_text": "¿Cuándo sale el vuelo a Ciudad de México?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10221,
-        "hint_order": 1,
-        "hint_text": "Use '¿A qué hora sale...?' com o verbo 'salir'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10222,
-        "hint_order": 2,
-        "hint_text": "Estrutura: '¿A qué hora sale el vuelo?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10223,
-        "hint_order": 3,
-        "hint_text": "¿A qué hora sale el vuelo?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1023,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "Sí, tengo una reservación a nombre de Roberto Silva por tres noches.",
-    "context_text": "Pergunte ao hóspede se ele tem uma reserva no hotel.",
-    "question_type": "YES_NO",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "sí/no - hotel y reservas",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 23,
-    "accepted_answers": [
-      {
-        "id": 10231,
-        "question_text": "¿Tiene una reservación?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10232,
-        "question_text": "Tiene una reservación",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10233,
-        "question_text": "¿Tienes una reserva en el hotel?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10234,
-        "question_text": "¿Tiene usted una reservación?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10231,
-        "hint_order": 1,
-        "hint_text": "Na América Latina usa-se muito 'reservación' além de 'reserva'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10232,
-        "hint_order": 2,
-        "hint_text": "Comece com: '¿Tiene una reservación?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10233,
-        "hint_order": 3,
-        "hint_text": "¿Tiene una reservación?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1024,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "El taxi desde el aeropuerto hasta el centro cuesta veinte dólares.",
-    "context_text": "Pergunte quanto custa o táxi do aeroporto até o centro.",
+    "category_id": 30,
+    "answer_text": "El libro cuesta veinte euros.",
+    "context_text": null,
     "question_type": "WH_HOW_MUCH",
     "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - transporte en viaje",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 24,
-    "accepted_answers": [
-      {
-        "id": 10241,
-        "question_text": "¿Cuánto cuesta el taxi al centro?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10242,
-        "question_text": "Cuánto cuesta el taxi",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10243,
-        "question_text": "¿Cuánto cuesta el taxi desde el aeropuerto?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10244,
-        "question_text": "¿Cuánto sale el taxi hasta el centro?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10241,
-        "hint_order": 1,
-        "hint_text": "Para perguntar preços no singular, use '¿Cuánto cuesta...?' ou '¿Cuánto sale...?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10242,
-        "hint_order": 2,
-        "hint_text": "Estrutura: '¿Cuánto cuesta el taxi al centro?'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10243,
-        "hint_order": 3,
-        "hint_text": "¿Cuánto cuesta el taxi al centro?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1025,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "El motivo de mi viaje es asistir a una conferencia de tecnología y hacer turismo.",
-    "context_text": "Na imigração, pergunte qual é o motivo da viagem.",
-    "question_type": "WH_WHAT",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - migración y aduana",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 25,
-    "accepted_answers": [
-      {
-        "id": 10251,
-        "question_text": "¿Cuál es el motivo de su viaje?",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10252,
-        "question_text": "Qué motivo tiene su viaje",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10253,
-        "question_text": "¿Por qué viaja usted?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10254,
-        "question_text": "¿Qué viene a hacer al país?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10251,
-        "hint_order": 1,
-        "hint_text": "Aceita-se '¿Qué motivo tiene su viaje?' ou '¿Cuál es el motivo de su viaje?'",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10252,
-        "hint_order": 2,
-        "hint_text": "Vocabulário de imigração: 'el motivo de su viaje'.",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10253,
-        "hint_order": 3,
-        "hint_text": "¿Cuál es el motivo de su viaje?",
-        "hint_type": "answer"
-      }
-    ]
-  },
-  {
-    "id": 1026,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "¿Cuántas maletas va a documentar hoy?",
-    "context_text": "Responda que você vai despachar apenas uma mala e levar uma mochila de mão.",
-    "question_type": "WH_HOW_MANY",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "presente - equipaje",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 26,
-    "accepted_answers": [
-      {
-        "id": 10261,
-        "question_text": "Voy a documentar una sola maleta y llevo una mochila de mano.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10262,
-        "question_text": "Solo voy a despachar una maleta.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10263,
-        "question_text": "Voy a registrar una maleta y un equipaje de mano.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10261,
-        "hint_order": 1,
-        "hint_text": "No México e Colômbia diz-se 'documentar la maleta'; no Cone Sul, 'despachar la valija/maleta'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10262,
-        "hint_order": 2,
-        "hint_text": "Responda: 'Voy a documentar una sola maleta...'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10263,
-        "hint_order": 3,
-        "hint_text": "Voy a documentar una sola maleta y llevo una mochila de mano.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿Cuántas maletas va a documentar hoy?"
-  },
-  {
-    "id": 1027,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "¿El desayuno y el wifi están incluidos en la tarifa de la habitación?",
-    "context_text": "Responda que sim, o café da manhã e o Wi-Fi rápido estão incluídos.",
-    "question_type": "YES_NO",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "sí/no - servicios del hotel",
-    "difficulty_score": 1,
-    "xp_reward": 15,
-    "sort_order": 27,
-    "accepted_answers": [
-      {
-        "id": 10271,
-        "question_text": "Sí, el desayuno y el wifi están incluidos.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10272,
-        "question_text": "Sí, ambos están incluidos en la tarifa.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10273,
-        "question_text": "Sí, incluye desayuno buffet y wifi gratis.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10271,
-        "hint_order": 1,
-        "hint_text": "Use 'están incluidos' (plural masculino concordando com desayuno e wifi).",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10272,
-        "hint_order": 2,
-        "hint_text": "Responda: 'Sí, el desayuno y el wifi están incluidos.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10273,
-        "hint_order": 3,
-        "hint_text": "Sí, el desayuno y el wifi están incluidos.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "¿El desayuno y el wifi están incluidos en la tarifa de la habitación?"
-  },
-  {
-    "id": 1028,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "Puedes cambiar reales o dólares en la casa de cambio del segundo piso.",
-    "context_text": "Pergunte onde você pode trocar dinheiro no aeroporto.",
-    "question_type": "WH_WHERE",
-    "exercise_mode": "QUESTION_FROM_ANSWER",
-    "grammar_focus": "presente - cambio de moneda",
+    "grammar_focus": "costar - precios",
     "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 28,
+    "xp_reward": 10,
+    "sort_order": 2,
     "accepted_answers": [
       {
-        "id": 10281,
-        "question_text": "¿Dónde puedo cambiar dinero?",
+        "id": 1001,
+        "question_text": "¿Cuánto cuesta el libro?",
         "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1002,
+        "question_text": "¿Cuánto vale el libro?",
+        "is_primary": false,
         "match_threshold": 0.8
-      },
-      {
-        "id": 10282,
-        "question_text": "Dónde puedo cambiar dinero",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10283,
-        "question_text": "¿Dónde hay una casa de cambio?",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10284,
-        "question_text": "¿En dónde puedo cambiar dólares?",
-        "is_primary": false,
-        "match_threshold": 0.78
       }
     ],
     "hints": [
       {
-        "id": 10281,
+        "id": 1001,
         "hint_order": 1,
-        "hint_text": "Combine '¿Dónde...?' + 'puedo cambiar dinero?'.",
+        "hint_text": "Pergunte sobre preço.",
         "hint_type": "structural"
       },
       {
-        "id": 10282,
+        "id": 1002,
         "hint_order": 2,
-        "hint_text": "Vocabulário: 'casa de cambio', 'cambiar dinero / divisas'.",
+        "hint_text": "Use 'Cuánto cuesta'.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 10283,
+        "id": 1003,
         "hint_order": 3,
-        "hint_text": "¿Dónde puedo cambiar dinero?",
+        "hint_text": "¿Cuánto cuesta el libro?",
         "hint_type": "answer"
       }
     ]
-  },
-  {
-    "id": 1029,
-    "level_id": 1,
-    "category_id": 3,
-    "answer_text": "Disculpe, ¿cómo puedo llegar a la estación de metro más cercana?",
-    "context_text": "Responda que a pessoa deve seguir reto por duas quadras e virar à esquerda.",
-    "question_type": "WH_HOW",
-    "exercise_mode": "ANSWER_FROM_QUESTION",
-    "grammar_focus": "presente - direcciones en la ciudad",
-    "difficulty_score": 2,
-    "xp_reward": 15,
-    "sort_order": 29,
-    "accepted_answers": [
-      {
-        "id": 10291,
-        "question_text": "Sigue derecho dos cuadras y dobla a la izquierda.",
-        "is_primary": true,
-        "match_threshold": 0.8
-      },
-      {
-        "id": 10292,
-        "question_text": "Camina dos cuadras todo recto y gira a la izquierda.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      },
-      {
-        "id": 10293,
-        "question_text": "Ve derecho por esta calle dos cuadras y dobla a la izquierda.",
-        "is_primary": false,
-        "match_threshold": 0.78
-      }
-    ],
-    "hints": [
-      {
-        "id": 10291,
-        "hint_order": 1,
-        "hint_text": "Na América Latina, 'quadra/quarteirão' é 'la cuadra', e 'seguir reto' é 'seguir derecho'.",
-        "hint_type": "structural"
-      },
-      {
-        "id": 10292,
-        "hint_order": 2,
-        "hint_text": "Use: 'Sigue derecho dos cuadras y dobla a la izquierda.'",
-        "hint_type": "vocabulary"
-      },
-      {
-        "id": 10293,
-        "hint_order": 3,
-        "hint_text": "Sigue derecho dos cuadras y dobla a la izquierda.",
-        "hint_type": "answer"
-      }
-    ],
-    "prompt_text": "Disculpe, ¿cómo puedo llegar a la estación de metro más cercana?"
   }
 ]

@@ -20,18 +20,18 @@ enum class QuestionType {
     CHOICE;       // Do you prefer tea or coffee?
 
     fun displayName(): String = when (this) {
-        WH_WHAT     -> "Pregunta con 'Qué'"
-        WH_WHERE    -> "Pregunta con 'Dónde'"
-        WH_WHEN     -> "Pregunta con 'Cuándo'"
-        WH_WHO      -> "Pregunta con 'Quién'"
-        WH_WHY      -> "Pregunta con 'Por qué'"
-        WH_HOW      -> "Pregunta con 'Cómo'"
-        WH_HOW_MUCH -> "Pregunta con 'Cuánto/a'"
-        WH_HOW_MANY -> "Pregunta con 'Cuántos/as'"
-        WH_WHICH    -> "Pregunta con 'Cuál/es'"
-        YES_NO      -> "Pregunta de Sí/No"
-        TAG         -> "Pregunta de confirmación (¿verdad? / ¿no?)"
-        INDIRECT    -> "Pregunta indirecta"
-        CHOICE      -> "Pregunta de opción"
+        WH_WHAT     -> "Pergunta (Qué)"
+        WH_WHERE    -> "Pergunta (Dónde)"
+        WH_WHEN     -> "Pergunta (Cuándo)"
+        WH_WHO      -> "Pergunta (Quién)"
+        WH_WHY      -> "Pergunta (Por qué)"
+        WH_HOW      -> "Pergunta (Cómo)"
+        WH_HOW_MUCH -> "Pergunta (Cuánto/a)"
+        WH_HOW_MANY -> "Pergunta (Cuántos/as)"
+        WH_WHICH    -> "Pergunta (Cuál)"
+        YES_NO      -> "Pergunta Sim/Não"
+        TAG         -> "Tag question"
+        INDIRECT    -> "Pergunta indireta"
+        CHOICE      -> "Pergunta de escolha"
     }
 }

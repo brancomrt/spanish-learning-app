@@ -108,7 +108,7 @@ class ProgressRepositoryImpl @Inject constructor(
      * Requisito 5.1: registra atividade no dia para o streak.
      * Requisito 6.1: mantém exercisesCompleted e accuracyRate atualizados.
      */
-    override suspend fun updateProgressWithLevel(
+    suspend fun updateProgressWithLevel(
         userId: Long,
         levelId: Int,
         categoryId: Int,
@@ -118,7 +118,7 @@ class ProgressRepositoryImpl @Inject constructor(
         updateProgress(userId, attemptResult)
 
         val result = attemptResult.validationResult
-        val isCorrect = result.status == ValidationStatus.CORRECT || result.status == ValidationStatus.TOO_CLOSE
+        val isCorrect = result.status == ValidationStatus.CORRECT
 
         // Buscar progresso existente ou criar zerado
         val existing = progressDao.getProgressByUserLevelAndCategory(userId, levelId, categoryId)
@@ -193,6 +193,20 @@ class ProgressRepositoryImpl @Inject constructor(
             longestStreak    = newLongest,
             lastActivityDate = today,
         )
+    }
+
+    override suspend fun recordPracticeXp(userId: Long, xpEarned: Int) {
+        if (xpEarned > 0) {
+            val profile = userProfileDao.getProfile(userId).first()
+            val current = profile ?: UserProfileEntity(id = userId)
+            userProfileDao.upsert(
+                current.copy(
+                    totalXp      = current.totalXp + xpEarned,
+                    lastActiveAt = System.currentTimeMillis(),
+                )
+            )
+        }
+        updateStreak(userId)
     }
 
     // ─── checkAchievements ───────────────────────────────────────────────────

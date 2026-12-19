@@ -43,6 +43,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.spanishlearning.app.domain.model.Achievement
 import com.spanishlearning.app.domain.model.UserStats
+import com.spanishlearning.app.ui.components.LoadingAnimation
 import com.spanishlearning.app.ui.summary.toDisplayName
 
 /**
@@ -107,7 +108,7 @@ fun ProgressScreen(
                     .padding(paddingValues),
                 contentAlignment = Alignment.Center
             ) {
-                CircularProgressIndicator()
+                LoadingAnimation(size = 120.dp)
             }
         } else {
             LazyColumn(

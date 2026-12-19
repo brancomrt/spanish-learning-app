@@ -1,7 +1,7 @@
 package com.spanishlearning.app.domain.validation
 
 /**
- * Calcula similaridade semântica entre dois textos normalizados.
+ * Calcula similaridade semântica entre dois textos normalizados em espanhol.
  *
  * Combina Jaccard similarity (peso 60%) com bigram similarity (peso 40%)
  * para produzir um score de correspondência entre textos.
@@ -13,43 +13,97 @@ package com.spanishlearning.app.domain.validation
 class SemanticMatcher {
 
     /**
+     * Mapa conservador de sinônimos e equivalências comuns em espanhol (normalizados, sem acentos).
+     * Aplicado de forma simétrica em ambos os textos antes do cálculo de
+     * Jaccard e bigramas para aceitar variações naturais de vocabulário (ex: ES vs LATAM).
+     */
+    private val synonyms: Map<String, String> = mapOf(
+        "profesion" to "trabajo",
+        "ocupacion" to "trabajo",
+        "empleo" to "trabajo",
+        "precio" to "costo",
+        "valor" to "costo",
+        "empezar" to "comenzar",
+        "iniciar" to "comenzar",
+        "terminar" to "finalizar",
+        "acabar" to "finalizar",
+        "grande" to "enorme",
+        "pequeno" to "chico",
+        "pequena" to "chica",
+        "filme" to "pelicula",
+        "adquirir" to "comprar",
+        "asistir" to "ayudar",
+        "requerir" to "necesitar",
+        "hogar" to "casa",
+        "vivienda" to "casa",
+        "conversar" to "hablar",
+        "platicar" to "hablar",
+        "pueblo" to "ciudad",
+        "contento" to "feliz",
+        "alegre" to "feliz",
+        "infeliz" to "triste",
+        "cierto" to "correcto",
+        "equivocado" to "incorrecto",
+        "veloz" to "rapido",
+        "carro" to "coche",
+        "auto" to "coche",
+        "automovil" to "coche",
+        "chicos" to "ninos",
+        "celular" to "telefono",
+        "movil" to "telefono",
+        "fotografia" to "foto",
+        "imagen" to "foto",
+        "contestacion" to "respuesta",
+        "fallo" to "error",
+        "equivocacion" to "error",
+        "inconveniente" to "problema",
+        "manera" to "forma",
+        "metodo" to "forma",
+        "motivo" to "razon",
+        "causa" to "razon",
+        "agenda" to "horario",
+        "companero" to "colega",
+        "gerente" to "jefe",
+        "comprador" to "cliente"
+    )
+
+    private val optionalFillers: Set<String> = setOf("un", "una", "el", "la")
+
+    /**
      * Calcula score de similaridade entre dois textos normalizados.
-     *
-     * Precondição: text1 e text2 são strings normalizadas (lowercase, sem pontuação extra)
-     * Postcondição: resultado em [0.0, 1.0]
-     *   - 1.0 = idênticos
-     *   - 0.0 = sem palavras em comum
      */
     fun score(text1: String, text2: String): Float {
         if (text1 == text2) return 1.0f
         if (text1.isEmpty() || text2.isEmpty()) return 0.0f
 
-        val words1 = text1.split(" ").toSet()
-        val words2 = text2.split(" ").toSet()
+        val tokens1 = canonicalizeTokens(text1)
+        val tokens2 = canonicalizeTokens(text2)
+        if (tokens1 == tokens2) return 1.0f
 
-        // Jaccard similarity: interseção / união dos conjuntos de palavras
+        val words1 = tokens1.toSet()
+        val words2 = tokens2.toSet()
+
         val intersection = words1.intersect(words2).size.toFloat()
         val union = words1.union(words2).size.toFloat()
         val jaccardScore = intersection / union
 
-        // Bigram similarity: interseção / max(tamanho) dos conjuntos de bigramas
-        val bigrams1 = toBigrams(text1)
-        val bigrams2 = toBigrams(text2)
+        val bigrams1 = toBigrams(tokens1)
+        val bigrams2 = toBigrams(tokens2)
         val bigramIntersection = bigrams1.intersect(bigrams2).size.toFloat()
         val bigramUnion = maxOf(bigrams1.size, bigrams2.size).toFloat()
         val bigramScore = if (bigramUnion > 0) bigramIntersection / bigramUnion else 0f
 
-        // Peso: 60% Jaccard + 40% bigrams
         return (jaccardScore * 0.6f + bigramScore * 0.4f).coerceIn(0f, 1f)
     }
 
-    /**
-     * Gera o conjunto de bigramas (pares de palavras consecutivas) de um texto.
-     *
-     * Ex: "what is your name" → {"what is", "is your", "your name"}
-     */
-    private fun toBigrams(text: String): Set<String> {
-        val words = text.split(" ")
-        return words.zipWithNext { a, b -> "$a $b" }.toSet()
+    private fun canonicalizeTokens(text: String): List<String> {
+        val mapped = text.split(" ")
+            .filter { it.isNotEmpty() }
+            .map { token -> synonyms[token] ?: token }
+        val withoutFillers = mapped.filter { it !in optionalFillers }
+        return if (withoutFillers.isNotEmpty()) withoutFillers else mapped
     }
+
+    private fun toBigrams(words: List<String>): Set<String> =
+        words.zipWithNext { a, b -> "$a $b" }.toSet()
 }

@@ -46,19 +46,19 @@ import androidx.compose.ui.unit.dp
 // Constantes do exercício de exemplo
 // ---------------------------------------------------------------------------
 
-/** Resposta em espanhol exibida durante o tutorial (Req. 14.8). */
-private const val EXAMPLE_ANSWER = "Me llamo María."
+/** Resposta em espanhol exibida durante o tutorial — conteúdo em espanhol (Req. 14.8). */
+private const val EXAMPLE_ANSWER = "Mi nombre es María."
 
 /**
- * Validação simplificada para o onboarding: a pergunta deve começar com "como", "cómo",
- * "cual" ou "cuál" (ignorando "¿" inicial e caixa).
+ * Validação simplificada para o onboarding: a pergunta deve começar com "cuál"/"cual"/"cómo"/"como"/"qué"/"que"
+ * (ignorando "¿" inicial e maiúsculas). Não utiliza o ValidationEngine completo para não sobrecarregar
+ * o tutorial com lógica de produção.
  */
 private fun isAnswerAccepted(userQuestion: String): Boolean {
-    val cleaned = userQuestion.trim().lowercase().removePrefix("¿").trim()
-    return cleaned.startsWith("como") ||
-        cleaned.startsWith("cómo") ||
-        cleaned.startsWith("cual") ||
-        cleaned.startsWith("cuál")
+    val clean = userQuestion.trim().trimStart('¿').trim().lowercase()
+    return clean.startsWith("cuál") || clean.startsWith("cual") ||
+        clean.startsWith("cómo") || clean.startsWith("como") ||
+        clean.startsWith("qué") || clean.startsWith("que")
 }
 
 // ---------------------------------------------------------------------------
@@ -77,14 +77,14 @@ private enum class OnboardingStep { WELCOME, EXERCISE, COMPLETION }
  *
  * Fluxo de três etapas (Req. 14.3):
  * 1. **Boas-vindas** — explica a mecânica em português.
- * 2. **Exercício** — exibe a resposta em espanhol e captura a pergunta do usuário.
+ * 2. **Exercício** — exibe a resposta em inglês e captura a pergunta do usuário.
  * 3. **Conclusão** — parabeniza e oferece botão para a HomeScreen.
  *
  * Registro de conclusão (Req. 14.5 / 14.6 / 14.7):
  * - Ocorre **antes** de invocar [onTutorialCompleted] ou [onSkip],
  *   gravando `onboarding_completed = true` no SharedPreferences.
  *
- * Textos de interface em português; conteúdo do exercício em espanhol (Req. 14.8).
+ * Textos de interface em português; conteúdo do exercício em inglês (Req. 14.8).
  *
  * @param onTutorialCompleted Callback chamada após o usuário completar o exercício.
  * @param onSkip              Callback chamada quando o usuário pressiona "Pular Tutorial".
@@ -202,7 +202,7 @@ private fun WelcomeStep(onNext: () -> Unit) {
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "¡Bienvenido! 👋",
+            text = "Bem-vindo! 👋",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center
@@ -224,14 +224,14 @@ private fun WelcomeStep(onNext: () -> Unit) {
                 )
                 Spacer(modifier = Modifier.height(12.dp))
                 Text(
-                    text = "Você verá uma resposta ou pergunta em espanhol latino (voltada para TI e cotidiano) " +
-                        "e deverá formular a pergunta ou resposta correspondente.",
+                    text = "Você verá uma resposta em espanhol e deverá digitar " +
+                        "a pergunta correspondente.",
                     style = MaterialTheme.typography.bodyLarge
                 )
                 Spacer(modifier = Modifier.height(12.dp))
                 Text(
-                    text = "Por exemplo: se a resposta for \u201cMe llamo María.\u201d, " +
-                        "a pergunta esperada \u00e9 \u201c¿Cómo te llamas?\u201d",
+                    text = "Por exemplo: se a resposta for \u201cMi nombre es María.\u201d, " +
+                        "a pergunta esperada \u00e9 \u201c¿Cuál es tu nombre?\u201d",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -268,7 +268,8 @@ private fun WelcomeStep(onNext: () -> Unit) {
 // ---------------------------------------------------------------------------
 
 /**
- * Segunda etapa: exibe [answerText] em espanhol, campo de entrada e botão de submissão.
+ * Segunda etapa: exibe [answerText] em inglês, campo de entrada e botão de submissão.
+ * Validação simplificada verifica se a resposta começa com "what" (Req. 14.4).
  */
 @Composable
 private fun ExerciseStep(
@@ -303,7 +304,7 @@ private fun ExerciseStep(
 
         Spacer(modifier = Modifier.height(28.dp))
 
-        // Resposta em espanhol — conteúdo do exercício (Req. 14.8)
+        // Resposta em inglês — conteúdo do exercício (Req. 14.8)
         Card(
             modifier = Modifier.fillMaxWidth(),
             colors = CardDefaults.cardColors(
@@ -347,12 +348,12 @@ private fun ExerciseStep(
             onValueChange = onUserInputChange,
             modifier = Modifier.fillMaxWidth(),
             label = { Text("Digite a pergunta em espanhol") },
-            placeholder = { Text("¿Cómo te llamas?") },
+            placeholder = { Text("¿Cuál es tu nombre?") },
             isError = showError,
             supportingText = if (showError) {
                 {
                     Text(
-                        text = "Dica: a pergunta deve começar com \"¿Cómo\" ou \"¿Cuál\".",
+                        text = "Dica: a pergunta deve começar com \"¿Cuál\" ou \"¿Cómo\".",
                         color = MaterialTheme.colorScheme.error
                     )
                 }
@@ -407,7 +408,7 @@ private fun CompletionStep(onGoHome: () -> Unit) {
         Spacer(modifier = Modifier.height(24.dp))
 
         Text(
-            text = "¡Felicidades!",
+            text = "Parabéns!",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.Center
@@ -425,7 +426,7 @@ private fun CompletionStep(onGoHome: () -> Unit) {
         Spacer(modifier = Modifier.height(12.dp))
 
         Text(
-            text = "Agora você está pronto para praticar espanhol latino para TI e cotidiano. " +
+            text = "Agora você está pronto para praticar espanhol de verdade. " +
                 "Escolha um nível e comece a aprender!",
             style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center,

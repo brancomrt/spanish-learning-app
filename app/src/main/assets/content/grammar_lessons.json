@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "levelId": 1,
+    "grammarTopic": "Ser vs Estar",
+    "title": "Verbos Ser e Estar no Presente",
+    "explanation": "Em espanhol, 'ser' indica identidade, profissão, origem e características permanentes. 'Estar' indica localização física, estados temporários e emoções.",
+    "formula": "Ser: soy/eres/es | Estar: estoy/estás/está",
+    "sortOrder": 1,
+    "iconEmoji": "📝",
+    "examples": [
+      {
+        "sentence": "Soy estudiante de español.",
+        "translation": "Eu sou estudante de espanhol.",
+        "highlight": "Soy",
+        "note": "Use 'ser' para ocupação ou identidade.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Estoy en la oficina ahora.",
+        "translation": "Estou no escritório agora.",
+        "highlight": "Estoy",
+        "note": "Use 'estar' para localização.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Madrid está en España.",
+        "translation": "Madri fica na Espanha.",
+        "highlight": "está",
+        "note": "Localização geográfica sempre usa 'estar'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Madrid es en España.",
+        "translation": "Madri fica na Espanha.",
+        "highlight": "es",
+        "note": "Erro comum do português: localização em espanhol usa 'estar', não 'ser'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "levelId": 1,
+    "grammarTopic": "Interrogativos",
+    "title": "Palavras Interrogativas e Sinais ¿...?",
+    "explanation": "Todas as perguntas em espanhol começam com '¿' e terminam com '?'. As palavras interrogativas (qué, dónde, cuándo, cómo, quién, por qué, cuánto, cuál) sempre levam acento gráfico.",
+    "formula": "¿Interrogativo + verbo conjugado + complemento?",
+    "sortOrder": 2,
+    "iconEmoji": "❓",
+    "examples": [
+      {
+        "sentence": "¿Dónde vives?",
+        "translation": "Onde você mora?",
+        "highlight": "¿Dónde",
+        "note": "Note o '¿' inicial e o acento em 'dónde'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Cómo te llamas?",
+        "translation": "Como você se chama?",
+        "highlight": "¿Cómo",
+        "note": "Use 'cómo' para perguntar o nome.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Por qué estudias español?",
+        "translation": "Por que você estuda espanhol?",
+        "highlight": "Por qué",
+        "note": "Pergunta: 'por qué' separado e com acento.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "levelId": 2,
+    "grammarTopic": "Estar + Gerundio",
+    "title": "Presente Contínuo (Estar + Gerúndio)",
+    "explanation": "Para descrever ações acontecendo agora, combine 'estar' no presente com o gerúndio (-ando para verbos -ar; -iendo para verbos -er/-ir).",
+    "formula": "estar (presente) + verbo (-ando / -iendo)",
+    "sortOrder": 1,
+    "iconEmoji": "⏳",
+    "examples": [
+      {
+        "sentence": "Estoy estudiando español.",
+        "translation": "Estou estudando espanhol.",
+        "highlight": "estudiando",
+        "note": "Verbos em -ar formam -ando.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "El sistema está funcionando bien.",
+        "translation": "O sistema está funcionando bem.",
+        "highlight": "funcionando",
+        "note": "Ação em andamento.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Estamos aprendiendo rápido.",
+        "translation": "Estamos aprendendo rápido.",
+        "highlight": "aprendiendo",
+        "note": "Verbos em -er/-ir formam -iendo.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "levelId": 3,
+    "grammarTopic": "Pretérito Indefinido",
+    "title": "Passado Pontual (Pretérito Indefinido)",
+    "explanation": "Usado para ações concluídas em um momento específico do passado (ayer, la semana pasada, en 2024).",
+    "formula": "Verbos -ar: -é, -aste, -ó | -er/-ir: -í, -iste, -ió",
+    "sortOrder": 1,
+    "iconEmoji": "⏪",
+    "examples": [
+      {
+        "sentence": "Ayer trabajé desde casa.",
+        "translation": "Ontem trabalhei de casa.",
+        "highlight": "trabajé",
+        "note": "1ª pessoa do singular em -ar termina em -é.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Compraste el boleto?",
+        "translation": "Você comprou a passagem?",
+        "highlight": "Compraste",
+        "note": "2ª pessoa do singular termina em -aste.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Fuimos al mercado temprano.",
+        "translation": "Fomos ao mercado cedo.",
+        "highlight": "Fuimos",
+        "note": "'Ir' e 'ser' compartilham o irregular 'fui, fuiste, fue, fuimos'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "levelId": 4,
+    "grammarTopic": "Por vs Para",
+    "title": "Diferença entre Por e Para",
+    "explanation": "'Por' indica causa, motivo, meio ou duração. 'Para' indica finalidade, destinatário, direção ou prazo.",
+    "formula": "por (causa/meio) vs para (objetivo/destino/prazo)",
+    "sortOrder": 1,
+    "iconEmoji": "🧭",
+    "examples": [
+      {
+        "sentence": "Gracias por tu ayuda.",
+        "translation": "Obrigado pela sua ajuda.",
+        "highlight": "por",
+        "note": "Causa/motivo de agradecimento usa 'por'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Este informe es para mañana.",
+        "translation": "Este relatório é para amanhã.",
+        "highlight": "para",
+        "note": "Prazo usa 'para'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Estudio español para viajar.",
+        "translation": "Estudo espanhol para viajar.",
+        "highlight": "para",
+        "note": "Finalidade usa 'para'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "levelId": 5,
+    "grammarTopic": "Presente de Subjuntivo",
+    "title": "Introdução ao Subjuntivo",
+    "explanation": "O subjuntivo expressa desejos, dúvidas, conselhos ou necessidades após 'quiero que', 'espero que', 'es importante que'.",
+    "formula": "-ar → e/es/e/emos/en | -er/-ir → a/as/a/amos/an",
+    "sortOrder": 1,
+    "iconEmoji": "✨",
+    "examples": [
+      {
+        "sentence": "Espero que tengas un buen día.",
+        "translation": "Espero que você tenha um bom dia.",
+        "highlight": "tengas",
+        "note": "Desejo após 'espero que'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Es necesario que revisemos el código.",
+        "translation": "É necessário que revisemos o código.",
+        "highlight": "revisemos",
+        "note": "Expressão impessoal de necessidade.",
+        "isCorrect": true
+      }
+    ]
+  }
+]

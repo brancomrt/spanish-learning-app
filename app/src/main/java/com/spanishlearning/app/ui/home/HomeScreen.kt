@@ -1,5 +1,10 @@
 package com.spanishlearning.app.ui.home
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,12 +14,14 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -44,9 +51,11 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -58,7 +67,15 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.spanishlearning.app.domain.model.Level
+import com.spanishlearning.app.ui.components.ExpressiveOrganicBadge
+import com.spanishlearning.app.ui.components.expressivePressMotion
+import com.spanishlearning.app.ui.components.rememberMorphingCornerShape
 import com.spanishlearning.app.domain.model.UserStats
+import com.spanishlearning.app.ui.components.ErrorState
+import com.spanishlearning.app.ui.components.HapticType
+import com.spanishlearning.app.ui.components.LoadingAnimation
+import com.spanishlearning.app.ui.components.rememberHapticFeedback
+import com.spanishlearning.app.ui.theme.LocalStrings
 
 // ---------------------------------------------------------------------------
 // Navigation route constants
@@ -74,6 +91,21 @@ object HomeNavRoutes {
     const val SRS_REVIEW = "srs_review"
     const val DRILLING = "drilling"
     const val VOCABULARY = "vocabulary"
+
+    /** Rota para a tela de revisão de erros. */
+    const val ERROR_REVIEW = "error_review"
+    
+    // Learning Methodology Features
+    const val DAILY_CHALLENGES = "daily_challenges"
+    const val MICROLEARNING = "microlearning"
+    const val LISTENING_FIRST = "listening_first"
+    const val SHADOWING = "shadowing/1/0"
+    
+    // v1.28.0 Features
+    const val FLASHCARDS = "flashcards"
+    const val DICTATION = "dictation"
+    const val GRAMMAR_LESSONS = "grammar_lessons"
+    const val PRONUNCIATION = "pronunciation"
 }
 
 // ---------------------------------------------------------------------------
@@ -115,7 +147,16 @@ fun HomeScreen(
             onSettingsClick = { navController.navigate(HomeNavRoutes.SETTINGS) },
             onReviewClick = { navController.navigate(HomeNavRoutes.SRS_REVIEW) },
             onVocabularyClick = { navController.navigate(HomeNavRoutes.VOCABULARY) },
-            onDrillingClick = { navController.navigate(HomeNavRoutes.DRILLING) }
+            onDrillingClick = { navController.navigate(HomeNavRoutes.DRILLING) },
+            onErrorReviewClick = { navController.navigate(HomeNavRoutes.ERROR_REVIEW) },
+            onDailyChallengesClick = { navController.navigate(HomeNavRoutes.DAILY_CHALLENGES) },
+            onMicrolearningClick = { navController.navigate(HomeNavRoutes.MICROLEARNING) },
+            onListeningFirstClick = { navController.navigate(HomeNavRoutes.LISTENING_FIRST) },
+            onShadowingClick = { navController.navigate(HomeNavRoutes.SHADOWING) },
+            onFlashcardsClick = { navController.navigate(HomeNavRoutes.FLASHCARDS) },
+            onDictationClick = { navController.navigate(HomeNavRoutes.DICTATION) },
+            onGrammarClick = { navController.navigate(HomeNavRoutes.GRAMMAR_LESSONS) },
+            onPronunciationClick = { navController.navigate(HomeNavRoutes.PRONUNCIATION) }
         )
     }
 }
@@ -132,14 +173,16 @@ fun HomeScreen(
  * - Card de streak com emoji de fogo e dias seguidos (Req. 5.6).
  * - Card de estatísticas gerais (XP total, nível atual, exercícios concluídos).
  * - Card "Revisar Agora" com badge de contagem — visível apenas quando dueCardCount > 0 (Req. 16.6, 18.4).
+ * - Card "Revisar Erros" com badge de contagem — visível apenas quando errorExerciseCount > 0.
  * - Botão "Continuar Estudando" para navegar ao seletor de níveis.
  * - Linha de acesso rápido aos níveis desbloqueados (quando disponíveis) (Req. 6.3).
  *
- * @param uiState         Estado atual da HomeScreen.
- * @param onStudyClick    Callback ao pressionar "Continuar Estudando".
- * @param onProgressClick Callback ao pressionar o ícone de progresso.
- * @param onSettingsClick Callback ao pressionar o ícone de configurações.
- * @param onReviewClick   Callback ao pressionar "Revisar Agora" (Req. 16.6, 18.4).
+ * @param uiState           Estado atual da HomeScreen.
+ * @param onStudyClick      Callback ao pressionar "Continuar Estudando".
+ * @param onProgressClick   Callback ao pressionar o ícone de progresso.
+ * @param onSettingsClick   Callback ao pressionar o ícone de configurações.
+ * @param onReviewClick     Callback ao pressionar "Revisar Agora" (Req. 16.6, 18.4).
+ * @param onErrorReviewClick Callback ao pressionar "Revisar Erros".
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -150,14 +193,27 @@ fun HomeContent(
     onSettingsClick: () -> Unit,
     onReviewClick: () -> Unit,
     onVocabularyClick: () -> Unit = {},
-    onDrillingClick: () -> Unit = {}
+    onDrillingClick: () -> Unit = {},
+    onErrorReviewClick: () -> Unit = {},
+    onDailyChallengesClick: () -> Unit = {},
+    onMicrolearningClick: () -> Unit = {},
+    onListeningFirstClick: () -> Unit = {},
+    onShadowingClick: () -> Unit = {},
+    onFlashcardsClick: () -> Unit = {},
+    onDictationClick: () -> Unit = {},
+    onGrammarClick: () -> Unit = {},
+    onPronunciationClick: () -> Unit = {}
 ) {
+    val haptic = rememberHapticFeedback()
+    val strings = LocalStrings.current
+    val isEn = strings.back == "Back"
+
     Scaffold(
         topBar = {
             TopAppBar(
                 title = {
                     Text(
-                        text = "Español Latino",
+                        text = strings.appName,
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold
                     )
@@ -166,13 +222,13 @@ fun HomeContent(
                     IconButton(onClick = onProgressClick) {
                         Icon(
                             imageVector = Icons.Default.TrendingUp,
-                            contentDescription = "Ver progresso"
+                            contentDescription = strings.progress
                         )
                     }
                     IconButton(onClick = onSettingsClick) {
                         Icon(
                             imageVector = Icons.Default.Settings,
-                            contentDescription = "Configurações"
+                            contentDescription = strings.settings
                         )
                     }
                 },
@@ -190,12 +246,27 @@ fun HomeContent(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // Saudação com nome de usuário (futuro) ou mensagem padrão
-            Text(
-                text = "Bom estudo! 👋",
-                style = MaterialTheme.typography.headlineSmall,
-                fontWeight = FontWeight.SemiBold
-            )
+            // Saudação dinâmica por horário
+            val greeting = remember(isEn) {
+                val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
+                when {
+                    hour < 12 -> if (isEn) "Good morning! ☀️" else "Bom dia! ☀️"
+                    hour < 18 -> if (isEn) "Good afternoon! 👋" else "Boa tarde! 👋"
+                    else -> if (isEn) "Good evening! 🌙" else "Boa noite! 🌙"
+                }
+            }
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text(
+                    text = greeting,
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = if (isEn) "Ready to unlock your Spanish today?" else "Pronto para destravar seu espanhol hoje?",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
 
             // Hero card: nível CEFR, barra de XP, streak, exercícios (A + B)
             uiState.userStats?.let { stats ->
@@ -206,41 +277,106 @@ fun HomeContent(
             if (uiState.dueCardCount > 0) {
                 SrsReviewCard(
                     dueCardCount = uiState.dueCardCount,
-                    onReviewClick = onReviewClick
+                    onReviewClick = {
+                        haptic.perform(HapticType.LIGHT)
+                        onReviewClick()
+                    }
                 )
             }
 
-            // Botão principal "Continuar Estudando"
+            // Card "Revisar Erros" — visível apenas quando há exercícios com erros
+            if (uiState.errorExerciseCount > 0) {
+                ErrorReviewCard(
+                    errorCount = uiState.errorExerciseCount,
+                    onReviewClick = {
+                        haptic.perform(HapticType.LIGHT)
+                        onErrorReviewClick()
+                    }
+                )
+            }
+
+            // Botão principal "Continuar Estudando" com Shape Morphing + Spring Motion
+            val studyButtonInteraction = remember { MutableInteractionSource() }
             Button(
-                onClick = onStudyClick,
-                modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(16.dp)
+                onClick = {
+                    haptic.perform(HapticType.MEDIUM)
+                    onStudyClick()
+                },
+                interactionSource = studyButtonInteraction,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(54.dp)
+                    .expressivePressMotion(studyButtonInteraction),
+                shape = rememberMorphingCornerShape(
+                    interactionSource = studyButtonInteraction,
+                    restingRadius = 18.dp,
+                    pressedRadius = 28.dp
+                )
             ) {
                 Text(
-                    text = "Continuar Estudando",
+                    text = "📖  ${strings.continueStudying}",
                     style = MaterialTheme.typography.labelLarge
                 )
             }
-            // Botões secundários lado a lado
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                FilledTonalButton(
-                    onClick = onVocabularyClick,
-                    modifier = Modifier.weight(1f),
-                    shape = RoundedCornerShape(16.dp)
-                ) {
-                    Text("📚 Vocabulário", style = MaterialTheme.typography.labelMedium)
-                }
-                FilledTonalButton(
-                    onClick = onDrillingClick,
-                    modifier = Modifier.weight(1f),
-                    shape = RoundedCornerShape(16.dp)
-                ) {
-                    Text("⚡ Drilling", style = MaterialTheme.typography.labelMedium)
-                }
-            }
+
+            // ── Seção: Exercícios e Prática ───────────────────────────────────
+            StudySectionHeader(if (isEn) "Practice & Drills" else "Exercícios e Prática")
+            StudyModeGrid(
+                items = listOf(
+                    StudyModeItem("⚡", "Drilling", if (isEn) "Intensive Q&A drills" else "Exercícios de produção intensiva") {
+                        haptic.perform(HapticType.LIGHT); onDrillingClick()
+                    },
+                    StudyModeItem("⏱️", "Quick 3 min", if (isEn) "Fast daily practice" else "Sessão rápida para o dia a dia") {
+                        haptic.perform(HapticType.LIGHT); onMicrolearningClick()
+                    },
+                    StudyModeItem("📚", if (isEn) "Vocabulary" else "Vocabulário", if (isEn) "Words & meanings" else "Explore palavras e significados") {
+                        haptic.perform(HapticType.LIGHT); onVocabularyClick()
+                    },
+                    StudyModeItem("📖", if (isEn) "Grammar" else "Gramática", if (isEn) "Master Spanish rules" else "Domine as regras do espanhol") {
+                        haptic.perform(HapticType.LIGHT); onGrammarClick()
+                    },
+                ),
+                containerColor = MaterialTheme.colorScheme.secondaryContainer
+            )
+
+            // ── Seção: Escuta e Fala ──────────────────────────────────────────
+            StudySectionHeader(if (isEn) "Listening & Speaking" else "Escuta e Fala")
+            StudyModeGrid(
+                items = listOf(
+                    StudyModeItem("👂", "Listening", if (isEn) "Listen and transcribe" else "Ouça e escreva o que ouviu") {
+                        haptic.perform(HapticType.LIGHT); onListeningFirstClick()
+                    },
+                    StudyModeItem("🎤", "Shadowing", if (isEn) "Repeat for fluency" else "Repita frases para fluência") {
+                        haptic.perform(HapticType.LIGHT); onShadowingClick()
+                    },
+                    StudyModeItem("🗣️", if (isEn) "Pronunciation" else "Pronúncia", if (isEn) "Sharpen Spanish sounds" else "Aprimore os sons do espanhol") {
+                        haptic.perform(HapticType.LIGHT); onPronunciationClick()
+                    },
+                    StudyModeItem("✍️", if (isEn) "Dictation" else "Ditado", if (isEn) "Practice writing & spelling" else "Treine a escrita e ortografia") {
+                        haptic.perform(HapticType.LIGHT); onDictationClick()
+                    },
+                ),
+                containerColor = MaterialTheme.colorScheme.tertiaryContainer
+            )
+
+            // ── Seção: Memória e Revisão ──────────────────────────────────────
+            StudySectionHeader(if (isEn) "Memory & Review" else "Memória e Revisão")
+            StudyModeGrid(
+                items = listOf(
+                    StudyModeItem("📇", "Flashcards", if (isEn) "Memorize with SRS" else "Memorize com repetição espaçada") {
+                        haptic.perform(HapticType.LIGHT); onFlashcardsClick()
+                    },
+                    StudyModeItem("🧠", "SRS Review", if (isEn) "Review at ideal intervals" else "Revise no momento ideal") {
+                        haptic.perform(HapticType.LIGHT); onReviewClick()
+                    },
+                ),
+                containerColor = MaterialTheme.colorScheme.primaryContainer
+            )
+
+            // ── Desafios Diários ──────────────────────────────────────────────
+            DailyChallengeEntryCard(onClick = {
+                haptic.perform(HapticType.LIGHT); onDailyChallengesClick()
+            })
 
             // Acesso rápido aos níveis desbloqueados (Req. 6.3)
             if (uiState.unlockedLevels.isNotEmpty()) {
@@ -277,88 +413,118 @@ fun HeroCard(currentStreak: Int, stats: UserStats) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape    = RoundedCornerShape(24.dp),
-        colors   = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.primary
-        ),
-        elevation = CardDefaults.cardElevation(defaultElevation = 6.dp)
+        colors   = CardDefaults.cardColors(containerColor = Color.Transparent),
+        elevation = CardDefaults.cardElevation(defaultElevation = 8.dp)
     ) {
-        Column(
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(20.dp)
+                .background(
+                    Brush.linearGradient(
+                        colors = listOf(Color(0xFF4F46E5), Color(0xFF7C3AED))
+                    )
+                )
         ) {
-            // ── Linha superior: badge CEFR + stats ───────────────────────
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
+            // Círculos decorativos translúcidos no fundo
+            Box(
+                modifier = Modifier
+                    .size(140.dp)
+                    .align(Alignment.TopEnd)
+                    .offset(x = 32.dp, y = (-32).dp)
+                    .clip(CircleShape)
+                    .background(Color.White.copy(alpha = 0.08f))
+            )
+            Box(
+                modifier = Modifier
+                    .size(96.dp)
+                    .align(Alignment.BottomStart)
+                    .offset(x = (-24).dp, y = 24.dp)
+                    .clip(CircleShape)
+                    .background(Color.White.copy(alpha = 0.06f))
+            )
+
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(24.dp),
+                verticalArrangement = Arrangement.spacedBy(20.dp)
             ) {
-                // Badge de nível CEFR
-                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Surface(
-                        shape = RoundedCornerShape(14.dp),
-                        color = Color.White.copy(alpha = 0.18f)
-                    ) {
-                        Text(
-                            text  = cefr,
-                            style = MaterialTheme.typography.displaySmall,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = Color.White,
-                            modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
-                        )
-                    }
-                    Text(
-                        text  = levelName,
-                        style = MaterialTheme.typography.labelMedium,
-                        color = Color.White.copy(alpha = 0.75f)
-                    )
-                }
-
-                // Stats: streak e exercícios
-                Row(horizontalArrangement = Arrangement.spacedBy(28.dp)) {
-                    HeroStat(
-                        emoji = "🔥",
-                        value = "$currentStreak",
-                        label = if (currentStreak == 1) "dia" else "dias"
-                    )
-                    HeroStat(
-                        emoji = "✏️",
-                        value = "${stats.totalExercisesCompleted}",
-                        label = "exercícios"
-                    )
-                }
-            }
-
-            // ── Barra de XP ───────────────────────────────────────────────
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                // ── Linha superior: badge CEFR + stats ───────────────────────
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text(
-                        text  = "⭐ ${stats.totalXp} XP",
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = FontWeight.SemiBold,
-                        color = Color.White
+                    // Badge de nível CEFR com forma orgânica Material 3 Expressive
+                    Column(
+                        verticalArrangement = Arrangement.spacedBy(4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        ExpressiveOrganicBadge(
+                            text = cefr,
+                            containerColor = Color.White.copy(alpha = 0.22f),
+                            contentColor = Color.White
+                        )
+                        Text(
+                            text  = levelName,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Color.White.copy(alpha = 0.85f)
+                        )
+                    }
+
+                    // Stats: streak e exercícios
+                    Row(horizontalArrangement = Arrangement.spacedBy(28.dp)) {
+                        HeroStat(
+                            emoji = "🔥",
+                            value = "$currentStreak",
+                            label = if (currentStreak == 1) "dia" else "dias"
+                        )
+                        HeroStat(
+                            emoji = "✏️",
+                            value = "${stats.totalExercisesCompleted}",
+                            label = "exercícios"
+                        )
+                    }
+                }
+
+                // ── Barra de XP ───────────────────────────────────────────────
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text  = "⭐ ${stats.totalXp} XP",
+                            style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color.White
+                        )
+                        Text(
+                            text  = if (isMaxLevel) "Nível máximo 🏆"
+                                    else "próximo: $xpMax XP",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = Color.White.copy(alpha = 0.78f)
+                        )
+                    }
+                    val animatedProgress by animateFloatAsState(
+                        targetValue = progress,
+                        animationSpec = spring(
+                            dampingRatio = Spring.DampingRatioNoBouncy,
+                            stiffness = Spring.StiffnessLow
+                        ),
+                        label = "xp_spring"
                     )
-                    Text(
-                        text  = if (isMaxLevel) "Nível máximo 🏆"
-                                else "próximo: $xpMax XP",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = Color.White.copy(alpha = 0.70f)
+                    LinearProgressIndicator(
+                        progress = { animatedProgress },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(8.dp)
+                            .clip(RoundedCornerShape(4.dp)),
+                        color      = Color.White,
+                        trackColor = Color.White.copy(alpha = 0.28f)
                     )
                 }
-                LinearProgressIndicator(
-                    progress = { progress },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(8.dp)
-                        .clip(RoundedCornerShape(4.dp)),
-                    color      = Color.White,
-                    trackColor = Color.White.copy(alpha = 0.28f)
-                )
             }
         }
     }
@@ -480,6 +646,90 @@ fun SrsReviewCard(
                 colors = ButtonDefaults.filledTonalButtonColors(
                     containerColor = MaterialTheme.colorScheme.tertiary,
                     contentColor = MaterialTheme.colorScheme.onTertiary
+                )
+            ) {
+                Text(
+                    text = "Revisar",
+                    style = MaterialTheme.typography.labelMedium
+                )
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// ErrorReviewCard — "Revisar Erros" com badge
+// ---------------------------------------------------------------------------
+/**
+ * Card que exibe a contagem de exercícios com erros pendentes para revisão.
+ *
+ * Visível apenas quando errorCount > 0. Ao clicar, navega para a tela de
+ * revisão de erros onde o usuário pode praticar os exercícios que errou.
+ *
+ * @param errorCount    Número de exercícios com erros pendentes.
+ * @param onReviewClick Callback ao pressionar "Revisar".
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ErrorReviewCard(
+    errorCount: Int,
+    onReviewClick: () -> Unit
+) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.5f)
+        ),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                BadgedBox(
+                    badge = {
+                        Badge(
+                            containerColor = MaterialTheme.colorScheme.error,
+                            contentColor = MaterialTheme.colorScheme.onError
+                        ) {
+                            Text(
+                                text = if (errorCount > 99) "99+" else errorCount.toString(),
+                                style = MaterialTheme.typography.labelSmall
+                            )
+                        }
+                    }
+                ) {
+                    Text(
+                        text = "❌",
+                        style = MaterialTheme.typography.headlineMedium
+                    )
+                }
+                Column {
+                    Text(
+                        text = "Revisar Erros",
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onErrorContainer
+                    )
+                    Text(
+                        text = "$errorCount exercício${if (errorCount != 1) "s" else ""} para revisar",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onErrorContainer.copy(alpha = 0.8f)
+                    )
+                }
+            }
+            FilledTonalButton(
+                onClick = onReviewClick,
+                colors = ButtonDefaults.filledTonalButtonColors(
+                    containerColor = MaterialTheme.colorScheme.error,
+                    contentColor = MaterialTheme.colorScheme.onError
                 )
             ) {
                 Text(
@@ -620,6 +870,67 @@ fun StatItem(
 // ---------------------------------------------------------------------------
 
 /**
+ * Card de entrada para Desafios Diários na HomeScreen.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun DailyChallengeEntryCard(onClick: () -> Unit) {
+    val interactionSource = remember { MutableInteractionSource() }
+    Card(
+        onClick = onClick,
+        interactionSource = interactionSource,
+        modifier = Modifier
+            .fillMaxWidth()
+            .expressivePressMotion(interactionSource),
+        shape = rememberMorphingCornerShape(
+            interactionSource = interactionSource,
+            restingRadius = 20.dp,
+            pressedRadius = 30.dp
+        ),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.secondaryContainer
+        ),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Text(
+                    text = "🎯",
+                    style = MaterialTheme.typography.headlineMedium
+                )
+                Column {
+                    Text(
+                        text = "Desafios do Dia",
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer
+                    )
+                    Text(
+                        text = "Complete desafios e ganhe XP bônus!",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.8f)
+                    )
+                }
+            }
+            Icon(
+                imageVector = Icons.Default.TrendingUp,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSecondaryContainer
+            )
+        }
+    }
+}
+
+/**
  * Linha de acesso rápido com cards dos níveis desbloqueados.
  *
  * Requisito 6.3: exibir níveis desbloqueados na tela inicial.
@@ -728,12 +1039,14 @@ fun LevelQuickAccessCard(
 }
 
 // ---------------------------------------------------------------------------
-// LoadingIndicator — Estado de carregamento
+// LoadingIndicator — Estado de carregamento com animação Lottie
 // ---------------------------------------------------------------------------
 
 /**
  * Indicador de carregamento exibido enquanto os dados da HomeScreen estão
  * sendo buscados do repositório.
+ *
+ * Utiliza animação Lottie para uma experiência visual mais agradável.
  */
 @Composable
 fun LoadingIndicator() {
@@ -741,18 +1054,19 @@ fun LoadingIndicator() {
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
     ) {
-        CircularProgressIndicator()
+        LoadingAnimation(size = 120.dp)
     }
 }
 
 // ---------------------------------------------------------------------------
-// ErrorScreen — Estado de erro (Req. 12.7)
+// ErrorScreen — Estado de erro com animação (Req. 12.7)
 // ---------------------------------------------------------------------------
 
 /**
  * Tela de erro exibida quando o carregamento dos dados da HomeScreen falha.
  *
  * Oferece uma opção de retry para o usuário tentar novamente.
+ * Utiliza o componente ErrorState com animação Lottie.
  *
  * Requisito 12.7: exibir mensagem de erro amigável com opção de retry.
  *
@@ -764,50 +1078,108 @@ fun ErrorScreen(
     message: String,
     onRetry: () -> Unit
 ) {
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(24.dp),
-        contentAlignment = Alignment.Center
+    ErrorState(
+        message = message,
+        onRetry = onRetry
+    )
+}
+
+// ---------------------------------------------------------------------------
+// Previews
+// ---------------------------------------------------------------------------
+// StudySectionHeader, StudyModeCard, StudyModeGrid — Seções temáticas de modos
+// ---------------------------------------------------------------------------
+
+private data class StudyModeItem(
+    val emoji: String,
+    val title: String,
+    val description: String,
+    val onClick: () -> Unit
+)
+
+@Composable
+private fun StudySectionHeader(title: String) {
+    Text(
+        text = title,
+        style = MaterialTheme.typography.titleMedium,
+        fontWeight = FontWeight.Bold,
+        modifier = Modifier.padding(top = 8.dp, bottom = 2.dp)
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun StudyModeCard(
+    item: StudyModeItem,
+    containerColor: Color,
+    modifier: Modifier = Modifier
+) {
+    val interactionSource = remember { MutableInteractionSource() }
+    Card(
+        onClick = item.onClick,
+        interactionSource = interactionSource,
+        modifier = modifier.expressivePressMotion(interactionSource),
+        shape = rememberMorphingCornerShape(
+            interactionSource = interactionSource,
+            restingRadius = 20.dp,
+            pressedRadius = 30.dp
+        ),
+        colors = CardDefaults.cardColors(containerColor = containerColor),
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
     ) {
         Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
             Text(
-                text = "😕",
-                style = MaterialTheme.typography.displayMedium
+                text = item.emoji,
+                style = MaterialTheme.typography.headlineSmall
             )
             Text(
-                text = "Não foi possível carregar os dados",
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.SemiBold,
-                textAlign = TextAlign.Center
+                text = item.title,
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
             Text(
-                text = message,
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center
+                text = item.description,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.65f),
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
-            Button(onClick = onRetry) {
-                Icon(
-                    imageVector = Icons.Default.Refresh,
-                    contentDescription = null,
-                    modifier = Modifier.size(18.dp)
-                )
-                Spacer(modifier = Modifier.width(8.dp))
-                Text(text = "Tentar Novamente")
-            }
-            TextButton(onClick = onRetry) {
-                Text(text = "Recarregar")
+        }
+    }
+}
+
+@Composable
+private fun StudyModeGrid(
+    items: List<StudyModeItem>,
+    containerColor: Color
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        items.chunked(2).forEach { row ->
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                row.forEach { item ->
+                    StudyModeCard(
+                        item = item,
+                        containerColor = containerColor,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+                // Preenche o espaço se linha tiver só 1 card
+                if (row.size == 1) Spacer(modifier = Modifier.weight(1f))
             }
         }
     }
 }
 
-// ---------------------------------------------------------------------------
-// Previews
 // ---------------------------------------------------------------------------
 
 @Preview(showBackground = true)

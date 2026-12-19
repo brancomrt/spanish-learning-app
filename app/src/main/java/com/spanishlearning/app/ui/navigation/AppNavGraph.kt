@@ -15,18 +15,27 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.spanishlearning.app.ui.categoryselect.CategorySelectScreen
+import com.spanishlearning.app.ui.dailychallenge.DailyChallengeScreen
+import com.spanishlearning.app.ui.dictation.DictationScreen
+import com.spanishlearning.app.ui.drilling.DrillingScreen
+import com.spanishlearning.app.ui.errorreview.ErrorReviewScreen
+import com.spanishlearning.app.ui.flashcard.FlashcardScreen
+import com.spanishlearning.app.ui.grammar.GrammarLessonScreen
 import com.spanishlearning.app.ui.home.HomeScreen
 import com.spanishlearning.app.ui.learning.LearningSessionScreen
 import com.spanishlearning.app.ui.lesson.LessonScreen
 import com.spanishlearning.app.ui.levelselect.LevelSelectScreen
+import com.spanishlearning.app.ui.listeningfirst.ListeningFirstScreen
+import com.spanishlearning.app.ui.microlearning.MicrolearningScreen
 import com.spanishlearning.app.ui.onboarding.OnboardingTutorialScreen
-import com.spanishlearning.app.ui.drilling.DrillingScreen
+import com.spanishlearning.app.ui.progress.ProgressScreen
+import com.spanishlearning.app.ui.pronunciation.PronunciationScreen
 import com.spanishlearning.app.ui.settings.PrivacyPolicyScreen
 import com.spanishlearning.app.ui.settings.SettingsScreen
-import com.spanishlearning.app.ui.vocabulary.VocabularyScreen
-import com.spanishlearning.app.ui.progress.ProgressScreen
+import com.spanishlearning.app.ui.shadowing.ShadowingScreen
 import com.spanishlearning.app.ui.srs.SrsReviewScreen
 import com.spanishlearning.app.ui.summary.SessionSummaryScreen
+import com.spanishlearning.app.ui.vocabulary.VocabularyScreen
 
 // ---------------------------------------------------------------------------
 // Rotas
@@ -52,9 +61,28 @@ sealed class Screen(val route: String) {
     object Progress       : Screen("progress")
     object Settings       : Screen("settings")
     object SrsReview      : Screen("srs_review")
+    object ErrorReview    : Screen("error_review")
     object PrivacyPolicy  : Screen("privacy_policy")
     object Vocabulary     : Screen("vocabulary")
     object Drilling       : Screen("drilling")
+    
+    // ── Learning Methodology Features ────────────────────────────────────────
+    object ListeningFirst : Screen("listening_first") {
+        @Suppress("unused")
+        fun createRoute(levelId: Int, categoryId: Int) = route // mantido por compatibilidade
+    }
+    object Shadowing : Screen("shadowing/{levelId}/{categoryId}") {
+        fun createRoute(levelId: Int, categoryId: Int) =
+            "shadowing/$levelId/$categoryId"
+    }
+    object DailyChallenges : Screen("daily_challenges")
+    object Microlearning   : Screen("microlearning")
+    
+    // ── v1.28.0 Features ─────────────────────────────────────────────────────
+    object Flashcards      : Screen("flashcards")
+    object Dictation       : Screen("dictation")
+    object GrammarLessons  : Screen("grammar_lessons")
+    object Pronunciation   : Screen("pronunciation")
 }
 
 private const val PREFS_NAME = "app_prefs"
@@ -219,6 +247,106 @@ fun AppNavGraph(
         // Drilling
         composable(Screen.Drilling.route) {
             DrillingScreen(navController = navController)
+        }
+
+        // Error Review
+        composable(Screen.ErrorReview.route) {
+            ErrorReviewScreen(
+                onNavigateBack = { navController.popBackStack() },
+                onStartExercise = { levelId, categoryId ->
+                    navController.navigate(Screen.LearningSession.createRoute(levelId, categoryId))
+                }
+            )
+        }
+
+        // ══════════════════════════════════════════════════════════════════════
+        // Learning Methodology Features
+        // ══════════════════════════════════════════════════════════════════════
+
+        // Listening First Mode
+        composable(route = Screen.ListeningFirst.route) {
+            ListeningFirstScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // Shadowing Mode
+        composable(
+            route = Screen.Shadowing.route,
+            arguments = listOf(
+                navArgument("levelId")    { type = NavType.IntType },
+                navArgument("categoryId") { type = NavType.IntType }
+            )
+        ) { backStackEntry ->
+            val levelId = backStackEntry.arguments?.getInt("levelId") ?: 1
+            val categoryId = backStackEntry.arguments?.getInt("categoryId") ?: 0
+            ShadowingScreen(
+                levelId = levelId,
+                categoryId = categoryId,
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // Daily Challenges
+        composable(Screen.DailyChallenges.route) {
+            DailyChallengeScreen(
+                onNavigateBack = { navController.popBackStack() },
+                onNavigateToListening = {
+                    navController.navigate(Screen.ListeningFirst.route)
+                },
+                onNavigateToShadowing = {
+                    navController.navigate(Screen.Shadowing.createRoute(1, 0))
+                },
+                onNavigateToSrsReview = {
+                    navController.navigate(Screen.SrsReview.route)
+                },
+                onNavigateToExercises = {
+                    navController.navigate(Screen.LevelSelect.route)
+                },
+                onNavigateToConversation = {
+                    // TODO: Conversation Chain screen
+                    navController.navigate(Screen.LevelSelect.route)
+                }
+            )
+        }
+
+        // Microlearning
+        composable(Screen.Microlearning.route) {
+            MicrolearningScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // ══════════════════════════════════════════════════════════════════════
+        // v1.28.0 Features
+        // ══════════════════════════════════════════════════════════════════════
+
+        // Flashcards
+        composable(Screen.Flashcards.route) {
+            FlashcardScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // Dictation (Spaced Writing)
+        composable(Screen.Dictation.route) {
+            DictationScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // Grammar Lessons
+        composable(Screen.GrammarLessons.route) {
+            GrammarLessonScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        // Pronunciation
+        composable(Screen.Pronunciation.route) {
+            PronunciationScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
         }
     }
 }

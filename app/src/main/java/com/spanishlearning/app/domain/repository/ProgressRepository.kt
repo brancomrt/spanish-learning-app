@@ -34,18 +34,6 @@ interface ProgressRepository {
     suspend fun updateProgress(userId: Long, attemptResult: AttemptResult)
 
     /**
-     * Atualiza o progresso do usuário incluindo contadores de nível e categoria.
-     */
-    suspend fun updateProgressWithLevel(
-        userId: Long,
-        levelId: Int,
-        categoryId: Int,
-        attemptResult: AttemptResult
-    ) {
-        updateProgress(userId, attemptResult)
-    }
-
-    /**
      * Verifica marcos de conquistas e retorna as novas conquistas desbloqueadas.
      *
      * Verifica marcos como: primeira resposta correta, streak de 7/30 dias,
@@ -77,6 +65,11 @@ interface ProgressRepository {
      * @return O registro de streak atualizado com newStreak e longestStreak.
      */
     suspend fun updateStreak(userId: Long): StreakRecord
+
+    /**
+     * Registra XP de modos práticos livres (como Drilling) e atualiza o streak diário.
+     */
+    suspend fun recordPracticeXp(userId: Long, xpEarned: Int)
 
     /**
      * Retorna o progresso do usuário para um nível e categoria específicos.

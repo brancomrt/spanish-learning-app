@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "stage": 1,
+    "title": "En la clase",
+    "text": "Esto es un bolígrafo. Es azul. El bolígrafo está encima de la mesa.",
+    "segments": [
+      "Esto es un bolígrafo.",
+      "Es azul.",
+      "El bolígrafo está encima de la mesa."
+    ],
+    "translation": "Isto é uma caneta. É azul. A caneta está em cima da mesa.",
+    "wordCount": 14,
+    "grammarFocus": "Ser vs Estar, Artículos (un/el)"
+  },
+  {
+    "id": 2,
+    "stage": 1,
+    "title": "Presentación",
+    "text": "Me llamo Ana y vivo en Valencia. Hablo español todos los días con mis amigos.",
+    "segments": [
+      "Me llamo Ana y vivo en Valencia.",
+      "Hablo español todos los días con mis amigos."
+    ],
+    "translation": "Chamo-me Ana e moro em Valência. Falo espanhol todos os dias com meus amigos.",
+    "wordCount": 15,
+    "grammarFocus": "Presente de indicativo, Reflexivos (llamarse)"
+  },
+  {
+    "id": 3,
+    "stage": 2,
+    "title": "Por la mañana",
+    "text": "Me levanto a las siete cada día. Primero tomo café y después leo las noticias.",
+    "segments": [
+      "Me levanto a las siete cada día.",
+      "Primero tomo café y después leo las noticias."
+    ],
+    "translation": "Levanto-me às sete todos os dias. Primeiro tomo café e depois leio as notícias.",
+    "wordCount": 16,
+    "grammarFocus": "Rutina diaria, Verbos reflexivos"
+  },
+  {
+    "id": 4,
+    "stage": 3,
+    "title": "Un viaje en tren",
+    "text": "Ayer viajé a Sevilla en tren. La estación estaba llena, pero el viaje fue muy cómodo.",
+    "segments": [
+      "Ayer viajé a Sevilla en tren.",
+      "La estación estaba llena, pero el viaje fue muy cómodo."
+    ],
+    "translation": "Ontem viajei para Sevilha de trem. A estação estava cheia, mas a viagem foi muito confortável.",
+    "wordCount": 16,
+    "grammarFocus": "Pretérito indefinido e imperfecto"
+  },
+  {
+    "id": 5,
+    "stage": 4,
+    "title": "Trabajo en equipo",
+    "text": "Nuestro equipo despliega actualizaciones cada semana. La documentación clara ayuda a todos.",
+    "segments": [
+      "Nuestro equipo despliega actualizaciones cada semana.",
+      "La documentación clara ayuda a todos."
+    ],
+    "translation": "Nossa equipe implanta atualizações toda semana. A documentação clara ajuda a todos.",
+    "wordCount": 13,
+    "grammarFocus": "Posesivos, Vocabulario profesional"
+  },
+  {
+    "id": 6,
+    "stage": 5,
+    "title": "Planes futuros",
+    "text": "Espero que tengamos tiempo para revisar el proyecto antes de la reunión del viernes.",
+    "segments": [
+      "Espero que tengamos tiempo para revisar el proyecto",
+      "antes de la reunión del viernes."
+    ],
+    "translation": "Espero que tenhamos tempo para revisar o projeto antes da reunião de sexta-feira.",
+    "wordCount": 15,
+    "grammarFocus": "Presente de subjuntivo"
+  }
+]
