@@ -216,11 +216,19 @@ class GrammarParser {
     fun isIndirectQuestion(text: String): Boolean {
         val indirectStarters = listOf(
             "podrias decirme",
+            "podria decirme",
+            "podrias confirmarme",
+            "podria confirmarme",
+            "podrias explicarme",
+            "podrias indicarme",
             "puedes decirme",
             "me puedes decir",
             "me podrias decir",
+            "me podria decir",
             "sabes",
             "sabria decirme",
+            "disculpa sabes",
+            "disculpe sabe",
             "me pregunto",
             "quisiera saber",
             "me gustaria saber"

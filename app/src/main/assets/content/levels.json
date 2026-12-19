@@ -1,55 +1,55 @@
 [
   {
     "id": 1,
-    "name_key": "level_beginner",
-    "description_key": "level_beginner_desc",
+    "name_key": "A1 • Iniciante — TI & Cotidiano",
+    "description_key": "Rotina diária, apresentações, viagens, escritório e setup de trabalho",
     "min_score": 0,
-    "max_score": 100,
+    "max_score": 1000,
     "is_unlocked": true,
     "sort_order": 1
   },
   {
     "id": 2,
-    "name_key": "level_elementary",
-    "description_key": "level_elementary_desc",
-    "min_score": 0,
-    "max_score": 100,
+    "name_key": "A2 • Elementar — TI & Cotidiano",
+    "description_key": "Suporte técnico, hardware, redes, alimentação, restaurantes e saúde",
+    "min_score": 1000,
+    "max_score": 2500,
     "is_unlocked": false,
     "sort_order": 2
   },
   {
     "id": 3,
-    "name_key": "level_pre_intermediate",
-    "description_key": "level_pre_intermediate_desc",
-    "min_score": 0,
-    "max_score": 100,
+    "name_key": "A2+ • Pré-Intermediário — TI & Cotidiano",
+    "description_key": "Desenvolvimento de software, bancos de dados, cloud, compras, finanças e lazer",
+    "min_score": 2500,
+    "max_score": 5000,
     "is_unlocked": false,
     "sort_order": 3
   },
   {
     "id": 4,
-    "name_key": "level_intermediate",
-    "description_key": "level_intermediate_desc",
-    "min_score": 0,
-    "max_score": 100,
+    "name_key": "B1 • Intermediário — TI & Cotidiano",
+    "description_key": "DevOps, segurança da informação, arquitetura, moradia e relacionamentos",
+    "min_score": 5000,
+    "max_score": 10000,
     "is_unlocked": false,
     "sort_order": 4
   },
   {
     "id": 5,
-    "name_key": "level_upper_intermediate",
-    "description_key": "level_upper_intermediate_desc",
-    "min_score": 0,
-    "max_score": 100,
+    "name_key": "B2 • Avançado — TI & Cotidiano",
+    "description_key": "Agile & Scrum, SRE, microsserviços, mídia, cultura latina e meio ambiente",
+    "min_score": 10000,
+    "max_score": 20000,
     "is_unlocked": false,
     "sort_order": 5
   },
   {
     "id": 6,
-    "name_key": "level_advanced",
-    "description_key": "level_advanced_desc",
-    "min_score": 0,
-    "max_score": 100,
+    "name_key": "C1 • Proficiente — TI & Cotidiano",
+    "description_key": "Liderança técnica, System Design, escrita técnica, sociedade e expressões idiomáticas",
+    "min_score": 20000,
+    "max_score": 35000,
     "is_unlocked": false,
     "sort_order": 6
   }
