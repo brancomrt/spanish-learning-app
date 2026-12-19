@@ -831,6 +831,70 @@
       "level_id": 2,
       "category_id": 32,
       "image_url": null
+    },
+    {
+      "word": "guardar (un archivo)",
+      "definition": "salvar (um arquivo) — NÃO use 'salvar' em espanhol!",
+      "example_sentence": "Guarda el archivo de configuración antes de cerrar el editor.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "el ticket / la incidencia",
+      "definition": "o chamado / ticket de suporte ou incidente",
+      "example_sentence": "Se abrió una incidencia por caída del servicio.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "la caída del servicio",
+      "definition": "a queda / indisponibilidade do serviço",
+      "example_sentence": "Reportaron una caída del servicio en la región principal.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "la contraseña / la clave",
+      "definition": "a senha de acesso",
+      "example_sentence": "Cambia la contraseña de acceso cada noventa días.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "subir / cargar",
+      "definition": "subir / fazer upload de arquivos ou alterações",
+      "example_sentence": "Sube los cambios al entorno de pruebas antes del mediodía.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "descargar",
+      "definition": "baixar / fazer download",
+      "example_sentence": "Descarga la última imagen del contenedor desde el registro.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "el archivo de configuración",
+      "definition": "o arquivo de configuração",
+      "example_sentence": "Guarda el archivo de configuración en la carpeta del proyecto.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "el fallo / el error / el bug",
+      "definition": "a falha / o erro / o bug no sistema",
+      "example_sentence": "Hay un fallo crítico en el servidor de autenticación.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
     }
   ]
 }

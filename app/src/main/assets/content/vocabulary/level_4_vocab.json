@@ -815,6 +815,38 @@
       "level_id": 4,
       "category_id": 35,
       "image_url": null
+    },
+    {
+      "word": "hacer deploy / el despliegue",
+      "definition": "fazer deploy / implantação em produção",
+      "example_sentence": "Vamos a hacer el despliegue en producción después de la validación.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "las métricas DORA",
+      "definition": "as métricas DORA (desempenho de entrega DevOps)",
+      "example_sentence": "Medimos el rendimiento del equipo con las cuatro métricas DORA.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "el glosario técnico",
+      "definition": "o glossário técnico de termos",
+      "example_sentence": "Consultamos un glosario técnico de AWS y DevOps en LATAM.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "la tubería / el pipeline de CI/CD",
+      "definition": "o pipeline de CI/CD (integração e entrega contínua)",
+      "example_sentence": "El pipeline de CI/CD ejecutó las pruebas automáticamente.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
     }
   ]
 }

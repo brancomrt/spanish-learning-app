@@ -233,5 +233,83 @@
     "translation": "Apesar da complexidade do sistema distribuído, conseguimos explicar a solução com absoluta clareza.",
     "wordCount": 14,
     "grammarFocus": "Registro formal avanzado"
+  },
+  {
+    "id": 19,
+    "stage": 2,
+    "title": "Configuración segura",
+    "text": "Guarda el archivo de configuración y cambia la contraseña de acceso antes de salir.",
+    "segments": [
+      "Guarda el archivo de configuración",
+      "y cambia la contraseña de acceso antes de salir."
+    ],
+    "translation": "Salve o arquivo de configuração e troque a senha de acesso antes de sair.",
+    "wordCount": 14,
+    "grammarFocus": "Falso cognado guardar, Contraseña"
+  },
+  {
+    "id": 20,
+    "stage": 3,
+    "title": "Respaldo de datos",
+    "text": "¿Ya hiciste el respaldo de la base de datos? Hay un fallo crítico en el servidor.",
+    "segments": [
+      "¿Ya hiciste el respaldo de la base de datos?",
+      "Hay un fallo crítico en el servidor."
+    ],
+    "translation": "Você já fez o backup do banco de dados? Há uma falha crítica no servidor.",
+    "wordCount": 16,
+    "grammarFocus": "Respaldo, Fallo crítico"
+  },
+  {
+    "id": 21,
+    "stage": 4,
+    "title": "Staging y contenedores",
+    "text": "Descarga la última imagen del contenedor y sube los cambios al entorno de pruebas.",
+    "segments": [
+      "Descarga la última imagen del contenedor",
+      "y sube los cambios al entorno de pruebas."
+    ],
+    "translation": "Baixe a última imagem do container e suba as alterações para o ambiente de homologação.",
+    "wordCount": 14,
+    "grammarFocus": "Descargar, Subir, Entorno de pruebas"
+  },
+  {
+    "id": 22,
+    "stage": 5,
+    "title": "Incidente en producción",
+    "text": "Se abrió una incidencia por caída del servicio. Vamos a hacer el despliegue del parche.",
+    "segments": [
+      "Se abrió una incidencia por caída del servicio.",
+      "Vamos a hacer el despliegue del parche."
+    ],
+    "translation": "Foi aberto um chamado por queda do serviço. Vamos fazer o deploy da correção.",
+    "wordCount": 15,
+    "grammarFocus": "Incidencia, Despliegue"
+  },
+  {
+    "id": 23,
+    "stage": 7,
+    "title": "Métricas DORA en LATAM",
+    "text": "Medimos el flujo de trabajo con métricas DORA para acelerar cada despliegue sin perder estabilidad.",
+    "segments": [
+      "Medimos el flujo de trabajo con métricas DORA",
+      "para acelerar cada despliegue sin perder estabilidad."
+    ],
+    "translation": "Medimos o fluxo de trabalho com métricas DORA para acelerar cada deploy sem perder estabilidade.",
+    "wordCount": 15,
+    "grammarFocus": "Métricas DORA, Flujo de trabajo"
+  },
+  {
+    "id": 24,
+    "stage": 10,
+    "title": "Entrevista técnica DevOps",
+    "text": "En la entrevista de DevOps combiné arquitectura en la nube con habilidades blandas de liderazgo.",
+    "segments": [
+      "En la entrevista de DevOps combiné arquitectura en la nube",
+      "con habilidades blandas de liderazgo."
+    ],
+    "translation": "Na entrevista de DevOps combinei arquitetura em nuvem com soft skills de liderança.",
+    "wordCount": 15,
+    "grammarFocus": "Entrevistas técnicas, Habilidades blandas"
   }
 ]

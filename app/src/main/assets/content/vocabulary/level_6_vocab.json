@@ -799,6 +799,30 @@
       "level_id": 6,
       "category_id": 28,
       "image_url": "local:vocab_people.xml"
+    },
+    {
+      "word": "la cultura DevOps",
+      "definition": "a cultura DevOps de colaboração e automação",
+      "example_sentence": "La cultura DevOps une desarrollo y operaciones con responsabilidad compartida.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "el diseño de sistemas",
+      "definition": "o System Design / arquitetura em entrevistas seniores",
+      "example_sentence": "La entrevista de diseño de sistemas evalúa escalabilidad y trade-offs.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "la documentación corporativa",
+      "definition": "a documentação técnica corporativa (ex: Microsoft Learn)",
+      "example_sentence": "Leemos la documentación corporativa en español para fijar el vocabulario.",
+      "level_id": 6,
+      "category_id": 18,
+      "image_url": null
     }
   ]
 }

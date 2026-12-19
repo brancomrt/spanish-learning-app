@@ -2402,5 +2402,146 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 2041,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "Se abrió una incidencia por caída del servicio de pagos.",
+    "context_text": "Pergunte por que o chamado/incidente foi aberto.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "soporte - incidencias",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 20411,
+        "question_text": "¿Por qué se abrió una incidencia?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20412,
+        "question_text": "¿Por qué se abrió el ticket?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20411,
+        "hint_order": 1,
+        "hint_text": "Em espanhol LATAM, chamado técnico é 'ticket' ou 'incidencia'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20412,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué se abrió...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20413,
+        "hint_order": 3,
+        "hint_text": "¿Por qué se abrió una incidencia?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2042,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "Primero guarda el archivo de configuración antes de reiniciar el servicio.",
+    "context_text": "Lembre-se do falso cognato: 'salvar' arquivo em espanhol é 'guardar'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "falsos cognatos - guardar",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 20421,
+        "question_text": "¿Qué debo hacer antes de reiniciar el servicio?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20422,
+        "question_text": "¿Qué hay que guardar antes de reiniciar?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20421,
+        "hint_order": 1,
+        "hint_text": "Pergunte o que fazer antes de reiniciar.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20422,
+        "hint_order": 2,
+        "hint_text": "Use 'guardar el archivo de configuración' (não 'salvar').",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20423,
+        "hint_order": 3,
+        "hint_text": "¿Qué debo hacer antes de reiniciar el servicio?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2043,
+    "level_id": 2,
+    "category_id": 6,
+    "answer_text": "Hay un fallo crítico en el servidor y debemos cambiar la contraseña de acceso.",
+    "context_text": "Pergunte o que aconteceu no servidor.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "soporte - fallos",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 13,
+    "accepted_answers": [
+      {
+        "id": 20431,
+        "question_text": "¿Qué fallo hay en el servidor?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20432,
+        "question_text": "¿Qué pasó en el servidor?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20431,
+        "hint_order": 1,
+        "hint_text": "Em espanhol usa-se 'fallo', 'error' ou 'bug'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20432,
+        "hint_order": 2,
+        "hint_text": "Comece com '¿Qué fallo hay...?' ou '¿Qué pasó...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20433,
+        "hint_order": 3,
+        "hint_text": "¿Qué fallo hay en el servidor?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

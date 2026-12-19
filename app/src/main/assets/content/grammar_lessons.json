@@ -508,5 +508,130 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 19,
+    "levelId": 2,
+    "grammarTopic": "Falsos Cognatos e TI LATAM",
+    "title": "Falsos Cognatos e Vocabulário de TI na LATAM",
+    "explanation": "Na América Latina, termos em inglês (commit, bug, sprint, container, pipeline) são frequentemente mantidos, mas os verbos e substantivos ao redor diferem do português e do espanhol da Espanha (ex.: 'guardar' em vez de 'salvar', 'computadora' e 'celular' em vez de 'ordenador' e 'móvil').",
+    "formula": "guardar (salvar archivo) | respaldo (backup) | incidencia (ticket)",
+    "sortOrder": 4,
+    "iconEmoji": "💻",
+    "examples": [
+      {
+        "sentence": "Guarda el archivo de configuración.",
+        "translation": "Salve o arquivo de configuração (NÃO use 'salvar'!).",
+        "highlight": "Guarda",
+        "note": "'Salvar' em espanhol significa resgatar alguém/algo de perigo, nunca salvar arquivo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Se abrió una incidencia por caída del servicio.",
+        "translation": "Foi aberto um chamado por queda do serviço.",
+        "highlight": "incidencia",
+        "note": "Em suporte TI LATAM usa-se 'ticket' ou 'incidencia'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Salva el archivo de configuración.",
+        "translation": "Salve o arquivo de configuração.",
+        "highlight": "Salva",
+        "note": "Falso cognato clássico: use 'Guarda el archivo'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "levelId": 3,
+    "grammarTopic": "Cloud e Contenedores LATAM",
+    "title": "Vocabulário de Cloud, Staging e Backups",
+    "explanation": "Em times de infraestrutura e desenvolvimento na LATAM, comandos e solicitações diárias combinam verbos espanhóis precisos com conceitos de nuvem.",
+    "formula": "subir al entorno de pruebas | descargar imagen | hacer respaldo",
+    "sortOrder": 4,
+    "iconEmoji": "☁️",
+    "examples": [
+      {
+        "sentence": "Sube los cambios al entorno de pruebas.",
+        "translation": "Suba as alterações para o ambiente de homologação/staging.",
+        "highlight": "entorno de pruebas",
+        "note": "Também se usa 'staging' ou 'entorno de preproducción'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Ya hiciste el respaldo de la base de datos?",
+        "translation": "Você já fez o backup do banco de dados?",
+        "highlight": "respaldo",
+        "note": "Backup = 'respaldo' ou 'copia de seguridad'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Descarga la última imagen del contenedor.",
+        "translation": "Baixe a última imagem do container.",
+        "highlight": "Descarga",
+        "note": "Subir/cargar (upload) vs descargar (download).",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "levelId": 4,
+    "grammarTopic": "DevOps e Métricas DORA",
+    "title": "Despliegues, Pipelines e Métricas DORA",
+    "explanation": "Em cultura DevOps na América Latina, fala-se tanto 'hacer el despliegue' quanto 'hacer deploy'. Métricas DORA avaliam frequência de deploy, lead time, MTTR e taxa de falhas.",
+    "formula": "hacer el despliegue | fallo crítico | cambiar la contraseña",
+    "sortOrder": 4,
+    "iconEmoji": "🚀",
+    "examples": [
+      {
+        "sentence": "Vamos a hacer el despliegue en producción.",
+        "translation": "Vamos fazer o deploy em produção.",
+        "highlight": "despliegue",
+        "note": "Substantivo padrão na LATAM para deploy/implantação.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Hay un fallo crítico en el servidor.",
+        "translation": "Há uma falha crítica/bug no servidor.",
+        "highlight": "fallo",
+        "note": "Também se usa 'error' ou 'bug'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Cambia la contraseña de acceso.",
+        "translation": "Altere a senha de acesso.",
+        "highlight": "contraseña",
+        "note": "Senha = 'contraseña' ou 'clave'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "levelId": 6,
+    "grammarTopic": "Entrevistas Técnicas em Espanhol",
+    "title": "Entrevistas DevOps, Soft Skills e Documentação",
+    "explanation": "Para entrevistas técnicas e leitura de documentação (como Microsoft Learn em espanhol ou glossários AWS LATAM), combine clareza estrutural com vocabulário corporativo.",
+    "formula": "entrevista técnica | habilidades blandas | flujo de trabajo",
+    "sortOrder": 4,
+    "iconEmoji": "🎯",
+    "examples": [
+      {
+        "sentence": "En la entrevista técnica expliqué nuestro flujo de trabajo de CI/CD.",
+        "translation": "Na entrevista técnica expliquei nosso fluxo de trabalho de CI/CD.",
+        "highlight": "flujo de trabajo",
+        "note": "Workflow = 'flujo de trabajo'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Las habilidades blandas son clave al gestionar una caída del servicio.",
+        "translation": "As soft skills são essenciais ao gerenciar uma queda do serviço.",
+        "highlight": "habilidades blandas",
+        "note": "Soft skills = 'habilidades blandas'.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

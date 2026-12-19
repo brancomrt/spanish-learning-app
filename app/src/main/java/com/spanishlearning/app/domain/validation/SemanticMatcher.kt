@@ -64,7 +64,18 @@ class SemanticMatcher {
         "agenda" to "horario",
         "companero" to "colega",
         "gerente" to "jefe",
-        "comprador" to "cliente"
+        "comprador" to "cliente",
+        // TI / DevOps (LATAM)
+        "deploy" to "despliegue",
+        "respaldo" to "backup",
+        "ticket" to "incidencia",
+        "clave" to "contrasena",
+        "fallo" to "error",
+        "bug" to "error",
+        "cargar" to "subir",
+        "computadora" to "equipo",
+        "archivo" to "fichero",
+        "staging" to "preproduccion"
     )
 
     private val optionalFillers: Set<String> = setOf("un", "una", "el", "la")

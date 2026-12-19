@@ -1254,6 +1254,127 @@
         "Acabamos de escalar el caso para resolverlo de forma definitiva esta semana."
       ],
       "grammar": "modismos - tomar cartas en el asunto"
+    },
+    {
+      "id": 115,
+      "level": 2,
+      "lesson": 10,
+      "prompt": "¿Dónde subimos los cambios antes de producción?",
+      "context": "entorno de pruebas / staging",
+      "answer": "Sube los cambios al entorno de pruebas.",
+      "alt_answers": [
+        "Subimos los cambios al staging.",
+        "Sube los cambios al entorno de pruebas primero."
+      ],
+      "grammar": "devops - staging"
+    },
+    {
+      "id": 116,
+      "level": 2,
+      "lesson": 10,
+      "prompt": "¿Qué debo hacer con el archivo de configuración?",
+      "context": "guardar (no salvar)",
+      "answer": "Guarda el archivo de configuración.",
+      "alt_answers": [
+        "Debes guardar el archivo de configuración."
+      ],
+      "grammar": "falso cognado - guardar"
+    },
+    {
+      "id": 117,
+      "level": 2,
+      "lesson": 11,
+      "prompt": "¿Qué pasó con el servidor?",
+      "context": "fallo crítico",
+      "answer": "Hay un fallo crítico en el servidor.",
+      "alt_answers": [
+        "El servidor tiene un fallo crítico."
+      ],
+      "grammar": "soporte - fallo"
+    },
+    {
+      "id": 118,
+      "level": 2,
+      "lesson": 11,
+      "prompt": "¿Por qué se abrió un ticket?",
+      "context": "caída del servicio",
+      "answer": "Se abrió una incidencia por caída del servicio.",
+      "alt_answers": [
+        "Se abrió un ticket por caída del servicio."
+      ],
+      "grammar": "soporte - incidencia"
+    },
+    {
+      "id": 119,
+      "level": 3,
+      "lesson": 12,
+      "prompt": "¿Ya hiciste el backup?",
+      "context": "respaldo de base de datos",
+      "answer": "Sí, ya hice el respaldo de la base de datos.",
+      "alt_answers": [
+        "Sí, ya hice la copia de seguridad de la base de datos."
+      ],
+      "grammar": "bases de datos - respaldo"
+    },
+    {
+      "id": 120,
+      "level": 3,
+      "lesson": 12,
+      "prompt": "¿Qué debo hacer para probar el contenedor?",
+      "context": "descargar imagen",
+      "answer": "Descarga la última imagen del contenedor.",
+      "alt_answers": [
+        "Tienes que descargar la última imagen del contenedor."
+      ],
+      "grammar": "cloud - contenedores"
+    },
+    {
+      "id": 121,
+      "level": 4,
+      "lesson": 13,
+      "prompt": "¿Qué vamos a hacer después de las pruebas?",
+      "context": "despliegue en producción",
+      "answer": "Vamos a hacer el despliegue en producción.",
+      "alt_answers": [
+        "Vamos a hacer deploy en producción."
+      ],
+      "grammar": "devops - despliegue"
+    },
+    {
+      "id": 122,
+      "level": 4,
+      "lesson": 13,
+      "prompt": "¿Qué debo hacer con la cuenta comprometida?",
+      "context": "contraseña de acceso",
+      "answer": "Cambia la contraseña de acceso.",
+      "alt_answers": [
+        "Cambia la clave de acceso de inmediato."
+      ],
+      "grammar": "seguridad - contraseña"
+    },
+    {
+      "id": 123,
+      "level": 5,
+      "lesson": 14,
+      "prompt": "¿Qué miden las métricas DORA?",
+      "context": "despliegue y recuperación",
+      "answer": "Miden la velocidad de despliegue y la estabilidad en producción.",
+      "alt_answers": [
+        "Miden la frecuencia de despliegue y el tiempo de recuperación."
+      ],
+      "grammar": "devops - metricas dora"
+    },
+    {
+      "id": 124,
+      "level": 6,
+      "lesson": 15,
+      "prompt": "¿Qué evalúan además del código en una entrevista técnica?",
+      "context": "habilidades blandas",
+      "answer": "Evalúan las habilidades blandas y la comunicación del equipo.",
+      "alt_answers": [
+        "También evalúan las habilidades blandas."
+      ],
+      "grammar": "entrevistas - soft skills"
     }
   ]
 }

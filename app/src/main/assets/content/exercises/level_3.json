@@ -2402,5 +2402,146 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 3041,
+    "level_id": 3,
+    "category_id": 8,
+    "answer_text": "Sí, ya hice el respaldo de la base de datos antes de la migración.",
+    "context_text": "Pergunte se o colega já fez o backup (respaldo / copia de seguridad).",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "bases de datos - respaldo",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 30411,
+        "question_text": "¿Ya hiciste el respaldo de la base de datos?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30412,
+        "question_text": "¿Ya hiciste la copia de seguridad de la base de datos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30411,
+        "hint_order": 1,
+        "hint_text": "Backup em espanhol é 'respaldo' ou 'copia de seguridad'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30412,
+        "hint_order": 2,
+        "hint_text": "Use '¿Ya hiciste el respaldo...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30413,
+        "hint_order": 3,
+        "hint_text": "¿Ya hiciste el respaldo de la base de datos?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3042,
+    "level_id": 3,
+    "category_id": 9,
+    "answer_text": "Sube los cambios al entorno de pruebas y descarga la última imagen del contenedor.",
+    "context_text": "Pergunte onde subir os cambios e o que baixar.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cloud - contenedores",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 30421,
+        "question_text": "¿Dónde debo subir los cambios?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30422,
+        "question_text": "¿Adónde subo los cambios?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30421,
+        "hint_order": 1,
+        "hint_text": "Ambiente de homologação/staging é 'entorno de pruebas' ou 'staging'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30422,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde debo subir...?' ou '¿Adónde subo...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30423,
+        "hint_order": 3,
+        "hint_text": "¿Dónde debo subir los cambios?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3043,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "En la entrevista técnica evaluaron mi flujo de trabajo y mis habilidades blandas.",
+    "context_text": "Pergunte o que foi avaliado na entrevista técnica.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "entrevistas - desarrollo",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 13,
+    "accepted_answers": [
+      {
+        "id": 30431,
+        "question_text": "¿Qué evaluaron en la entrevista técnica?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30432,
+        "question_text": "¿Qué te preguntaron en la entrevista técnica?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30431,
+        "hint_order": 1,
+        "hint_text": "Soft skills em espanhol são 'habilidades blandas'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30432,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué evaluaron en la entrevista técnica?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30433,
+        "hint_order": 3,
+        "hint_text": "¿Qué evaluaron en la entrevista técnica?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

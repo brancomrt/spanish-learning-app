@@ -799,6 +799,30 @@
       "level_id": 5,
       "category_id": 26,
       "image_url": "local:vocab_home.xml"
+    },
+    {
+      "word": "la reunión diaria (daily)",
+      "definition": "a daily / reunião diária de acompanhamento",
+      "example_sentence": "En la reunión diaria comentamos los bloqueos del sprint.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "la frecuencia de despliegue",
+      "definition": "a frequência de deploy (métrica DORA)",
+      "example_sentence": "Aumentamos la frecuencia de despliegue a varias veces por día.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "la tasa de fallos en cambios",
+      "definition": "a taxa de falhas em mudanças (Change Failure Rate)",
+      "example_sentence": "Nuestra tasa de fallos en cambios bajó al cinco por ciento.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
     }
   ]
 }

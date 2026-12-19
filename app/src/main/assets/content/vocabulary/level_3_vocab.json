@@ -831,6 +831,54 @@
       "level_id": 3,
       "category_id": 34,
       "image_url": null
+    },
+    {
+      "word": "el respaldo / la copia de seguridad",
+      "definition": "o backup / cópia de segurança",
+      "example_sentence": "¿Ya hiciste el respaldo de la base de datos?",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "el entorno de pruebas (staging)",
+      "definition": "o ambiente de homologação / staging",
+      "example_sentence": "Sube los cambios al entorno de pruebas para validarlos.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "el flujo de trabajo",
+      "definition": "o fluxo de trabalho (workflow)",
+      "example_sentence": "Documentamos el flujo de trabajo de revisión de código.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "la entrevista técnica",
+      "definition": "a entrevista técnica em processo seletivo",
+      "example_sentence": "Me estoy preparando para una entrevista técnica de desarrollo.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "las habilidades blandas",
+      "definition": "as soft skills (habilidades interpessoais)",
+      "example_sentence": "En las entrevistas valoran tanto el código como las habilidades blandas.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "la imagen del contenedor",
+      "definition": "a imagem do container (Docker/OCI)",
+      "example_sentence": "Descarga la última imagen del contenedor para probar localmente.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
     }
   ]
 }

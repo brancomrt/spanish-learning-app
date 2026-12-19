@@ -176,6 +176,71 @@ object GrammarTheoryProvider {
                 "Es necesario que revisemos los datos."
             ),
             tip = "Regra prática: troque a vogal temática da conjugação normal (-ar usa E; -er/-ir usa A)."
+        ),
+
+        "devops" to GrammarTheory(
+            title = "DevOps e Cloud na LATAM",
+            explanation = "Na América Latina, termos como deploy, staging, container e pipeline convivem com verbos e substantivos próprios do espanhol técnico.",
+            structure = """
+                Deploy: hacer el despliegue / hacer deploy
+                Staging: entorno de pruebas / preproducción
+                Contenedor: descargar la imagen del contenedor
+            """.trimIndent(),
+            examples = listOf(
+                "Vamos a hacer el despliegue en producción.",
+                "Sube los cambios al entorno de pruebas.",
+                "Descarga la última imagen del contenedor."
+            ),
+            tip = "Lembre-se: salvar arquivo é 'guardar el archivo' (nunca 'salvar').",
+            britishVsAmerican = """
+                🇪🇸 España: ordenador, móvil, fichero.
+                🇲🇽 LATAM: computadora, celular, archivo, respaldo (backup).
+            """.trimIndent()
+        ),
+
+        "soporte" to GrammarTheory(
+            title = "Suporte Técnico e Incidentes (LATAM)",
+            explanation = "Vocabulário direto usado em chamados, alertas de produção e troca de credenciais na América Latina.",
+            structure = """
+                Ticket / Incidencia: Se abrió una incidencia...
+                Fallo / Error / Bug: Hay un fallo crítico...
+                Contraseña / Clave: Cambia la contraseña...
+            """.trimIndent(),
+            examples = listOf(
+                "Se abrió una incidencia por caída del servicio.",
+                "Hay un fallo crítico en el servidor.",
+                "Cambia la contraseña de acceso."
+            ),
+            tip = "Para backup use 'respaldo' ou 'copia de seguridad'."
+        ),
+
+        "falsos cognatos" to GrammarTheory(
+            title = "Falsos Cognatos em TI (PT ↔ ES)",
+            explanation = "Algumas palavras parecidas com o português têm outro sentido em espanhol técnico.",
+            structure = """
+                Salvar arquivo → Guardar (não 'salvar')
+                Backup → Respaldo / Copia de seguridad
+                Computador → Computadora (LATAM)
+            """.trimIndent(),
+            examples = listOf(
+                "Guarda el archivo de configuración.",
+                "¿Ya hiciste el respaldo de la base de datos?"
+            ),
+            tip = "Evite 'salvar el archivo' — em espanhol, 'salvar' significa resgatar de perigo."
+        ),
+
+        "entrevistas" to GrammarTheory(
+            title = "Entrevistas Técnicas & Soft Skills",
+            explanation = "Em processos seletivos na LATAM, combine termos de arquitetura/DevOps com comunicação clara e habilidades blandas.",
+            structure = """
+                Entrevista técnica + habilidades blandas
+                Flujo de trabajo (workflow) + métricas DORA
+            """.trimIndent(),
+            examples = listOf(
+                "En la entrevista técnica expliqué nuestro flujo de trabajo.",
+                "Evaluaron tanto arquitectura como habilidades blandas."
+            ),
+            tip = "Estude documentação oficial em espanhol (como Microsoft Learn e glossários AWS LATAM)."
         )
     )
 }

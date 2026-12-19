@@ -2343,5 +2343,146 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 4041,
+    "level_id": 4,
+    "category_id": 10,
+    "answer_text": "Vamos a hacer el despliegue en producción después de validar el entorno de pruebas.",
+    "context_text": "Pergunte quando ou onde será feito o deploy.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "devops - despliegue",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 40411,
+        "question_text": "¿Cuándo vamos a hacer el despliegue en producción?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40412,
+        "question_text": "¿Cuándo hacemos el deploy en producción?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40411,
+        "hint_order": 1,
+        "hint_text": "Deploy em espanhol LATAM é 'despliegue' ou 'hacer deploy'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40412,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo vamos a hacer el despliegue...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40413,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo vamos a hacer el despliegue en producción?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4042,
+    "level_id": 4,
+    "category_id": 10,
+    "answer_text": "Seguimos las métricas DORA para medir la frecuencia de despliegue y el tiempo de recuperación.",
+    "context_text": "Pergunte quais métricas o time usa para medir entrega DevOps.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "devops - metricas dora",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 40421,
+        "question_text": "¿Qué métricas usan para medir los despliegues?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40422,
+        "question_text": "¿Qué métricas siguen en DevOps?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40421,
+        "hint_order": 1,
+        "hint_text": "Métricas DORA medem entrega e estabilidade em DevOps.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40422,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué métricas usan...?' ou '¿Qué métricas siguen...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40423,
+        "hint_order": 3,
+        "hint_text": "¿Qué métricas usan para medir los despliegues?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4043,
+    "level_id": 4,
+    "category_id": 11,
+    "answer_text": "Debes cambiar la contraseña de acceso y guardar las claves en el gestor de secretos.",
+    "context_text": "Pergunte o que deve ser feito com as senhas e chaves.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "seguridad - credenciales",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 13,
+    "accepted_answers": [
+      {
+        "id": 40431,
+        "question_text": "¿Qué debo hacer con la contraseña de acceso?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40432,
+        "question_text": "¿Dónde debo guardar las claves?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40431,
+        "hint_order": 1,
+        "hint_text": "Senha = 'contraseña' ou 'clave'; salvar = 'guardar'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40432,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué debo hacer con la contraseña...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40433,
+        "hint_order": 3,
+        "hint_text": "¿Qué debo hacer con la contraseña de acceso?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

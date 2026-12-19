@@ -2296,5 +2296,99 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 5041,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "En la reunión diaria revisamos las incidencias abiertas y los bloqueos del sprint.",
+    "context_text": "Pergunte o que a equipe revisa na daily.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "agile - daily",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 50411,
+        "question_text": "¿Qué revisan en la reunión diaria?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50412,
+        "question_text": "¿Qué ven en la daily?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50411,
+        "hint_order": 1,
+        "hint_text": "Daily em espanhol pode ser 'reunión diaria' ou 'daily'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50412,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué revisan en la reunión diaria?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50413,
+        "hint_order": 3,
+        "hint_text": "¿Qué revisan en la reunión diaria?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5042,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Logramos reducir la tasa de fallos en cambios automatizando las pruebas en el pipeline.",
+    "context_text": "Pergunte como conseguiram reduzir a taxa de falhas.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "sre - dora",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 50421,
+        "question_text": "¿Cómo lograron reducir la tasa de fallos en cambios?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50422,
+        "question_text": "¿Cómo bajaron la tasa de fallos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50421,
+        "hint_order": 1,
+        "hint_text": "Use 'Cómo lograron reducir...' (métrica DORA).",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50422,
+        "hint_order": 2,
+        "hint_text": "Comece com '¿Cómo lograron reducir...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50423,
+        "hint_order": 3,
+        "hint_text": "¿Cómo lograron reducir la tasa de fallos en cambios?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

@@ -247,6 +247,17 @@ class QuestionValidationEngineImplTest {
     }
 
     @Test
+    fun `validate - accepts LATAM IT synonym variations via SemanticMatcher`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_WHEN,
+            answers = listOf("¿Cuándo hacemos el despliegue en producción?" to 0.85f)
+        )
+        val result = engine.validate("¿Cuándo hacemos el deploy en producción?", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
+
+    @Test
     fun `validate - ANSWER_FROM_QUESTION accepts full-sentence expansion of short answer`() {
         val exercise = makeExercise(
             questionType = QuestionType.YES_NO,

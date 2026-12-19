@@ -2290,5 +2290,99 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 6041,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "En la entrevista de DevOps expliqué cómo resolvimos una caída del servicio en producción.",
+    "context_text": "Pergunte o que foi explicado na entrevista técnica de DevOps.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "entrevistas - devops",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 60411,
+        "question_text": "¿Qué explicaste en la entrevista de DevOps?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60412,
+        "question_text": "¿De qué hablaste en la entrevista?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60411,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o relato de incidente na entrevista.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60412,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué explicaste en la entrevista...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60413,
+        "hint_order": 3,
+        "hint_text": "¿Qué explicaste en la entrevista de DevOps?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6042,
+    "level_id": 6,
+    "category_id": 18,
+    "answer_text": "Usamos la documentación de Microsoft Learn y un glosario técnico de LATAM como referencia.",
+    "context_text": "Pergunte quais fontes de referência usam para o vocabulário.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "redaccion tecnica - glosarios",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 60421,
+        "question_text": "¿Cuáles fuentes usan como referencia?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60422,
+        "question_text": "¿Qué documentación usan como referencia?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60421,
+        "hint_order": 1,
+        "hint_text": "Pergunte quais fontes ou documentações são usadas.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60422,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuáles fuentes usan...?' ou '¿Qué documentación usan...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60423,
+        "hint_order": 3,
+        "hint_text": "¿Cuáles fuentes usan como referencia?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]
