@@ -1829,5 +1829,475 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 1030,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Me levanto a las siete de la mañana todos los días.",
+    "context_text": "Pergunte a que horas a pessoa acorda.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "rutina - hora",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 10,
+    "accepted_answers": [
+      {
+        "id": 10301,
+        "question_text": "¿A qué hora te levantas?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10302,
+        "question_text": "¿Cuándo te levantas?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10301,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o horário de acordar.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10302,
+        "hint_order": 2,
+        "hint_text": "Use '¿A qué hora te levantas?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10303,
+        "hint_order": 3,
+        "hint_text": "¿A qué hora te levantas?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Tomo café con leche y pan tostado en el desayuno.",
+    "context_text": "Pergunte o que a pessoa toma no café da manhã.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "rutina - desayuno",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 11,
+    "accepted_answers": [
+      {
+        "id": 10311,
+        "question_text": "¿Qué desayunas?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10312,
+        "question_text": "¿Qué tomas en el desayuno?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10311,
+        "hint_order": 1,
+        "hint_text": "Pergunte o que come/bebe no desayuno.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10312,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué desayunas?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10313,
+        "hint_order": 3,
+        "hint_text": "¿Qué desayunas?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "level_id": 1,
+    "category_id": 2,
+    "answer_text": "Trabajo de lunes a viernes de nueve a cinco.",
+    "context_text": "Pergunte qual é o horário de trabalho.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "trabajo - horarios",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 12,
+    "accepted_answers": [
+      {
+        "id": 10321,
+        "question_text": "¿Cuál es tu horario de trabajo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10322,
+        "question_text": "¿Qué días trabajas?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10321,
+        "hint_order": 1,
+        "hint_text": "Pergunte o horário ou os dias de trabalho.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10322,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuál es tu horario...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10323,
+        "hint_order": 3,
+        "hint_text": "¿Cuál es tu horario de trabajo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1033,
+    "level_id": 1,
+    "category_id": 2,
+    "answer_text": "Sí, recibí tu correo electrónico esta mañana.",
+    "context_text": "Pergunte se a pessoa recebeu o e-mail.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "trabajo - comunicacion",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 13,
+    "accepted_answers": [
+      {
+        "id": 10331,
+        "question_text": "¿Recibiste mi correo electrónico?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10332,
+        "question_text": "¿Recibiste mi correo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10331,
+        "hint_order": 1,
+        "hint_text": "Formule uma pergunta Sim/Não no passado.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10332,
+        "hint_order": 2,
+        "hint_text": "Use '¿Recibiste mi correo...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10333,
+        "hint_order": 3,
+        "hint_text": "¿Recibiste mi correo electrónico?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1034,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "El vuelo a Buenos Aires sale de la puerta doce.",
+    "context_text": "Pergunte de qual portão sai o voo.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "viajes - aeropuerto",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 14,
+    "accepted_answers": [
+      {
+        "id": 10341,
+        "question_text": "¿De dónde sale el vuelo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10342,
+        "question_text": "¿De qué puerta sale el vuelo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10341,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o lugar/portão de saída.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10342,
+        "hint_order": 2,
+        "hint_text": "Use '¿De dónde sale...?' ou '¿De qué puerta...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10343,
+        "hint_order": 3,
+        "hint_text": "¿De qué puerta sale el vuelo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1035,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "Necesito una habitación individual para tres noches.",
+    "context_text": "Pergunte de que tipo de quarto ou quantas noites precisa.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "viajes - hotel",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 15,
+    "accepted_answers": [
+      {
+        "id": 10351,
+        "question_text": "¿Qué tipo de habitación necesitas?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10352,
+        "question_text": "¿Qué necesitas reservar?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10351,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre a reserva no hotel.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10352,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué tipo de habitación...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10353,
+        "hint_order": 3,
+        "hint_text": "¿Qué tipo de habitación necesitas?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1036,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Las llaves están encima de la mesa de la cocina.",
+    "context_text": "Pergunte onde estão as chaves.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "objetos - estar",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 16,
+    "accepted_answers": [
+      {
+        "id": 10361,
+        "question_text": "¿Dónde están las llaves?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10362,
+        "question_text": "¿Dónde dejaste las llaves?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10361,
+        "hint_order": 1,
+        "hint_text": "Localização usa o verbo 'estar'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10362,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde están...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10363,
+        "hint_order": 3,
+        "hint_text": "¿Dónde están las llaves?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1037,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "Mi camisa favorita es de color azul marino.",
+    "context_text": "Pergunte qual é a cor da camisa favorita.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "colores",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 17,
+    "accepted_answers": [
+      {
+        "id": 10371,
+        "question_text": "¿Cuál es el color de tu camisa favorita?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10372,
+        "question_text": "¿De qué color es tu camisa?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10371,
+        "hint_order": 1,
+        "hint_text": "Pergunte a cor usando 'Cuál' ou 'De qué color'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10372,
+        "hint_order": 2,
+        "hint_text": "Use '¿De qué color es...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10373,
+        "hint_order": 3,
+        "hint_text": "¿De qué color es tu camisa?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1038,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Voy al trabajo en autobús porque es más práctico.",
+    "context_text": "Pergunte como a pessoa vai ao trabalho.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "transporte",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 18,
+    "accepted_answers": [
+      {
+        "id": 10381,
+        "question_text": "¿Cómo vas al trabajo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10382,
+        "question_text": "¿En qué vas al trabajo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10381,
+        "hint_order": 1,
+        "hint_text": "Pergunte o meio de transporte.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10382,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cómo vas al trabajo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10383,
+        "hint_order": 3,
+        "hint_text": "¿Cómo vas al trabajo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 1039,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "El hotel está a diez minutos caminando desde la plaza.",
+    "context_text": "Pergunte onde fica o hotel ou a que distância está.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "viajes - direcciones",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 19,
+    "accepted_answers": [
+      {
+        "id": 10391,
+        "question_text": "¿Dónde está el hotel?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 10392,
+        "question_text": "¿Qué tan lejos está el hotel?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 10391,
+        "hint_order": 1,
+        "hint_text": "Pergunte a localização do hotel.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10392,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde está el hotel?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10393,
+        "hint_order": 3,
+        "hint_text": "¿Dónde está el hotel?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

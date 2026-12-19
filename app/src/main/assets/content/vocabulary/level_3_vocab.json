@@ -879,6 +879,198 @@
       "level_id": 3,
       "category_id": 9,
       "image_url": null
+    },
+    {
+      "word": "el descuento",
+      "definition": "o desconto",
+      "example_sentence": "Esta camisa tiene un veinte por ciento de descuento.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "el efectivo",
+      "definition": "o dinheiro em espécie",
+      "example_sentence": "¿Aceptan tarjeta o solo efectivo?",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "la tarjeta de crédito",
+      "definition": "o cartão de crédito",
+      "example_sentence": "Prefiero pagar con tarjeta de crédito.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "el recibo / el comprobante",
+      "definition": "o recibo / comprovante",
+      "example_sentence": "Guarda el recibo por si necesitas cambiar el producto.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "probarse",
+      "definition": "experimentar (roupas)",
+      "example_sentence": "¿Dónde puedo probarme estos pantalones?",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "caro / barato",
+      "definition": "caro / barato",
+      "example_sentence": "El boleto de tren fue más barato que el avión.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "el concierto",
+      "definition": "o show / concerto musical",
+      "example_sentence": "Fuimos a un concierto al aire libre el sábado.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": null
+    },
+    {
+      "word": "la playa",
+      "definition": "a praia",
+      "example_sentence": "Pasamos el fin de semana descansando en la playa.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": null
+    },
+    {
+      "word": "el senderismo",
+      "definition": "a trilha / caminhada na natureza",
+      "example_sentence": "Hacemos senderismo en las montañas cada mes.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": null
+    },
+    {
+      "word": "el partido",
+      "definition": "a partida / o jogo",
+      "example_sentence": "El partido de fútbol empieza a las ocho.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": null
+    },
+    {
+      "word": "tocar un instrumento",
+      "definition": "tocar um instrumento",
+      "example_sentence": "Mi hermana toca la guitarra desde pequeña.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": null
+    },
+    {
+      "word": "mío / mía",
+      "definition": "meu / minha (pronome)",
+      "example_sentence": "Este paraguas negro es mío.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "tuyo / tuya",
+      "definition": "teu / tua (pronome)",
+      "example_sentence": "¿Es tuyo este cuaderno azul?",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "suyo / suya",
+      "definition": "dele / dela / seu (pronome)",
+      "example_sentence": "La maleta grande es suya.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "nuestro / nuestra",
+      "definition": "nosso / nossa",
+      "example_sentence": "Nuestra casa tiene un jardín pequeño.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "el primo / la prima",
+      "definition": "o primo / a prima",
+      "example_sentence": "Mi prima vive en Ciudad de México.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "el tío / la tía",
+      "definition": "o tio / a tia",
+      "example_sentence": "Visitamos a mis tíos durante las vacaciones.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "el sobrino / la sobrina",
+      "definition": "o sobrinho / a sobrinha",
+      "example_sentence": "Compré un regalo para mi sobrino.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "el esposo / la esposa",
+      "definition": "o marido / a esposa",
+      "example_sentence": "Su esposo cocina muy bien comida peruana.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "amable",
+      "definition": "gentil / amável",
+      "example_sentence": "Nuestros vecinos son muy amables.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "simpatía",
+      "definition": "simpatia",
+      "example_sentence": "Me recibió con mucha simpatía.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "trabajador",
+      "definition": "trabalhador / esforçado",
+      "example_sentence": "Es una persona muy trabajadora y responsable.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "puntual",
+      "definition": "pontual",
+      "example_sentence": "Siempre llega puntual a todas las citas.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "divertido",
+      "definition": "divertido",
+      "example_sentence": "Pasamos una tarde muy divertida juntos.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
     }
   ]
 }

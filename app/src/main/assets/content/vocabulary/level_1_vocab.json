@@ -647,6 +647,142 @@
       "level_id": 1,
       "category_id": 30,
       "image_url": null
+    },
+    {
+      "word": "el horario",
+      "definition": "o horário / cronograma",
+      "example_sentence": "Mi horario de clases es por la mañana.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": null
+    },
+    {
+      "word": "la semana",
+      "definition": "a semana",
+      "example_sentence": "Esta semana tengo mucho trabajo.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": null
+    },
+    {
+      "word": "el compañero de trabajo",
+      "definition": "o colega de trabalho",
+      "example_sentence": "Mi compañero de trabajo me ayudó con el informe.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": null
+    },
+    {
+      "word": "la reunión",
+      "definition": "a reunião",
+      "example_sentence": "Tenemos una reunión importante a las diez.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": null
+    },
+    {
+      "word": "el cliente",
+      "definition": "o cliente",
+      "example_sentence": "Atendemos al cliente con mucha amabilidad.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": null
+    },
+    {
+      "word": "el equipaje / la maleta",
+      "definition": "a bagagem / a mala",
+      "example_sentence": "Mi maleta ya está lista para viajar.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": null
+    },
+    {
+      "word": "la habitación",
+      "definition": "o quarto (de hotel ou casa)",
+      "example_sentence": "Reservé una habitación con vista al mar.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": null
+    },
+    {
+      "word": "la silla",
+      "definition": "a cadeira",
+      "example_sentence": "Por favor, siéntate en esta silla.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "la puerta",
+      "definition": "a porta",
+      "example_sentence": "Cierra la puerta cuando salgas.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "la ventana",
+      "definition": "a janela",
+      "example_sentence": "Abre la ventana para que entre aire fresco.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "las llaves",
+      "definition": "as chaves",
+      "example_sentence": "Dejé las llaves encima de la mesa.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "el reloj",
+      "definition": "o relógio",
+      "example_sentence": "Miro el reloj para no llegar tarde.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "verde",
+      "definition": "verde",
+      "example_sentence": "El parque está lleno de árboles verdes.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "amarillo",
+      "definition": "amarelo",
+      "example_sentence": "El taxi es de color amarillo.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "blanco",
+      "definition": "branco",
+      "example_sentence": "Escribo en una hoja de papel blanco.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "negro",
+      "definition": "preto",
+      "example_sentence": "Prefiero tomar café negro por la mañana.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "cien",
+      "definition": "cem",
+      "example_sentence": "La entrada cuesta cien pesos.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
     }
   ]
 }

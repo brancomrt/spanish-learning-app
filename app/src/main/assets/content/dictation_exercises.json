@@ -311,5 +311,83 @@
     "translation": "Na entrevista de DevOps combinei arquitetura em nuvem com soft skills de liderança.",
     "wordCount": 15,
     "grammarFocus": "Entrevistas técnicas, Habilidades blandas"
+  },
+  {
+    "id": 25,
+    "stage": 1,
+    "title": "En el aeropuerto",
+    "text": "Tengo mi pasaporte y mi maleta listos. El vuelo sale de la puerta doce.",
+    "segments": [
+      "Tengo mi pasaporte y mi maleta listos.",
+      "El vuelo sale de la puerta doce."
+    ],
+    "translation": "Tenho meu passaporte e minha mala prontos. O voo sai do portão doze.",
+    "wordCount": 14,
+    "grammarFocus": "Viajes, Posesivos"
+  },
+  {
+    "id": 26,
+    "stage": 2,
+    "title": "En el restaurante",
+    "text": "Quisiera el menú del día sin picante y un jugo natural. ¿Nos trae la cuenta?",
+    "segments": [
+      "Quisiera el menú del día sin picante y un jugo natural.",
+      "¿Nos trae la cuenta?"
+    ],
+    "translation": "Gostaria do prato do dia sem pimenta e um suco natural. Pode nos trazer a conta?",
+    "wordCount": 15,
+    "grammarFocus": "Restaurante, Cortesía"
+  },
+  {
+    "id": 27,
+    "stage": 3,
+    "title": "En la farmacia",
+    "text": "Tengo dolor de cabeza y un poco de fiebre. Necesito un medicamento con receta médica.",
+    "segments": [
+      "Tengo dolor de cabeza y un poco de fiebre.",
+      "Necesito un medicamento con receta médica."
+    ],
+    "translation": "Estou com dor de cabeça e um pouco de febre. Preciso de um remédio com receita médica.",
+    "wordCount": 15,
+    "grammarFocus": "Salud, Farmacia"
+  },
+  {
+    "id": 28,
+    "stage": 4,
+    "title": "De compras",
+    "text": "Esta chaqueta tiene veinte por ciento de descuento. Prefiero pagar con tarjeta de crédito.",
+    "segments": [
+      "Esta chaqueta tiene veinte por ciento de descuento.",
+      "Prefiero pagar con tarjeta de crédito."
+    ],
+    "translation": "Esta jaqueta tem vinte por cento de desconto. Prefiro pagar com cartão de crédito.",
+    "wordCount": 14,
+    "grammarFocus": "Compras, Números"
+  },
+  {
+    "id": 29,
+    "stage": 6,
+    "title": "Mudanza de barrio",
+    "text": "Nos mudamos el sábado a un departamento luminoso porque el barrio es muy tranquilo.",
+    "segments": [
+      "Nos mudamos el sábado a un departamento luminoso",
+      "porque el barrio es muy tranquilo."
+    ],
+    "translation": "Mudamo-nos no sábado para um apartamento iluminado porque o bairro é muito tranquilo.",
+    "wordCount": 14,
+    "grammarFocus": "Vivienda, Conectores"
+  },
+  {
+    "id": 30,
+    "stage": 8,
+    "title": "Cuidar el planeta",
+    "text": "Separamos el papel y el vidrio cada semana y usamos bicicleta para reducir la contaminación.",
+    "segments": [
+      "Separamos el papel y el vidrio cada semana",
+      "y usamos bicicleta para reducir la contaminación."
+    ],
+    "translation": "Separamos o papel e o vidro toda semana e usamos bicicleta para reduzir a poluição.",
+    "wordCount": 15,
+    "grammarFocus": "Medio ambiente"
   }
 ]

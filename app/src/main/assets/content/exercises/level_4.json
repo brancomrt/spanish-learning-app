@@ -2484,5 +2484,616 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 4044,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "El alquiler del departamento cuesta novecientos dólares al mes e incluye el agua.",
+    "context_text": "Pergunte quanto custa o aluguel.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "vivienda - alquiler",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 20,
+    "accepted_answers": [
+      {
+        "id": 40441,
+        "question_text": "¿Cuánto cuesta el alquiler del departamento?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40442,
+        "question_text": "¿Cuánto pagan de renta al mes?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40441,
+        "hint_order": 1,
+        "hint_text": "Pergunte o valor do aluguel.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40442,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuánto cuesta el alquiler...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40443,
+        "hint_order": 3,
+        "hint_text": "¿Cuánto cuesta el alquiler del departamento?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4045,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Nos mudamos el próximo sábado porque el nuevo barrio es más tranquilo.",
+    "context_text": "Pergunte quando e por que vão se mudar.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "vivienda - mudanza",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 21,
+    "accepted_answers": [
+      {
+        "id": 40451,
+        "question_text": "¿Por qué se mudan a ese barrio?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40452,
+        "question_text": "¿Por qué eligieron el nuevo barrio?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40451,
+        "hint_order": 1,
+        "hint_text": "Pergunte o motivo da mudança.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40452,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué se mudan...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40453,
+        "hint_order": 3,
+        "hint_text": "¿Por qué se mudan a ese barrio?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4046,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "El apartamento ya viene amueblado, ¿verdad?",
+    "context_text": "Confirme se o apartamento já vem mobiliado.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "tag - vivienda",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 22,
+    "accepted_answers": [
+      {
+        "id": 40461,
+        "question_text": "El apartamento ya viene amueblado, ¿verdad?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40462,
+        "question_text": "El departamento viene con muebles, ¿no?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40461,
+        "hint_order": 1,
+        "hint_text": "Use uma pergunta de confirmação ao final.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40462,
+        "hint_order": 2,
+        "hint_text": "Termine com ', ¿verdad?' ou ', ¿no?'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40463,
+        "hint_order": 3,
+        "hint_text": "El apartamento ya viene amueblado, ¿verdad?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4047,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "El contrato de arrendamiento dura doce meses con opción de renovación.",
+    "context_text": "Pergunte quanto tempo dura o contrato.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "vivienda - contrato",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 40471,
+        "question_text": "¿Cuánto dura el contrato de arrendamiento?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40472,
+        "question_text": "¿Cuánto tiempo dura el contrato?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40471,
+        "hint_order": 1,
+        "hint_text": "Pergunte a duração do contrato.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40472,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuánto dura el contrato...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40473,
+        "hint_order": 3,
+        "hint_text": "¿Cuánto dura el contrato de arrendamiento?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4048,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Nos pusimos de acuerdo para celebrar el cumpleaños este viernes en mi casa.",
+    "context_text": "Pergunte quando ou onde vão comemorar.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "relaciones - celebracion",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 40481,
+        "question_text": "¿Cuándo van a celebrar el cumpleaños?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40482,
+        "question_text": "¿Qué día celebran el cumpleaños?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40481,
+        "hint_order": 1,
+        "hint_text": "Pergunte a data da comemoração.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40482,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo van a celebrar...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40483,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo van a celebrar el cumpleaños?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4049,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Sí, me llevo muy bien con mis vecinos porque siempre respetamos los horarios.",
+    "context_text": "Pergunte se a pessoa se dá bem com os vizinhos.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "relaciones - convivencia",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 40491,
+        "question_text": "¿Te llevas bien con tus vecinos?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40492,
+        "question_text": "¿Se llevan bien entre vecinos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40491,
+        "hint_order": 1,
+        "hint_text": "Use o verbo 'llevarse bien'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40492,
+        "hint_order": 2,
+        "hint_text": "Pergunte '¿Te llevas bien...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40493,
+        "hint_order": 3,
+        "hint_text": "¿Te llevas bien con tus vecinos?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4050,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "La estación del metro está a tres cuadras caminando hacia el norte.",
+    "context_text": "Peça a informação de forma educada/indireta.",
+    "question_type": "INDIRECT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "preguntas indirectas",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 40501,
+        "question_text": "¿Podrías decirme dónde está la estación del metro?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40502,
+        "question_text": "¿Sabes dónde queda la estación del metro?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40501,
+        "hint_order": 1,
+        "hint_text": "Formule uma pergunta indireta.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40502,
+        "hint_order": 2,
+        "hint_text": "Comece com '¿Podrías decirme dónde...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40503,
+        "hint_order": 3,
+        "hint_text": "¿Podrías decirme dónde está la estación del metro?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4051,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Este barrio es más tranquilo que el centro, pero tiene menos tiendas.",
+    "context_text": "Compare o bairro com o centro.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparativos",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 40511,
+        "question_text": "¿Cuál barrio es más tranquilo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40512,
+        "question_text": "¿Cuál prefieres entre el centro y este barrio?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40511,
+        "hint_order": 1,
+        "hint_text": "Pergunte qual opção é mais tranquila.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40512,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuál barrio es más tranquilo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40513,
+        "hint_order": 3,
+        "hint_text": "¿Cuál barrio es más tranquilo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4052,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "El café de Colombia es tan aromático como el de Costa Rica.",
+    "context_text": "Pergunte como são os dois cafés.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparativos - igualdad",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 40521,
+        "question_text": "¿Cómo es el café de Colombia?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40522,
+        "question_text": "¿Cuál café es mejor?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40521,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre a qualidade comparada.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40522,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cómo es el café...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40523,
+        "hint_order": 3,
+        "hint_text": "¿Cómo es el café de Colombia?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4053,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Llamamos al dueño del departamento para pedir la reparación del grifo.",
+    "context_text": "Pergunte quem chamaram ou por que ligaram.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "vivienda - reparaciones",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 40531,
+        "question_text": "¿A quién llamaron para la reparación?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40532,
+        "question_text": "¿Quién arreglará el grifo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40531,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre a pessoa contatada.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40532,
+        "hint_order": 2,
+        "hint_text": "Use '¿A quién llamaron...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40533,
+        "hint_order": 3,
+        "hint_text": "¿A quién llamaron para la reparación?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4054,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Le agradecí a Marta por haberme echado una mano con la mudanza.",
+    "context_text": "Pergunte a quem agradeceu.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "relaciones - gratitud",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 40541,
+        "question_text": "¿A quién le agradeciste por la ayuda?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40542,
+        "question_text": "¿Quién te ayudó con la mudanza?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40541,
+        "hint_order": 1,
+        "hint_text": "Use '¿A quién...?' ou '¿Quién te ayudó...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40542,
+        "hint_order": 2,
+        "hint_text": "Pergunte '¿Quién te ayudó...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40543,
+        "hint_order": 3,
+        "hint_text": "¿Quién te ayudó con la mudanza?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4055,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Prefiero viajar en tren porque es más cómodo que el autobús nocturno.",
+    "context_text": "Pergunte qual transporte prefere.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparativos - transporte",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 40551,
+        "question_text": "¿Cuál transporte prefieres?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40552,
+        "question_text": "¿Por qué prefieres viajar en tren?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40551,
+        "hint_order": 1,
+        "hint_text": "Pergunte a escolha com 'Cuál'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40552,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuál transporte prefieres?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40553,
+        "hint_order": 3,
+        "hint_text": "¿Cuál transporte prefieres?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 4056,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Te llamé ayer para invitarte a cenar en nuestro nuevo departamento.",
+    "context_text": "Pergunte por que a pessoa ligou ontem.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "relaciones - invitaciones",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 32,
+    "accepted_answers": [
+      {
+        "id": 40561,
+        "question_text": "¿Por qué me llamaste ayer?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 40562,
+        "question_text": "¿Para qué me llamaste ayer?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 40561,
+        "hint_order": 1,
+        "hint_text": "Pergunte o motivo da ligação.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 40562,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué me llamaste ayer?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 40563,
+        "hint_order": 3,
+        "hint_text": "¿Por qué me llamaste ayer?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

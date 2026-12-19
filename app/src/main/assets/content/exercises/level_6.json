@@ -2384,5 +2384,569 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 6043,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "El trabajo remoto mejoró la calidad de vida de miles de familias en la región.",
+    "context_text": "Pergunte o que melhorou a qualidade de vida.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "sociedad - trabajo remoto",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 20,
+    "accepted_answers": [
+      {
+        "id": 60431,
+        "question_text": "¿Qué mejoró la calidad de vida en la región?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60432,
+        "question_text": "¿Cómo impactó el trabajo remoto en las familias?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60431,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o impacto do trabalho remoto.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60432,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué mejoró la calidad de vida...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60433,
+        "hint_order": 3,
+        "hint_text": "¿Qué mejoró la calidad de vida en la región?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6044,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "Invertir en educación pública es indispensable para reducir la desigualdad social.",
+    "context_text": "Pergunte por que investir em educação pública.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "sociedad - educacion",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 21,
+    "accepted_answers": [
+      {
+        "id": 60441,
+        "question_text": "¿Por qué es importante invertir en educación pública?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60442,
+        "question_text": "¿Para qué sirve invertir en educación pública?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60441,
+        "hint_order": 1,
+        "hint_text": "Pergunte o motivo da importância.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60442,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué es importante invertir...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60443,
+        "hint_order": 3,
+        "hint_text": "¿Por qué es importante invertir en educación pública?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6045,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "Las nuevas ciclovías transformaron la movilidad urbana del centro de la ciudad.",
+    "context_text": "Pergunte o que transformou a mobilidade urbana.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "sociedad - movilidad",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 22,
+    "accepted_answers": [
+      {
+        "id": 60451,
+        "question_text": "¿Qué transformó la movilidad urbana?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60452,
+        "question_text": "¿Cómo mejoraron la movilidad urbana?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60451,
+        "hint_order": 1,
+        "hint_text": "Pergunte o fator de mudança na cidade.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60452,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué transformó la movilidad urbana?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60453,
+        "hint_order": 3,
+        "hint_text": "¿Qué transformó la movilidad urbana?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6046,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "La participación ciudadana logró aprobar el nuevo parque comunitario, ¿verdad?",
+    "context_text": "Confirme o resultado da participação cidadã.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "tag - sociedad",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 60461,
+        "question_text": "La participación ciudadana logró aprobar el parque, ¿verdad?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60462,
+        "question_text": "Aprobaron el parque comunitario, ¿no?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60461,
+        "hint_order": 1,
+        "hint_text": "Use uma tag question com ', ¿verdad?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60462,
+        "hint_order": 2,
+        "hint_text": "Confirme a aprovação do parque.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60463,
+        "hint_order": 3,
+        "hint_text": "La participación ciudadana logró aprobar el parque, ¿verdad?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6047,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "Si fortaleciéramos el transporte público, disminuiría el tráfico en las horas pico.",
+    "context_text": "Pergunte o que aconteceria com o trânsito.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "imperfecto de subjuntivo",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 60471,
+        "question_text": "¿Qué pasaría si fortaleciéramos el transporte público?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60472,
+        "question_text": "¿Cómo disminuiría el tráfico?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60471,
+        "hint_order": 1,
+        "hint_text": "Pergunte a consequência hipotética.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60472,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué pasaría si...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60473,
+        "hint_order": 3,
+        "hint_text": "¿Qué pasaría si fortaleciéramos el transporte público?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6048,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Después de practicar tanto español, la conversación de ayer fue pan comido.",
+    "context_text": "Pergunte como foi a conversa com a expressão idiomática.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - pan comido",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 60481,
+        "question_text": "¿Cómo estuvo la conversación de ayer?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60482,
+        "question_text": "¿Qué tal fue la conversación?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60481,
+        "hint_order": 1,
+        "hint_text": "Pergunte como foi a experiência.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60482,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cómo estuvo la conversación...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60483,
+        "hint_order": 3,
+        "hint_text": "¿Cómo estuvo la conversación de ayer?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6049,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Con ese diagnóstico tan claro diste en el clavo desde el primer minuto.",
+    "context_text": "Pergunte sobre o acerto com a expressão 'dar en el clavo'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - dar en el clavo",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 60491,
+        "question_text": "¿Crees que di en el clavo con ese diagnóstico?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60492,
+        "question_text": "¿Acerté con ese diagnóstico?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60491,
+        "hint_order": 1,
+        "hint_text": "Pergunte se acertou em cheio.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60492,
+        "hint_order": 2,
+        "hint_text": "Use '¿Crees que di en el clavo...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60493,
+        "hint_order": 3,
+        "hint_text": "¿Crees que di en el clavo con ese diagnóstico?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6050,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Alquilar un apartamento frente al mar en verano cuesta un ojo de la cara.",
+    "context_text": "Pergunte quanto custa ou por que não alugaram lá.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - precios",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 60501,
+        "question_text": "¿Cuánto cuesta alquilar frente al mar en verano?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60502,
+        "question_text": "¿Es caro alquilar frente al mar?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60501,
+        "hint_order": 1,
+        "hint_text": "Pergunte o preço usando 'Cuánto cuesta'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60502,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuánto cuesta alquilar...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60503,
+        "hint_order": 3,
+        "hint_text": "¿Cuánto cuesta alquilar frente al mar en verano?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6051,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Disculpa, estaba en las nubes y no escuché lo que acabas de decir.",
+    "context_text": "Pergunte por que a pessoa não ouviu.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - distraccion",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 60511,
+        "question_text": "¿Por qué no escuchaste lo que dije?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60512,
+        "question_text": "¿Estabas distraído cuando hablé?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60511,
+        "hint_order": 1,
+        "hint_text": "Pergunte o motivo da distração.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60512,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué no escuchaste...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60513,
+        "hint_order": 3,
+        "hint_text": "¿Por qué no escuchaste lo que dije?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6052,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Tenemos poco tiempo antes de la reunión, así que vayamos al grano.",
+    "context_text": "Pergunte o que fazer com o pouco tempo.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - ir al grano",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 60521,
+        "question_text": "¿Qué debemos hacer si tenemos poco tiempo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60522,
+        "question_text": "¿Por qué debemos ir al grano?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60521,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre ir direto ao ponto.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60522,
+        "hint_order": 2,
+        "hint_text": "Use '¿Por qué debemos ir al grano?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60523,
+        "hint_order": 3,
+        "hint_text": "¿Por qué debemos ir al grano?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6053,
+    "level_id": 6,
+    "category_id": 27,
+    "answer_text": "La transparencia y el diálogo abierto fortalecen los acuerdos entre vecinos.",
+    "context_text": "Pergunte o que fortalece os acordos.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "sociedad - acuerdos",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 60531,
+        "question_text": "¿Qué fortalece los acuerdos entre vecinos?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60532,
+        "question_text": "¿Cómo se fortalecen los acuerdos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60531,
+        "hint_order": 1,
+        "hint_text": "Pergunte quais fatores fortalecem os acordos.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60532,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué fortalece los acuerdos...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60533,
+        "hint_order": 3,
+        "hint_text": "¿Qué fortalece los acuerdos entre vecinos?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 6054,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Siempre que necesitamos ayuda con la mudanza, nuestros amigos nos echan una mano.",
+    "context_text": "Pergunte quem ajuda na mudança.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modismos - echar una mano",
+    "difficulty_score": 7,
+    "xp_reward": 35,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 60541,
+        "question_text": "¿Quién les echa una mano con la mudanza?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 60542,
+        "question_text": "¿Quién los ayuda siempre?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 60541,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre quem ajuda.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 60542,
+        "hint_order": 2,
+        "hint_text": "Use '¿Quién les echa una mano...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 60543,
+        "hint_order": 3,
+        "hint_text": "¿Quién les echa una mano con la mudanza?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

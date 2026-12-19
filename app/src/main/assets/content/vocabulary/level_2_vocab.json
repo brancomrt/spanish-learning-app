@@ -895,6 +895,182 @@
       "level_id": 2,
       "category_id": 4,
       "image_url": null
+    },
+    {
+      "word": "el mesero / la mesera",
+      "definition": "o garçom / a garçonete (LATAM)",
+      "example_sentence": "El mesero recomendó el plato del día.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": null
+    },
+    {
+      "word": "el desayuno típico",
+      "definition": "o café da manhã típico",
+      "example_sentence": "Probamos un desayuno típico con frutas tropicales.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": null
+    },
+    {
+      "word": "sin picante",
+      "definition": "sem pimenta / sem ardência",
+      "example_sentence": "Quiero los tacos sin picante, por favor.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": null
+    },
+    {
+      "word": "el jugo natural",
+      "definition": "o suco natural",
+      "example_sentence": "Pedí un jugo natural de naranja.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": null
+    },
+    {
+      "word": "la farmacia",
+      "definition": "a farmácia",
+      "example_sentence": "Compré el medicamento en la farmacia de la esquina.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
+    },
+    {
+      "word": "el dolor de cabeza",
+      "definition": "a dor de cabeça",
+      "example_sentence": "Tengo un ligero dolor de cabeza hoy.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
+    },
+    {
+      "word": "la fiebre",
+      "definition": "a febre",
+      "example_sentence": "Tomó agua y descansó hasta que bajó la fiebre.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
+    },
+    {
+      "word": "la cita médica",
+      "definition": "a consulta médica",
+      "example_sentence": "Tengo una cita médica el jueves por la tarde.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
+    },
+    {
+      "word": "estar resfriado",
+      "definition": "estar resfriado / gripado",
+      "example_sentence": "No fui a trabajar porque estoy resfriado.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
+    },
+    {
+      "word": "caminar",
+      "definition": "caminhar / andar",
+      "example_sentence": "Me gusta caminar por el parque después del trabajo.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "correr",
+      "definition": "correr",
+      "example_sentence": "Salgo a correr tres veces por semana.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "levantarse",
+      "definition": "levantar-se",
+      "example_sentence": "Me levanto a las seis y media todos los días.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "sentarse",
+      "definition": "sentar-se",
+      "example_sentence": "Nos sentamos cerca de la ventana.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "esperar",
+      "definition": "esperar",
+      "example_sentence": "Estoy esperando el autobús en la parada.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "entrar",
+      "definition": "entrar",
+      "example_sentence": "Entramos al museo a las diez de la mañana.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "salir",
+      "definition": "sair",
+      "example_sentence": "Salimos de casa temprano para evitar el tráfico.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "todos los días",
+      "definition": "todos os dias",
+      "example_sentence": "Practico español todos los días durante veinte minutos.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "en este momento",
+      "definition": "neste momento",
+      "example_sentence": "En este momento estoy cocinando la cena.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "a veces",
+      "definition": "às vezes",
+      "example_sentence": "A veces almuerzo en el restaurante del centro.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "casi siempre",
+      "definition": "quase sempre",
+      "example_sentence": "Casi siempre viajo en metro al trabajo.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "todavía",
+      "definition": "ainda",
+      "example_sentence": "Todavía estoy aprendiendo a conjugar verbos irregulares.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "de vez en cuando",
+      "definition": "de vez em quando",
+      "example_sentence": "De vez en cuando vamos al cine el viernes.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
     }
   ]
 }

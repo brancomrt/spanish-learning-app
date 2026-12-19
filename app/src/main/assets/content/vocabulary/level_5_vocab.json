@@ -823,6 +823,182 @@
       "level_id": 5,
       "category_id": 14,
       "image_url": null
+    },
+    {
+      "word": "el periódico / el diario",
+      "definition": "o jornal",
+      "example_sentence": "Leo el periódico digital todas las mañanas.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la noticia",
+      "definition": "a notícia",
+      "example_sentence": "Escuché esa noticia en la radio hoy.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la novela",
+      "definition": "o romance (livro)",
+      "example_sentence": "Estoy leyendo una novela de un autor latinoamericano.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la exposición de arte",
+      "definition": "a exposição de arte",
+      "example_sentence": "Visitamos una exposición de arte contemporáneo.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la gastronomía",
+      "definition": "a gastronomia",
+      "example_sentence": "La gastronomía peruana es famosa en todo el mundo.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la tradición",
+      "definition": "a tradição",
+      "example_sentence": "Celebramos esa tradición familiar cada diciembre.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "el festival",
+      "definition": "o festival",
+      "example_sentence": "El festival de música reunió a miles de personas.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la reseña",
+      "definition": "a resenha / crítica",
+      "example_sentence": "Leí buenas reseñas antes de elegir la película.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "el idioma",
+      "definition": "o idioma",
+      "example_sentence": "Aprender otro idioma abre muchas puertas.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "la energía renovable",
+      "definition": "a energia renovável",
+      "example_sentence": "La ciudad invierte en energía renovable solar y eólica.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el transporte público",
+      "definition": "o transporte público",
+      "example_sentence": "Usar transporte público disminuye la contaminación.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "la contaminación",
+      "definition": "a poluição",
+      "example_sentence": "El exceso de autos aumenta la contaminación del aire.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el reciclaje",
+      "definition": "a reciclagem",
+      "example_sentence": "Separamos los residuos para facilitar el reciclaje.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el ahorro de agua",
+      "definition": "a economia de água",
+      "example_sentence": "El ahorro de agua es esencial durante el verano.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "reutilizar",
+      "definition": "reutilizar",
+      "example_sentence": "Conviene reutilizar las bolsas cuando vamos de compras.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el consumo responsable",
+      "definition": "o consumo responsável",
+      "example_sentence": "Promovemos el consumo responsable en casa.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "la bicicleta",
+      "definition": "a bicicleta",
+      "example_sentence": "Voy en bicicleta cuando hace buen tiempo.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el parque nacional",
+      "definition": "o parque nacional",
+      "example_sentence": "Visitamos un parque nacional lleno de cascadas.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "la reserva natural",
+      "definition": "a reserva natural",
+      "example_sentence": "La reserva natural protege especies en peligro.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "limpio",
+      "definition": "limpo",
+      "example_sentence": "Mantenemos los ríos limpios para toda la comunidad.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "consciente",
+      "definition": "consciente",
+      "example_sentence": "Cada vez más personas son conscientes del ambiente.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
+    },
+    {
+      "word": "el futuro",
+      "definition": "o futuro",
+      "example_sentence": "Cuidar el planeta garantiza un mejor futuro.",
+      "level_id": 5,
+      "category_id": 26,
+      "image_url": null
     }
   ]
 }

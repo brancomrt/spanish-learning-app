@@ -823,6 +823,182 @@
       "level_id": 6,
       "category_id": 18,
       "image_url": null
+    },
+    {
+      "word": "la economía",
+      "definition": "a economia",
+      "example_sentence": "La economía regional creció gracias al turismo y los servicios.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "la educación pública",
+      "definition": "a educação pública",
+      "example_sentence": "Invertir en educación pública transforma la sociedad.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "el trabajo remoto",
+      "definition": "o trabalho remoto",
+      "example_sentence": "El trabajo remoto permitió vivir en ciudades más tranquilas.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "la participación ciudadana",
+      "definition": "a participação cidadã",
+      "example_sentence": "La participación ciudadana mejora los proyectos locales.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "la desigualdad",
+      "definition": "a desigualdade",
+      "example_sentence": "Las políticas sociales buscan reducir la desigualdad.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "el transporte sostenible",
+      "definition": "o transporte sustentável",
+      "example_sentence": "Las ciclovías fomentan el transporte sostenible.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "la transparencia",
+      "definition": "a transparência",
+      "example_sentence": "La transparencia fortalece la confianza pública.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "el acuerdo",
+      "definition": "o acordo",
+      "example_sentence": "Alcanzaron un acuerdo beneficioso para ambas partes.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "el bienestar social",
+      "definition": "o bem-estar social",
+      "example_sentence": "El acceso a la salud es clave para el bienestar social.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "la movilidad urbana",
+      "definition": "a mobilidade urbana",
+      "example_sentence": "Mejorar el metro es vital para la movilidad urbana.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "el desarrollo local",
+      "definition": "o desenvolvimento local",
+      "example_sentence": "Apoyamos a los emprendedores para impulsar el desarrollo local.",
+      "level_id": 6,
+      "category_id": 27,
+      "image_url": null
+    },
+    {
+      "word": "tomar el pelo",
+      "definition": "zoar / brincar / tirar sarro",
+      "example_sentence": "¿Me estás tomando el pelo o hablas en serio?",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "costar un ojo de la cara",
+      "definition": "custar os olhos da cara (muito caro)",
+      "example_sentence": "Ese alquiler en el centro cuesta un ojo de la cara.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "estar en las nubes",
+      "definition": "estar distraído / no mundo da lua",
+      "example_sentence": "Perdón, estaba en las nubes y no escuché la pregunta.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "echar una mano",
+      "definition": "dar uma mãozinha / ajudar",
+      "example_sentence": "¿Puedes echarme una mano con estas cajas?",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "no tener pelos en la lengua",
+      "definition": "não ter papas na língua",
+      "example_sentence": "Ella siempre dice lo que piensa y no tiene pelos en la lengua.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "llover sobre mojado",
+      "definition": "chover no molhado / problema repetido",
+      "example_sentence": "Otro retraso en el vuelo sería llover sobre mojado.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "hablar por los codos",
+      "definition": "falar pelos cotovelos",
+      "example_sentence": "Cuando nos reunimos, hablamos por los codos.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "ir al grano",
+      "definition": "ir direto ao ponto",
+      "example_sentence": "Tenemos poco tiempo, así que vayamos al grano.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "a la vuelta de la esquina",
+      "definition": "logo ali / muito perto",
+      "example_sentence": "La panadería está a la vuelta de la esquina.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "quedarse de piedra",
+      "definition": "ficar de queixo caído / surpreso",
+      "example_sentence": "Me quedé de piedra al escuchar la noticia.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "más vale tarde que nunca",
+      "definition": "antes tarde do que nunca",
+      "example_sentence": "Por fin empecé mis clases de español; más vale tarde que nunca.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
     }
   ]
 }

@@ -2543,5 +2543,569 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 2044,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "Quisiera pedir el menú del día y un jugo de naranja sin azúcar.",
+    "context_text": "Pergunte o que o cliente deseja pedir.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "restaurante",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 20,
+    "accepted_answers": [
+      {
+        "id": 20441,
+        "question_text": "¿Qué desea pedir?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20442,
+        "question_text": "¿Qué quiere pedir hoy?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20441,
+        "hint_order": 1,
+        "hint_text": "Pergunta educada de garçom/atendente.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20442,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué desea pedir?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20443,
+        "hint_order": 3,
+        "hint_text": "¿Qué desea pedir?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2045,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "Prefiero comer tacos sin picante, gracias.",
+    "context_text": "Ofereça escolha entre com ou sem pimenta.",
+    "question_type": "CHOICE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "restaurante - preferencias",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 21,
+    "accepted_answers": [
+      {
+        "id": 20451,
+        "question_text": "¿Prefiere los tacos con picante o sin picante?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20452,
+        "question_text": "¿Los quiere con picante o sin picante?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20451,
+        "hint_order": 1,
+        "hint_text": "Pergunta de escolha usando 'o'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20452,
+        "hint_order": 2,
+        "hint_text": "Use 'con picante o sin picante'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20453,
+        "hint_order": 3,
+        "hint_text": "¿Prefiere los tacos con picante o sin picante?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2046,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "La cena estuvo deliciosa; aquí tiene la propina.",
+    "context_text": "Pergunte se gostou da comida ou da conta.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "restaurante - cuenta",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 22,
+    "accepted_answers": [
+      {
+        "id": 20461,
+        "question_text": "¿Estuvo deliciosa la cena?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20462,
+        "question_text": "¿Les gustó la cena?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20461,
+        "hint_order": 1,
+        "hint_text": "Pergunta de Sim/Não sobre a refeição.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20462,
+        "hint_order": 2,
+        "hint_text": "Use '¿Les gustó la cena?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20463,
+        "hint_order": 3,
+        "hint_text": "¿Les gustó la cena?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2047,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "Tengo fiebre y me duele la garganta desde ayer por la noche.",
+    "context_text": "Pergunte quais são os sintomas do paciente.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "salud - sintomas",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 20471,
+        "question_text": "¿Qué síntomas tienes?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20472,
+        "question_text": "¿Qué te pasa hoy?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20471,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre os sintomas.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20472,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué síntomas tienes?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20473,
+        "hint_order": 3,
+        "hint_text": "¿Qué síntomas tienes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2048,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "El médico me atendió el martes a las tres de la tarde.",
+    "context_text": "Pergunte quando foi a consulta médica.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "salud - citas",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 20481,
+        "question_text": "¿Cuándo te atendió el médico?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20482,
+        "question_text": "¿Cuándo fue tu cita médica?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20481,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre data/horário da consulta.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20482,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo fue tu cita médica?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20483,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo fue tu cita médica?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2049,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "Compré este jarabe para la tos en la farmacia del barrio.",
+    "context_text": "Pergunte onde comprou o remédio.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "salud - farmacia",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 20491,
+        "question_text": "¿Dónde compraste ese jarabe?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20492,
+        "question_text": "¿Dónde conseguiste el medicamento?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20491,
+        "hint_order": 1,
+        "hint_text": "Pergunte o lugar da compra.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20492,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde compraste...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20493,
+        "hint_order": 3,
+        "hint_text": "¿Dónde compraste ese jarabe?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2050,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Estoy caminando por el parque para despejar la mente.",
+    "context_text": "Pergunte o que a pessoa está fazendo.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "estar + gerundio",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 20501,
+        "question_text": "¿Qué estás haciendo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20502,
+        "question_text": "¿Qué haces en el parque?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20501,
+        "hint_order": 1,
+        "hint_text": "Ação no momento usa 'estar + gerúndio'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20502,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué estás haciendo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20503,
+        "hint_order": 3,
+        "hint_text": "¿Qué estás haciendo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2051,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Salgo a correr tres veces por semana por la mañana.",
+    "context_text": "Pergunte com que frequência ou quando sai para correr.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "rutina - deportes",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 20511,
+        "question_text": "¿Cuándo sales a correr?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20512,
+        "question_text": "¿Con qué frecuencia corres?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20511,
+        "hint_order": 1,
+        "hint_text": "Pergunte quando ou com que frequência corre.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20512,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo sales a correr?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20513,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo sales a correr?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2052,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, todavía no he almorzado; voy a comer en veinte minutos.",
+    "context_text": "Pergunte se a pessoa já almoçou.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "presente - rutinas",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 20521,
+        "question_text": "¿Ya almorzaste?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20522,
+        "question_text": "¿Has almorzado ya?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20521,
+        "hint_order": 1,
+        "hint_text": "Pergunta Sim/Não sobre o almoço.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20522,
+        "hint_order": 2,
+        "hint_text": "Use '¿Ya almorzaste?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20523,
+        "hint_order": 3,
+        "hint_text": "¿Ya almorzaste?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2053,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Casi siempre preparo el desayuno en casa antes de salir.",
+    "context_text": "Pergunte onde costuma tomar café da manhã.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "presente - habitos",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 20531,
+        "question_text": "¿Dónde preparas el desayuno?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20532,
+        "question_text": "¿Dónde desayunas casi siempre?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20531,
+        "hint_order": 1,
+        "hint_text": "Pergunte o local habitual.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20532,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde desayunas...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20533,
+        "hint_order": 3,
+        "hint_text": "¿Dónde desayunas casi siempre?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2054,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "Sí, me gusta mucho la comida mexicana, pero sin demasiado chile.",
+    "context_text": "Pergunte se gosta de comida mexicana.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "gustar",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 20541,
+        "question_text": "¿Te gusta la comida mexicana?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20542,
+        "question_text": "¿Prefieres la comida mexicana?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20541,
+        "hint_order": 1,
+        "hint_text": "Com 'gustar', use '¿Te gusta...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20542,
+        "hint_order": 2,
+        "hint_text": "Use '¿Te gusta la comida mexicana?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20543,
+        "hint_order": 3,
+        "hint_text": "¿Te gusta la comida mexicana?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 2055,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "Necesito descansar ocho horas para recuperarme del resfriado.",
+    "context_text": "Pergunte quantas horas precisa descansar.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "salud - descanso",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 20551,
+        "question_text": "¿Cuántas horas necesitas descansar?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 20552,
+        "question_text": "¿Cuánto tiempo necesitas dormir?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 20551,
+        "hint_order": 1,
+        "hint_text": "Pergunte a quantidade de horas.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20552,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuántas horas...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20553,
+        "hint_order": 3,
+        "hint_text": "¿Cuántas horas necesitas descansar?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

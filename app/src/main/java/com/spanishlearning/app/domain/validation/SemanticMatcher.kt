@@ -75,7 +75,20 @@ class SemanticMatcher {
         "cargar" to "subir",
         "computadora" to "equipo",
         "archivo" to "fichero",
-        "staging" to "preproduccion"
+        "staging" to "preproduccion",
+        // Cotidiano e viagens (ES vs LATAM)
+        "pasaje" to "boleto",
+        "billete" to "boleto",
+        "equipaje" to "maleta",
+        "cuarto" to "habitacion",
+        "camarero" to "mesero",
+        "renta" to "alquiler",
+        "apartamento" to "departamento",
+        "doctor" to "medico",
+        "email" to "correo",
+        "colonia" to "barrio",
+        "talle" to "talla",
+        "comprobante" to "recibo"
     )
 
     private val optionalFillers: Set<String> = setOf("un", "una", "el", "la")

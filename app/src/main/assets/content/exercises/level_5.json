@@ -2390,5 +2390,569 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 5043,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Estoy leyendo una novela de Gabriel García Márquez que me recomendaron.",
+    "context_text": "Pergunte qual livro a pessoa está lendo.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cultura - literatura",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 20,
+    "accepted_answers": [
+      {
+        "id": 50431,
+        "question_text": "¿Qué novela estás leyendo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50432,
+        "question_text": "¿Qué libro estás leyendo ahora?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50431,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o livro/romance atual.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50432,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué novela estás leyendo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50433,
+        "hint_order": 3,
+        "hint_text": "¿Qué novela estás leyendo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5044,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "El festival de cine latinoamericano empieza la próxima semana en el teatro principal.",
+    "context_text": "Pergunte quando começa o festival de cinema.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cultura - cine",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 21,
+    "accepted_answers": [
+      {
+        "id": 50441,
+        "question_text": "¿Cuándo empieza el festival de cine?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50442,
+        "question_text": "¿Dónde será el festival de cine?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50441,
+        "hint_order": 1,
+        "hint_text": "Pergunte quando inicia o evento.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50442,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo empieza el festival...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50443,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo empieza el festival de cine?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5045,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Vimos un documental fascinante sobre la gastronomía y las tradiciones de Oaxaca.",
+    "context_text": "Pergunte sobre o que era o documentário.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cultura - gastronomia",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 22,
+    "accepted_answers": [
+      {
+        "id": 50451,
+        "question_text": "¿De qué trataba el documental?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50452,
+        "question_text": "¿Qué documental vieron?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50451,
+        "hint_order": 1,
+        "hint_text": "Pergunte o tema do documentário.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50452,
+        "hint_order": 2,
+        "hint_text": "Use '¿De qué trataba el documental?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50453,
+        "hint_order": 3,
+        "hint_text": "¿De qué trataba el documental?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5046,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "La exposición de arte recibió críticas excelentes en los periódicos locales.",
+    "context_text": "Pergunte como foram as críticas da exposição.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cultura - arte",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 50461,
+        "question_text": "¿Cómo fueron las críticas de la exposición?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50462,
+        "question_text": "¿Qué dijeron los periódicos sobre la exposición?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50461,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre a recepção da exposição.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50462,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cómo fueron las críticas...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50463,
+        "hint_order": 3,
+        "hint_text": "¿Cómo fueron las críticas de la exposición?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5047,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "La ciudad instaló paneles solares para generar energía renovable en las escuelas.",
+    "context_text": "Pergunte para que instalaram os painéis solares.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "medio ambiente - energia",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 50471,
+        "question_text": "¿Para qué instalaron paneles solares?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50472,
+        "question_text": "¿Por qué instalaron paneles solares en las escuelas?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50471,
+        "hint_order": 1,
+        "hint_text": "Pergunte a finalidade ou motivo.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50472,
+        "hint_order": 2,
+        "hint_text": "Use '¿Para qué instalaron...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50473,
+        "hint_order": 3,
+        "hint_text": "¿Para qué instalaron paneles solares?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5048,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "Uso bicicleta y transporte público para reducir mi huella de carbono.",
+    "context_text": "Pergunte como reduz sua pegada de carbono.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "medio ambiente - movilidad",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 50481,
+        "question_text": "¿Cómo reduces tu huella de carbono?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50482,
+        "question_text": "¿Qué haces para cuidar el medio ambiente?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50481,
+        "hint_order": 1,
+        "hint_text": "Pergunte a maneira de reduzir a pegada de carbono.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50482,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cómo reduces tu huella...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50483,
+        "hint_order": 3,
+        "hint_text": "¿Cómo reduces tu huella de carbono?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5049,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "Separamos el vidrio, el papel y el plástico cada semana para el reciclaje.",
+    "context_text": "Pergunte o que separam para reciclagem.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "medio ambiente - reciclaje",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 50491,
+        "question_text": "¿Qué materiales separan para el reciclaje?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50492,
+        "question_text": "¿Cómo organizan el reciclaje?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50491,
+        "hint_order": 1,
+        "hint_text": "Pergunte quais materiais são separados.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50492,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué materiales separan...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50493,
+        "hint_order": 3,
+        "hint_text": "¿Qué materiales separan para el reciclaje?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5050,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "Es fundamental que protejamos la biodiversidad de los parques nacionales.",
+    "context_text": "Pergunte se é importante proteger a biodiversidade.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "subjuntivo - medio ambiente",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 50501,
+        "question_text": "¿Es importante que protejamos la biodiversidad?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50502,
+        "question_text": "¿Crees que debemos proteger los parques nacionales?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50501,
+        "hint_order": 1,
+        "hint_text": "Pergunta Sim/Não com subjuntivo.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50502,
+        "hint_order": 2,
+        "hint_text": "Use '¿Es importante que protejamos...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50503,
+        "hint_order": 3,
+        "hint_text": "¿Es importante que protejamos la biodiversidad?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5051,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "¿Sabes a qué hora abre hoy el museo de historia?",
+    "context_text": "Formule uma pergunta indireta sobre o horário do museu.",
+    "question_type": "INDIRECT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "preguntas indirectas",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 50511,
+        "question_text": "¿Sabes a qué hora abre hoy el museo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50512,
+        "question_text": "¿Podrías decirme a qué hora abre el museo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50511,
+        "hint_order": 1,
+        "hint_text": "Comece com '¿Sabes...?' ou '¿Podrías decirme...?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50512,
+        "hint_order": 2,
+        "hint_text": "Pergunte o horário de abertura.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50513,
+        "hint_order": 3,
+        "hint_text": "¿Sabes a qué hora abre hoy el museo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5052,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "Cada vez más familias reutilizan las bolsas y ahorran agua en verano.",
+    "context_text": "Pergunte o que as famílias fazem para economizar recursos.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "medio ambiente - ahorro",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 50521,
+        "question_text": "¿Qué hacen las familias para cuidar los recursos?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50522,
+        "question_text": "¿Cómo ahorran agua las familias?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50521,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre os hábitos sustentáveis.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50522,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué hacen las familias...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50523,
+        "hint_order": 3,
+        "hint_text": "¿Qué hacen las familias para cuidar los recursos?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5053,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Escuché las noticias en la radio mientras preparaba el desayuno.",
+    "context_text": "Pergunte quando ou onde ouviu as notícias.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cultura - medios",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 50531,
+        "question_text": "¿Cuándo escuchaste las noticias?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50532,
+        "question_text": "¿Dónde escuchaste las noticias?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50531,
+        "hint_order": 1,
+        "hint_text": "Pergunte o momento em que ouviu as notícias.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50532,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo escuchaste las noticias?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50533,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo escuchaste las noticias?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 5054,
+    "level_id": 5,
+    "category_id": 26,
+    "answer_text": "El parque nacional está a dos horas de la capital en autobús.",
+    "context_text": "Pergunte onde fica o parque nacional.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "medio ambiente - turismo",
+    "difficulty_score": 6,
+    "xp_reward": 30,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 50541,
+        "question_text": "¿Dónde queda el parque nacional?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 50542,
+        "question_text": "¿Qué tan lejos está el parque nacional?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 50541,
+        "hint_order": 1,
+        "hint_text": "Pergunte a localização do parque.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 50542,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde queda el parque nacional?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 50543,
+        "hint_order": 3,
+        "hint_text": "¿Dónde queda el parque nacional?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

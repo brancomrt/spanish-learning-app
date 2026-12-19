@@ -847,6 +847,222 @@
       "level_id": 4,
       "category_id": 10,
       "image_url": null
+    },
+    {
+      "word": "el alquiler / la renta",
+      "definition": "o aluguel",
+      "example_sentence": "El alquiler incluye los gastos de agua y condominio.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "el departamento / el apartamento",
+      "definition": "o apartamento",
+      "example_sentence": "Buscamos un departamento de dos dormitorios.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "mudarse",
+      "definition": "mudar-se de casa",
+      "example_sentence": "Nos vamos a mudar el próximo mes.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "el contrato de arrendamiento",
+      "definition": "o contrato de aluguel",
+      "example_sentence": "Firmamos el contrato de arrendamiento por un año.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "los muebles",
+      "definition": "os móveis",
+      "example_sentence": "El departamento ya viene con muebles incluidos.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "la mudanza",
+      "definition": "a mudança",
+      "example_sentence": "Contratamos un camión para hacer la mudanza.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "el recibo de luz",
+      "definition": "a conta de luz",
+      "example_sentence": "Pagamos el recibo de luz por transferencia.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "el barrio / la colonia",
+      "definition": "o bairro",
+      "example_sentence": "Vivimos en un barrio tranquilo y bien conectado.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "la reparación",
+      "definition": "o conserto / reparo",
+      "example_sentence": "El propietario pagó la reparación de la ducha.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "la lavadora",
+      "definition": "a máquina de lavar",
+      "example_sentence": "La lavadora está en el cuarto de servicio.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": null
+    },
+    {
+      "word": "la invitación",
+      "definition": "o convite",
+      "example_sentence": "Gracias por la invitación a tu cumpleaños.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "llevarse bien",
+      "definition": "dar-se bem com alguém",
+      "example_sentence": "Me llevo muy bien con la familia de mi pareja.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "ponerse de acuerdo",
+      "definition": "entrar em acordo / combinar",
+      "example_sentence": "Nos pusimos de acuerdo sobre la hora de la cena.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "agradecer",
+      "definition": "agradecer",
+      "example_sentence": "Te agradezco mucho por haber venido hoy.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "pedir disculpas",
+      "definition": "pedir desculpas",
+      "example_sentence": "Quiero pedir disculpas por el malentendido.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "celebrar",
+      "definition": "comemorar / celebrar",
+      "example_sentence": "Vamos a celebrar el aniversario este sábado.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "apoyar",
+      "definition": "apoiar",
+      "example_sentence": "Los amigos verdaderos siempre se apoyan.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "la convivencia",
+      "definition": "a convivência",
+      "example_sentence": "El respeto es clave para una buena convivencia.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "la confianza",
+      "definition": "a confiança",
+      "example_sentence": "Tengo mucha confianza en mi equipo.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "mayor que",
+      "definition": "maior que (idade ou importância)",
+      "example_sentence": "Mi hermano es mayor que yo por tres años.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "menor que",
+      "definition": "menor que (idade ou importância)",
+      "example_sentence": "El costo fue menor que el mes pasado.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "tan... como",
+      "definition": "tão... quanto",
+      "example_sentence": "Este café es tan bueno como el de Colombia.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "el mejor / la mejor",
+      "definition": "o melhor / a melhor",
+      "example_sentence": "Este es el mejor restaurante del barrio.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "el peor / la peor",
+      "definition": "o pior / a pior",
+      "example_sentence": "Ayer tuvimos el peor tráfico de la semana.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "más rápido que",
+      "definition": "mais rápido que",
+      "example_sentence": "El tren es más rápido que el autobús.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "menos caro que",
+      "definition": "menos caro que",
+      "example_sentence": "Este hotel es menos caro que el del centro.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "excelente",
+      "definition": "excelente",
+      "example_sentence": "La atención en el hotel fue excelente.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
     }
   ]
 }

@@ -1375,6 +1375,246 @@
         "También evalúan las habilidades blandas."
       ],
       "grammar": "entrevistas - soft skills"
+    },
+    {
+      "id": 125,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "¿A qué hora te levantas?",
+      "context": "siete de la mañana",
+      "answer": "Me levanto a las siete de la mañana.",
+      "alt_answers": [
+        "Me levanto a las siete."
+      ],
+      "grammar": "rutina - reflexivos"
+    },
+    {
+      "id": 126,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "¿De qué puerta sale el vuelo?",
+      "context": "puerta doce",
+      "answer": "El vuelo sale de la puerta doce.",
+      "alt_answers": [
+        "Sale de la puerta doce."
+      ],
+      "grammar": "viajes - aeropuerto"
+    },
+    {
+      "id": 127,
+      "level": 2,
+      "lesson": 12,
+      "prompt": "¿Qué desea pedir?",
+      "context": "menú del día y jugo",
+      "answer": "Quisiera el menú del día y un jugo de naranja.",
+      "alt_answers": [
+        "Quiero el menú del día y un jugo natural."
+      ],
+      "grammar": "restaurante - cortesia"
+    },
+    {
+      "id": 128,
+      "level": 2,
+      "lesson": 12,
+      "prompt": "¿Cómo prefiere los tacos?",
+      "context": "sin picante",
+      "answer": "Los prefiero sin picante, por favor.",
+      "alt_answers": [
+        "Sin picante, por favor."
+      ],
+      "grammar": "restaurante - preferencias"
+    },
+    {
+      "id": 129,
+      "level": 2,
+      "lesson": 13,
+      "prompt": "¿Qué síntomas tienes hoy?",
+      "context": "dolor de cabeza y fiebre",
+      "answer": "Tengo fiebre y dolor de cabeza.",
+      "alt_answers": [
+        "Me duele la cabeza y tengo fiebre."
+      ],
+      "grammar": "salud - sintomas"
+    },
+    {
+      "id": 130,
+      "level": 3,
+      "lesson": 14,
+      "prompt": "¿Prefiere pagar con tarjeta o en efectivo?",
+      "context": "tarjeta de crédito",
+      "answer": "Prefiero pagar con tarjeta de crédito.",
+      "alt_answers": [
+        "Con tarjeta, por favor."
+      ],
+      "grammar": "compras - pagos"
+    },
+    {
+      "id": 131,
+      "level": 3,
+      "lesson": 14,
+      "prompt": "¿Qué talla busca?",
+      "context": "talla mediana",
+      "answer": "Busco esta camisa en talla mediana.",
+      "alt_answers": [
+        "En talla mediana, por favor."
+      ],
+      "grammar": "compras - ropa"
+    },
+    {
+      "id": 132,
+      "level": 3,
+      "lesson": 15,
+      "prompt": "¿Qué les gusta hacer los fines de semana?",
+      "context": "hacer senderismo",
+      "answer": "Nos gusta hacer senderismo en la montaña.",
+      "alt_answers": [
+        "Vamos a hacer senderismo."
+      ],
+      "grammar": "ocio - naturaleza"
+    },
+    {
+      "id": 133,
+      "level": 4,
+      "lesson": 16,
+      "prompt": "¿Cuánto cuesta el alquiler del departamento?",
+      "context": "novecientos dólares",
+      "answer": "Cuesta novecientos dólares al mes.",
+      "alt_answers": [
+        "El alquiler cuesta novecientos dólares."
+      ],
+      "grammar": "vivienda - alquiler"
+    },
+    {
+      "id": 134,
+      "level": 4,
+      "lesson": 16,
+      "prompt": "¿Te llevas bien con tus vecinos?",
+      "context": "sí, muy amables",
+      "answer": "Sí, me llevo muy bien con mis vecinos.",
+      "alt_answers": [
+        "Sí, son muy amables."
+      ],
+      "grammar": "relaciones - convivencia"
+    },
+    {
+      "id": 135,
+      "level": 5,
+      "lesson": 17,
+      "prompt": "¿Cómo reduces tu huella de carbono?",
+      "context": "bicicleta y transporte público",
+      "answer": "Uso bicicleta y transporte público todos los días.",
+      "alt_answers": [
+        "Voy en bicicleta y en metro."
+      ],
+      "grammar": "medio ambiente"
+    },
+    {
+      "id": 136,
+      "level": 5,
+      "lesson": 17,
+      "prompt": "¿Qué libro estás leyendo ahora?",
+      "context": "novela latinoamericana",
+      "answer": "Estoy leyendo una novela latinoamericana muy buena.",
+      "alt_answers": [
+        "Leo una novela de un autor latinoamericano."
+      ],
+      "grammar": "cultura - lectura"
+    },
+    {
+      "id": 137,
+      "level": 6,
+      "lesson": 18,
+      "prompt": "¿Qué beneficios trajo el trabajo remoto?",
+      "context": "calidad de vida",
+      "answer": "Mejoró la calidad de vida de muchas familias.",
+      "alt_answers": [
+        "Permitió mejorar la calidad de vida."
+      ],
+      "grammar": "sociedad - trabajo"
+    },
+    {
+      "id": 138,
+      "level": 6,
+      "lesson": 18,
+      "prompt": "¿Cómo estuvo la conversación en español?",
+      "context": "pan comido",
+      "answer": "Después de practicar tanto, fue pan comido.",
+      "alt_answers": [
+        "Fue pan comido."
+      ],
+      "grammar": "modismos latinos"
+    },
+    {
+      "id": 139,
+      "level": 7,
+      "lesson": 19,
+      "prompt": "¿Por qué debemos ahorrar agua en verano?",
+      "context": "cuidar los recursos",
+      "answer": "Para cuidar los recursos naturales y el futuro.",
+      "alt_answers": [
+        "Porque es esencial para el ambiente."
+      ],
+      "grammar": "medio ambiente - para"
+    },
+    {
+      "id": 140,
+      "level": 8,
+      "lesson": 20,
+      "prompt": "¿Qué harías si tuvieras un mes libre?",
+      "context": "viajar por Sudamérica",
+      "answer": "Si tuviera un mes libre, viajaría por Sudamérica.",
+      "alt_answers": [
+        "Viajaría por América Latina."
+      ],
+      "grammar": "condicionales"
+    },
+    {
+      "id": 141,
+      "level": 9,
+      "lesson": 21,
+      "prompt": "¿Por qué es importante el transporte sostenible?",
+      "context": "movilidad y aire limpio",
+      "answer": "Mejora la movilidad urbana y reduce la contaminación.",
+      "alt_answers": [
+        "Ayuda a mantener el aire limpio."
+      ],
+      "grammar": "sociedad - movilidad"
+    },
+    {
+      "id": 142,
+      "level": 10,
+      "lesson": 22,
+      "prompt": "¿Qué significa 'ir al grano' en una reunión?",
+      "context": "directo al punto",
+      "answer": "Significa ir directo al punto sin rodeos.",
+      "alt_answers": [
+        "Hablar de lo importante directamente."
+      ],
+      "grammar": "modismos"
+    },
+    {
+      "id": 143,
+      "level": 11,
+      "lesson": 23,
+      "prompt": "¿Qué fortalece la convivencia en una comunidad?",
+      "context": "respeto y diálogo",
+      "answer": "El respeto mutuo y el diálogo abierto.",
+      "alt_answers": [
+        "La confianza y el respeto."
+      ],
+      "grammar": "sociedad - convivencia"
+    },
+    {
+      "id": 144,
+      "level": 12,
+      "lesson": 24,
+      "prompt": "¿Qué opinas de aprender idiomas viajando?",
+      "context": "inmersión cultural",
+      "answer": "La inmersión cultural acelera la fluidez y amplía la visión del mundo.",
+      "alt_answers": [
+        "Es la mejor forma de ganar fluidez."
+      ],
+      "grammar": "cultura e idiomas"
     }
   ]
 }

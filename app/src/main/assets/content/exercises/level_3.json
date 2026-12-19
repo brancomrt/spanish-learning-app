@@ -2543,5 +2543,569 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 3044,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Esta chaqueta cuesta ochenta dólares, pero hoy tiene veinte por ciento de descuento.",
+    "context_text": "Pergunte quanto custa a jaqueta.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "compras - precios",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 20,
+    "accepted_answers": [
+      {
+        "id": 30441,
+        "question_text": "¿Cuánto cuesta esta chaqueta?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30442,
+        "question_text": "¿Cuál es el precio de la chaqueta?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30441,
+        "hint_order": 1,
+        "hint_text": "Pergunte o preço.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30442,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuánto cuesta...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30443,
+        "hint_order": 3,
+        "hint_text": "¿Cuánto cuesta esta chaqueta?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3045,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Aceptamos tanto tarjeta de crédito como pago en efectivo.",
+    "context_text": "Ofereça opções de pagamento.",
+    "question_type": "CHOICE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "compras - pagos",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 21,
+    "accepted_answers": [
+      {
+        "id": 30451,
+        "question_text": "¿Aceptan tarjeta o efectivo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30452,
+        "question_text": "¿Prefiere pagar con tarjeta o en efectivo?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30451,
+        "hint_order": 1,
+        "hint_text": "Pergunta de escolha com 'o'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30452,
+        "hint_order": 2,
+        "hint_text": "Use 'tarjeta o efectivo'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30453,
+        "hint_order": 3,
+        "hint_text": "¿Aceptan tarjeta o efectivo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3046,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Busco estos zapatos en talla cuarenta y uno.",
+    "context_text": "Pergunte qual tamanho o cliente procura.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "compras - tallas",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 22,
+    "accepted_answers": [
+      {
+        "id": 30461,
+        "question_text": "¿Qué talla busca?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30462,
+        "question_text": "¿Cuál es su talla de zapatos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30461,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre o tamanho ('talla').",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30462,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué talla busca?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30463,
+        "hint_order": 3,
+        "hint_text": "¿Qué talla busca?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3047,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Fuimos al concierto el sábado por la noche con unos amigos.",
+    "context_text": "Pergunte quando foram ao show.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ocio - conciertos",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 30471,
+        "question_text": "¿Cuándo fueron al concierto?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30472,
+        "question_text": "¿Qué día fueron al concierto?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30471,
+        "hint_order": 1,
+        "hint_text": "Pergunte no passado quando ocorreu.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30472,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuándo fueron...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30473,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo fueron al concierto?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3048,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Nos gusta hacer senderismo en la montaña los fines de semana.",
+    "context_text": "Pergunte o que gostam de fazer nos fins de semana.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ocio - naturaleza",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 30481,
+        "question_text": "¿Qué les gusta hacer los fines de semana?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30482,
+        "question_text": "¿Qué hacen los fines de semana?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30481,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre atividade de lazer.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30482,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué les gusta hacer...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30483,
+        "hint_order": 3,
+        "hint_text": "¿Qué les gusta hacer los fines de semana?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3049,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Compré las entradas para el teatro en la página oficial.",
+    "context_text": "Pergunte onde comprou os ingressos.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ocio - entradas",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 30491,
+        "question_text": "¿Dónde compraste las entradas?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30492,
+        "question_text": "¿Dónde conseguiste los boletos?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30491,
+        "hint_order": 1,
+        "hint_text": "Pergunte o lugar da compra.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30492,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde compraste las entradas?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30493,
+        "hint_order": 3,
+        "hint_text": "¿Dónde compraste las entradas?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3050,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "No, esa maleta gris no es mía; la mía está junto a la puerta.",
+    "context_text": "Pergunte se a mala é da pessoa.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "posesivos",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 30501,
+        "question_text": "¿Es tuya esa maleta gris?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30502,
+        "question_text": "¿Esa maleta es tuya?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30501,
+        "hint_order": 1,
+        "hint_text": "Use o pronome possessivo 'tuya'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30502,
+        "hint_order": 2,
+        "hint_text": "Pergunte '¿Es tuya esa maleta...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30503,
+        "hint_order": 3,
+        "hint_text": "¿Es tuya esa maleta gris?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3051,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "Nuestro apartamento queda frente al parque central.",
+    "context_text": "Pergunte onde fica o apartamento deles.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "posesivos - nuestro",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 30511,
+        "question_text": "¿Dónde queda su apartamento?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30512,
+        "question_text": "¿Dónde está nuestro apartamento?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30511,
+        "hint_order": 1,
+        "hint_text": "Pergunte a localização do apartamento.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30512,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde queda...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30513,
+        "hint_order": 3,
+        "hint_text": "¿Dónde queda su apartamento?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3052,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Mi tía Elena vive en Guadalajara y trabaja como arquitecta.",
+    "context_text": "Pergunte quem mora em Guadalajara ou onde mora sua tia.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "familia",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 30521,
+        "question_text": "¿Dónde vive tu tía Elena?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30522,
+        "question_text": "¿En qué ciudad vive tu tía?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30521,
+        "hint_order": 1,
+        "hint_text": "Pergunte onde mora o familiar.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30522,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde vive tu tía...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30523,
+        "hint_order": 3,
+        "hint_text": "¿Dónde vive tu tía Elena?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3053,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Tengo tres primos que estudian medicina en Santiago.",
+    "context_text": "Pergunte quantos primos estudam medicina.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "familia - contar",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 30531,
+        "question_text": "¿Cuántos primos tienes en Santiago?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30532,
+        "question_text": "¿Cuántos primos estudian medicina?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30531,
+        "hint_order": 1,
+        "hint_text": "Pergunte a quantidade com 'Cuántos'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30532,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuántos primos...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30533,
+        "hint_order": 3,
+        "hint_text": "¿Cuántos primos estudian medicina?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3054,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Guardé el recibo en mi billetera por si necesito cambiar la camisa.",
+    "context_text": "Pergunte onde guardou o recibo.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "compras - recibo",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 30541,
+        "question_text": "¿Dónde guardaste el recibo?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30542,
+        "question_text": "¿Dónde pusiste el comprobante?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30541,
+        "hint_order": 1,
+        "hint_text": "Use 'guardar' no pretérito indefinido.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30542,
+        "hint_order": 2,
+        "hint_text": "Use '¿Dónde guardaste el recibo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30543,
+        "hint_order": 3,
+        "hint_text": "¿Dónde guardaste el recibo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 3055,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Prefiero escuchar música tranquila mientras leo un libro.",
+    "context_text": "Ofereça escolha ou pergunte o que prefere fazer.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ocio - preferencias",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 30551,
+        "question_text": "¿Qué prefieres hacer mientras lees?",
+        "is_primary": true,
+        "match_threshold": 0.82
+      },
+      {
+        "id": 30552,
+        "question_text": "¿Qué te gusta escuchar cuando lees?",
+        "is_primary": false,
+        "match_threshold": 0.78
+      }
+    ],
+    "hints": [
+      {
+        "id": 30551,
+        "hint_order": 1,
+        "hint_text": "Pergunte a preferência de lazer.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30552,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué prefieres hacer...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30553,
+        "hint_order": 3,
+        "hint_text": "¿Qué prefieres hacer mientras lees?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

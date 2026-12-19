@@ -52,18 +52,18 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.42.0
-          name: v1.42.0 - Español Latino (TI & Cotidiano — A1 a C1)
+          name: v1.42.0 - Español Latino (Cotidiano, Viagens & TI — A1 a C1)
           body: |
-            ## Español Latino — TI & Cotidiano (v1.42.0)
+            ## Español Latino — Cotidiano, Viagens & TI (v1.42.0)
 
-            Aplicativo Android nativo completo de **Espanhol Latino-Americano voltado para Tecnologia (TI/DevOps) e Situações do Cotidiano** (todos os 6 níveis CEFR: A1, A2, A2+, B1, B2 e C1).
+            Aplicativo Android nativo completo de **Espanhol (Cotidiano, Viagens, Conversação, Trabalho & Tecnologia)** cobrindo todos os 6 níveis CEFR: A1, A2, A2+, B1, B2 e C1.
 
             ### Novidades da v1.42.0
-            - 🌎 **Conteúdo Completo TI LATAM + Cotidiano (35 Categorias):** Inclui vocabulário real de DevOps/Cloud na América Latina (`despliegue`/`deploy`, `entorno de pruebas`/`staging`, `respaldo`, `incidencia`/`ticket`, `métricas DORA`, `contraseña`, falsos cognatos como `guardar` vs `salvar`) e preparação para entrevistas técnicas.
-            - ✏️ **250 Exercícios Interativos (A1 a C1):** Prática ativa de formulação de perguntas e respostas em espanhol com dicas progressivas e sinônimos LATAM.
-            - 📚 **615 Cards de Vocabulário FSRS-4.5:** Repetição espaçada inteligente em todas as 35 categorias.
-            - ⚡ **124 Drills Rápidos (Stages 1 a 12):** Memorização ágil de expressões e frases completas para TI e cotidiano.
-            - 📖 **22 Lições de Gramática & 24 Ditados:** Teoria aplicada, falsos cognatos PT ↔ ES, pronúncia, shadowing, listening e flashcards.
+            - 🌎 **Conteúdo Equilibrado — Cotidiano + TI (35 Categorias):** Rotina diária, viagens, restaurantes, saúde, compras, lazer, moradia, família, cultura, meio ambiente, sociedade e expressões idiomáticas, combinados com suporte TI, desenvolvimento, bancos de dados, cloud, DevOps, segurança, arquitetura e entrevistas técnicas na LATAM.
+            - ✏️ **321 Exercícios Interativos (A1 a C1):** 188 de espanhol geral/cotidiano + 133 de TI/DevOps, com dicas progressivas e sinônimos regionais.
+            - 📚 **749 Cards de Vocabulário FSRS-4.5:** 425 de vocabulário geral/cotidiano + 324 de TI/DevOps com repetição espaçada.
+            - ⚡ **144 Drills Rápidos (Stages 1 a 12):** Prática ágil de conversação cotidiana e técnica.
+            - 📖 **26 Lições de Gramática & 30 Ditados:** Teoria aplicada, falsos cognatos PT ↔ ES, pronúncia, shadowing, listening e flashcards.
 
             ### Instalação
             1. Baixe o arquivo `spanish-learning-app-v1.42.0.apk` abaixo.

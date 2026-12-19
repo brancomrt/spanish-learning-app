@@ -633,5 +633,116 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 23,
+    "levelId": 1,
+    "grammarTopic": "Falsos Cognatos Cotidianos",
+    "title": "Falsos Cognatos do Dia a Dia e Viagens",
+    "explanation": "Palavras muito parecidas com o português têm outro sentido em espanhol. Conhecer esses falsos amigos evita confusões em hotéis, restaurantes e conversas cotidianas.",
+    "formula": "desayuno (café da manhã) | copa (taça) | vaso (copo) | oficina (escritório)",
+    "sortOrder": 5,
+    "iconEmoji": "🧳",
+    "examples": [
+      {
+        "sentence": "Tomo un vaso de agua en el desayuno.",
+        "translation": "Tomo um copo de água no café da manhã.",
+        "highlight": "vaso",
+        "note": "'Vaso' é copo; vaso de planta é 'florero' ou 'maceta'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Trabajo en una oficina cerca del hotel.",
+        "translation": "Trabalho em um escritório perto do hotel.",
+        "highlight": "oficina",
+        "note": "'Oficina' é escritório; oficina mecânica é 'taller'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "La comida del restaurante estuvo exquisita.",
+        "translation": "A comida do restaurante estava deliciosa.",
+        "highlight": "exquisita",
+        "note": "'Exquisito' em espanhol é elogio (delicioso/refinado), nunca 'estranho' ('raro').",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "levelId": 2,
+    "grammarTopic": "Restaurante e Compras",
+    "title": "Pedidos, Cortesia e Compras em Espanhol",
+    "explanation": "Em restaurantes, lojas e hotéis, use 'Quisiera...', '¿Me podría traer...?' e 'Por favor' para soar educado e natural.",
+    "formula": "Quisiera + sustantivo | ¿Me trae la cuenta? | ¿Aceptan tarjeta?",
+    "sortOrder": 5,
+    "iconEmoji": "🍽️",
+    "examples": [
+      {
+        "sentence": "Quisiera el menú del día sin picante, por favor.",
+        "translation": "Eu gostaria do prato do dia sem pimenta, por favor.",
+        "highlight": "Quisiera",
+        "note": "'Quisiera' é a forma mais educada para fazer pedidos.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Disculpe, ¿nos puede traer la cuenta?",
+        "translation": "Com licença, pode nos trazer a conta?",
+        "highlight": "la cuenta",
+        "note": "Sempre chame o atendente com 'Disculpe'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "levelId": 4,
+    "grammarTopic": "Moradia e Convivência",
+    "title": "Aluguel, Casa e Combinados Sociais",
+    "explanation": "Ao falar de moradia e relacionamentos, verbos pronominais como 'mudarse', 'llevarse bien' e 'ponerse de acuerdo' são indispensáveis.",
+    "formula": "mudarse a | llevarse bien con | ponerse de acuerdo",
+    "sortOrder": 5,
+    "iconEmoji": "🏠",
+    "examples": [
+      {
+        "sentence": "Nos vamos a mudar a un barrio más tranquilo.",
+        "translation": "Vamos nos mudar para um bairro mais tranquilo.",
+        "highlight": "Nos vamos a mudar",
+        "note": "Morar/mudar de casa usa 'mudarse'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Me llevo muy bien con mis vecinos.",
+        "translation": "Me dou muito bem com meus vizinhos.",
+        "highlight": "Me llevo",
+        "note": "'Llevarse bien/mal' expressa boa ou má convivência.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "levelId": 5,
+    "grammarTopic": "Cultura, Meio Ambiente e Expressões",
+    "title": "Conectores para Opinião, Cultura e Sustentabilidade",
+    "explanation": "Para conversar com fluência sobre notícias, filmes, meio ambiente e sociedade, use conectores de opinião e finalidade ('para', 'aunque', 'además').",
+    "formula": "Creo que + indicativo | Es importante que + subjuntivo",
+    "sortOrder": 4,
+    "iconEmoji": "🌿",
+    "examples": [
+      {
+        "sentence": "Uso transporte público para reducir mi huella de carbono.",
+        "translation": "Uso transporte público para reduzir minha pegada de carbono.",
+        "highlight": "para reducir",
+        "note": "'Para + infinitivo' expressa objetivo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Es importante que protejamos los parques nacionales.",
+        "translation": "É importante que protejamos os parques nacionais.",
+        "highlight": "protejamos",
+        "note": "Valorização com subjuntivo.",
+        "isCorrect": true
+      }
+    ]
   }
 ]
