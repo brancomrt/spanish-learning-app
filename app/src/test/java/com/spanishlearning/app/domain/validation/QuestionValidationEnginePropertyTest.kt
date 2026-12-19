@@ -38,69 +38,69 @@ class QuestionValidationEnginePropertyTest : FreeSpec({
     // ---------------------------------------------------------------------------
     val canonicalAnswers: Map<QuestionType, List<String>> = mapOf(
         QuestionType.WH_WHAT     to listOf(
-            "What is your name?",
-            "What do you do?",
-            "What did she say?",
-            "What are they doing?"
+            "¿Qué es esto?",
+            "¿Qué haces?",
+            "¿Qué dijo ella?",
+            "¿Qué están haciendo?"
         ),
         QuestionType.WH_WHERE    to listOf(
-            "Where do you live?",
-            "Where is the station?",
-            "Where did they go?",
-            "Where are you from?"
+            "¿Dónde vives?",
+            "¿Dónde está la estación?",
+            "¿Adónde fueron?",
+            "¿De dónde eres?"
         ),
         QuestionType.WH_WHEN     to listOf(
-            "When did it happen?",
-            "When does the train arrive?",
-            "When is the meeting?",
-            "When will you be back?"
+            "¿Cuándo pasó?",
+            "¿Cuándo llega el tren?",
+            "¿Cuándo es la reunión?",
+            "¿Cuándo volverás?"
         ),
         QuestionType.WH_WHO      to listOf(
-            "Who called you?",
-            "Who is she?",
-            "Who did you see?"
+            "¿Quién te llamó?",
+            "¿Quién es ella?",
+            "¿A quién viste?"
         ),
         QuestionType.WH_WHY      to listOf(
-            "Why are you late?",
-            "Why did she leave?",
-            "Why do you ask?"
+            "¿Por qué llegas tarde?",
+            "¿Por qué se fue?",
+            "¿Por qué preguntas?"
         ),
         QuestionType.WH_HOW      to listOf(
-            "How do you feel?",
-            "How did it happen?",
-            "How are you doing?"
+            "¿Cómo te sientes?",
+            "¿Cómo pasó eso?",
+            "¿Cómo te llamas?"
         ),
         QuestionType.WH_HOW_MUCH to listOf(
-            "How much does it cost?",
-            "How much is the ticket?",
-            "How much did you pay?"
+            "¿Cuánto cuesta?",
+            "¿Cuánto vale el boleto?",
+            "¿Cuánto pagaste?"
         ),
         QuestionType.WH_HOW_MANY to listOf(
-            "How many people are there?",
-            "How many books do you have?",
-            "How many days did it take?"
+            "¿Cuántas personas hay?",
+            "¿Cuántos libros tienes?",
+            "¿Cuántos días tardó?"
         ),
         QuestionType.WH_WHICH    to listOf(
-            "Which one do you prefer?",
-            "Which color is it?",
-            "Which way did they go?"
+            "¿Cuál prefieres?",
+            "¿Cuál es tu nombre?",
+            "¿Cuáles son mejores?"
         ),
         QuestionType.YES_NO      to listOf(
-            "Do you like coffee?",
-            "Is she at home?",
-            "Did they arrive?",
-            "Will you come tomorrow?"
+            "¿Te gusta el café?",
+            "¿Está ella en casa?",
+            "¿Llegaron ya?",
+            "¿Vendrás mañana?"
         ),
         QuestionType.TAG         to listOf(
-            "You like coffee, don't you?",
-            "She is here, isn't she?",
-            "They will come, won't they?"
+            "Te gusta el café, ¿verdad?",
+            "Ella está aquí, ¿no?",
+            "Vendrán mañana, ¿cierto?"
         ),
         QuestionType.INDIRECT    to listOf(
-            "Could you tell me where he lives?",
-            "Do you know what time it is?",
-            "Can you tell me how to get there?",
-            "I wonder where she went yesterday"
+            "¿Podrías decirme dónde vive?",
+            "¿Sabes qué hora es?",
+            "¿Me puedes decir cómo llegar?",
+            "Me pregunto adónde fue ayer"
         )
     )
 

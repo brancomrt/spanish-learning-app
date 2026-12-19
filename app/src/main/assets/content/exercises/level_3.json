@@ -2308,5 +2308,99 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 206,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "Ese cuaderno azul es mío.",
+    "context_text": null,
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "posesivos",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 20601,
+        "question_text": "¿De quién es ese cuaderno azul?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 20602,
+        "question_text": "¿A quién pertenece ese cuaderno?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 20601,
+        "hint_order": 1,
+        "hint_text": "Pergunte a quem pertence o objeto.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20602,
+        "hint_order": 2,
+        "hint_text": "Use '¿De quién es...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20603,
+        "hint_order": 3,
+        "hint_text": "¿De quién es ese cuaderno azul?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Tengo dos hermanos y una hermana.",
+    "context_text": null,
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "familia",
+    "difficulty_score": 4,
+    "xp_reward": 20,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 20701,
+        "question_text": "¿Cuántos hermanos tienes?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 20702,
+        "question_text": "¿Cuántas personas hay en tu familia?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 20701,
+        "hint_order": 1,
+        "hint_text": "Pergunte quantos irmãos tem.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 20702,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuántos hermanos tienes?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 20703,
+        "hint_order": 3,
+        "hint_text": "¿Cuántos hermanos tienes?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

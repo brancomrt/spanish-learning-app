@@ -6,13 +6,14 @@ import android.util.Log
 import com.spanishlearning.app.data.database.SpanishLearningDatabase
 import com.spanishlearning.app.data.database.entity.AcceptedAnswerEntity
 import com.spanishlearning.app.data.database.entity.CategoryEntity
+import com.spanishlearning.app.data.database.entity.DictationExerciseEntity
 import com.spanishlearning.app.data.database.entity.ExerciseEntity
+import com.spanishlearning.app.data.database.entity.GrammarExampleEntity
+import com.spanishlearning.app.data.database.entity.GrammarLessonEntity
 import com.spanishlearning.app.data.database.entity.HintEntity
 import com.spanishlearning.app.data.database.entity.LevelEntity
 import com.spanishlearning.app.data.database.entity.VocabularyCardEntity
 import dagger.hilt.android.qualifiers.ApplicationContext
-import kotlinx.coroutines.sync.Mutex
-import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import javax.inject.Inject
@@ -44,8 +45,6 @@ class DatabaseSeeder @Inject constructor(
     private val db: SpanishLearningDatabase
 ) {
 
-    private val seedMutex = Mutex()
-
     private val json = Json {
         ignoreUnknownKeys = true
         coerceInputValues = true
@@ -57,28 +56,115 @@ class DatabaseSeeder @Inject constructor(
 
     /**
      * Executa o seeding apenas se ainda não foi realizado (flag `db_seeded` ausente ou false).
-     * Idempotente e sincronizado via [seedMutex]: chamadas concorrentes aguardam a conclusão
-     * do seeding antes de prosseguir.
+     * Idempotente: chamadas subsequentes retornam imediatamente.
      *
      * Requisito 11.1: primeira inicialização popula o banco.
      */
-    suspend fun seedIfNeeded() = seedMutex.withLock {
-        if (prefs.getBoolean(KEY_DB_SEEDED, false)) {
-            Log.d(TAG, "Database already seeded — skipping.")
-            return@withLock
+    suspend fun seedIfNeeded() {
+        val isFullySeeded = prefs.getBoolean(KEY_DB_SEEDED, false)
+        
+        if (!isFullySeeded) {
+            Log.i(TAG, "Starting database seeding...")
+            try {
+                seedLevels()
+                seedCategories()
+                seedExercises()
+                seedVocabulary()
+                seedGrammarLessons()
+                seedDictationExercises()
+                prefs.edit()
+                    .putBoolean(KEY_DB_SEEDED, true)
+                    .putInt(KEY_CONTENT_VERSION, CURRENT_CONTENT_VERSION)
+                    .apply()
+                Log.i(TAG, "Database seeding completed successfully.")
+            } catch (e: Exception) {
+                // Seeding failure is non-fatal: the app will retry on the next launch.
+                Log.e(TAG, "Database seeding failed — will retry on next launch.", e)
+            }
+        } else {
+            Log.d(TAG, "Database already seeded — checking for missing data.")
+            // Verifica se a tabela de dictation_exercises precisa ser re-seedada
+            // (pode acontecer após migração que dropa a tabela)
+            checkAndSeedDictationIfEmpty()
+            syncExercisesIfContentUpdated()
         }
+    }
 
-        Log.i(TAG, "Starting database seeding...")
+    /**
+     * Atualiza exercícios, respostas aceitas e dicas quando [CURRENT_CONTENT_VERSION]
+     * é incrementado, usando upsert para preservar o histórico de tentativas do usuário.
+     */
+    private suspend fun syncExercisesIfContentUpdated() {
+        val savedVersion = prefs.getInt(KEY_CONTENT_VERSION, 1)
+        if (savedVersion >= CURRENT_CONTENT_VERSION) return
+
+        Log.i(TAG, "Content update detected (v$savedVersion -> v$CURRENT_CONTENT_VERSION) — syncing content...")
         try {
-            seedLevels()
-            seedCategories()
-            seedExercises()
-            seedVocabulary()
-            prefs.edit().putBoolean(KEY_DB_SEEDED, true).apply()
-            Log.i(TAG, "Database seeding completed successfully.")
+            val exerciseFiles = listExerciseAssets()
+            for (fileName in exerciseFiles) {
+                seedExercisesFromFile("$EXERCISES_ASSET_DIR/$fileName", useUpsert = true)
+            }
+            seedDictationExercises(ignoreExisting = true)
+            seedGrammarLessons(useUpsert = true)
+            syncMissingVocabularyCards()
+            prefs.edit().putInt(KEY_CONTENT_VERSION, CURRENT_CONTENT_VERSION).apply()
+            Log.i(TAG, "Content sync to v$CURRENT_CONTENT_VERSION completed.")
         } catch (e: Exception) {
-            // Seeding failure is non-fatal: the app will retry on the next launch.
-            Log.e(TAG, "Database seeding failed — will retry on next launch.", e)
+            Log.e(TAG, "Content sync failed — will retry on next launch.", e)
+        }
+    }
+
+    /**
+     * Insere apenas cards de vocabulário novos (cuja palavra ainda não existe no nível),
+     * evitando duplicatas em atualizações de conteúdo.
+     */
+    private suspend fun syncMissingVocabularyCards() {
+        val vocabFiles = listVocabularyAssets()
+        for (fileName in vocabFiles) {
+            val assetPath = "$VOCABULARY_ASSET_DIR/$fileName"
+            val fileContent = readAsset(assetPath) ?: continue
+            val vocabFile = try {
+                json.decodeFromString<VocabularyFileJsonModel>(fileContent)
+            } catch (e: Exception) {
+                continue
+            }
+            val levelId = vocabFile.cards.firstOrNull()?.levelId ?: continue
+            val existingWords = db.vocabularyDao().getByLevel(levelId)
+                .map { it.word.trim().lowercase() }
+                .toSet()
+            val newCards = vocabFile.cards
+                .filter { it.word.trim().lowercase() !in existingWords }
+                .map { it.toEntity() }
+            if (newCards.isNotEmpty()) {
+                db.vocabularyDao().insertAll(newCards)
+                Log.d(TAG, "Synced ${newCards.size} new vocabulary cards from '$assetPath'.")
+            }
+            for (card in vocabFile.cards) {
+                if (card.word.trim().lowercase() in existingWords) {
+                    db.vocabularyDao().updateCardContent(
+                        levelId = levelId,
+                        word = card.word,
+                        definition = card.definition,
+                        exampleSentence = card.exampleSentence
+                    )
+                }
+            }
+        }
+    }
+    
+    /**
+     * Verifica se a tabela de exercícios de ditado está vazia e seed se necessário.
+     * Isso é útil após migrações que dropam e recriam a tabela.
+     */
+    private suspend fun checkAndSeedDictationIfEmpty() {
+        try {
+            val count = db.dictationDao().getTotalExerciseCount()
+            if (count == 0) {
+                Log.i(TAG, "Dictation exercises table is empty — reseeding...")
+                seedDictationExercises()
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "Error checking/seeding dictation exercises: ${e.message}", e)
         }
     }
 
@@ -157,7 +243,7 @@ class DatabaseSeeder @Inject constructor(
      * Processa um único arquivo de exercícios.
      * Em caso de erro de serialização, registra e retorna sem lançar exceção (req 11.4).
      */
-    private suspend fun seedExercisesFromFile(assetPath: String) {
+    private suspend fun seedExercisesFromFile(assetPath: String, useUpsert: Boolean = false) {
         val fileContent = readAsset(assetPath) ?: run {
             Log.w(TAG, "Exercise file not readable: $assetPath — skipping.")
             return
@@ -175,7 +261,11 @@ class DatabaseSeeder @Inject constructor(
         }
 
         val exerciseEntities = exercises.map { it.toEntity() }
-        db.exerciseDao().insertAll(exerciseEntities)
+        if (useUpsert) {
+            db.exerciseDao().upsertAll(exerciseEntities)
+        } else {
+            db.exerciseDao().insertAll(exerciseEntities)
+        }
 
         // Insert accepted answers, using the exercise's JSON id to link them.
         val answerEntities = exercises.flatMap { exercise ->
@@ -266,6 +356,115 @@ class DatabaseSeeder @Inject constructor(
             Log.w(TAG, "Could not list vocabulary assets directory '$VOCABULARY_ASSET_DIR': ${e.message}")
             emptyList()
         }
+    }
+
+    // -----------------------------------------------------------------------
+    // Grammar Lessons seeding (v1.28.0)
+    // -----------------------------------------------------------------------
+
+    /**
+     * Lê `assets/content/grammar_lessons.json` e insere as lições de gramática no banco.
+     */
+    private suspend fun seedGrammarLessons(useUpsert: Boolean = false) {
+        val grammarJson = readAsset(GRAMMAR_LESSONS_ASSET_PATH) ?: run {
+            Log.w(TAG, "grammar_lessons.json not found in assets — skipping grammar seeding.")
+            return
+        }
+
+        val lessons: List<GrammarLessonJsonModel> = try {
+            json.decodeFromString(grammarJson)
+        } catch (e: SerializationException) {
+            Log.e(TAG, "Failed to parse grammar_lessons.json: ${e.message}", e)
+            return
+        }
+
+        // Insert or upsert lessons (upsert preserves user grammar_progress)
+        val lessonEntities = lessons.map { lesson ->
+            GrammarLessonEntity(
+                id = lesson.id,
+                levelId = lesson.levelId,
+                grammarTopic = lesson.grammarTopic,
+                title = lesson.title,
+                explanation = lesson.explanation,
+                formula = lesson.formula,
+                sortOrder = lesson.sortOrder,
+                iconEmoji = lesson.iconEmoji
+            )
+        }
+        if (useUpsert) {
+            db.grammarLessonDao().upsertLessons(lessonEntities)
+        } else {
+            db.grammarLessonDao().insertLessons(lessonEntities)
+        }
+
+        // Insert or upsert examples for each lesson
+        var exampleId = 1L
+        for (lesson in lessons) {
+            val exampleEntities = lesson.examples.mapIndexed { index, example ->
+                GrammarExampleEntity(
+                    id = exampleId++,
+                    lessonId = lesson.id,
+                    sentence = example.sentence,
+                    translation = example.translation,
+                    highlight = example.highlight,
+                    note = example.note,
+                    isCorrect = example.isCorrect,
+                    sortOrder = index
+                )
+            }
+            if (exampleEntities.isNotEmpty()) {
+                if (useUpsert) {
+                    db.grammarLessonDao().upsertExamples(exampleEntities)
+                } else {
+                    db.grammarLessonDao().insertExamples(exampleEntities)
+                }
+            }
+        }
+
+        Log.d(TAG, "Seeded ${lessonEntities.size} grammar lessons (useUpsert=$useUpsert).")
+    }
+
+    // -----------------------------------------------------------------------
+    // Dictation Exercises seeding (v1.30.0) - Callan Method Style
+    // -----------------------------------------------------------------------
+
+    /**
+     * Lê `assets/content/dictation_exercises.json` e insere os exercícios de ditado no banco.
+     * Formato Callan: textos completos organizados por Stage (1-12).
+     */
+    private suspend fun seedDictationExercises(ignoreExisting: Boolean = false) {
+        val dictationJson = readAsset(DICTATION_EXERCISES_ASSET_PATH) ?: run {
+            Log.w(TAG, "dictation_exercises.json not found in assets — skipping dictation seeding.")
+            return
+        }
+
+        val exercises: List<DictationExerciseJsonModel> = try {
+            json.decodeFromString(dictationJson)
+        } catch (e: SerializationException) {
+            Log.e(TAG, "Failed to parse dictation_exercises.json: ${e.message}", e)
+            return
+        }
+
+        val entities = exercises.map { exercise ->
+            DictationExerciseEntity(
+                id = exercise.id,
+                stage = exercise.stage,
+                title = exercise.title,
+                text = exercise.text,
+                segments = exercise.segments,
+                translation = exercise.translation,
+                wordCount = exercise.wordCount,
+                grammarFocus = exercise.grammarFocus,
+                completed = false
+            )
+        }
+        if (ignoreExisting) {
+            db.dictationDao().insertMissingExercises(entities)
+        } else {
+            db.dictationDao().insertExercises(entities)
+        }
+
+        Log.d(TAG, "Seeded ${entities.size} dictation exercises (ignoreExisting=$ignoreExisting).")
     }
 
     // -----------------------------------------------------------------------
@@ -375,11 +574,15 @@ class DatabaseSeeder @Inject constructor(
     companion object {
         private const val TAG = "DatabaseSeeder"
         private const val PREFS_NAME = "app_prefs"
-        private const val KEY_DB_SEEDED = "db_seeded_es_v4"
+        private const val KEY_DB_SEEDED = "db_seeded"
+        private const val KEY_CONTENT_VERSION = "content_version"
+        private const val CURRENT_CONTENT_VERSION = 9
         private const val LEVELS_ASSET_PATH = "content/levels.json"
         private const val CATEGORIES_ASSET_PATH = "content/categories.json"
         private const val EXERCISES_ASSET_DIR = "content/exercises"
         private const val VOCABULARY_ASSET_DIR = "content/vocabulary"
+        private const val GRAMMAR_LESSONS_ASSET_PATH = "content/grammar_lessons.json"
+        private const val DICTATION_EXERCISES_ASSET_PATH = "content/dictation_exercises.json"
         private val LEVEL_FILE_PATTERN = Regex("^level_\\d+\\.json$")
         private val VOCAB_FILE_PATTERN = Regex("^level_\\d+_vocab\\.json$")
     }

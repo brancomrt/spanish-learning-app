@@ -1688,5 +1688,146 @@
       }
     ],
     "prompt_text": "Disculpe, ¿cómo puedo llegar a la estación de metro más cercana?"
+  },
+  {
+    "id": 8,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Esto es un bolígrafo azul.",
+    "context_text": null,
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ser - objetos",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 801,
+        "question_text": "¿Qué es esto?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 802,
+        "question_text": "¿Qué objeto es este?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 801,
+        "hint_order": 1,
+        "hint_text": "Pergunte o que é o objeto.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 802,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué es...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 803,
+        "hint_order": 3,
+        "hint_text": "¿Qué es esto?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "Tengo veinticinco años.",
+    "context_text": null,
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "tener - edad",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 901,
+        "question_text": "¿Cuántos años tienes?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 902,
+        "question_text": "¿Qué edad tienes?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 901,
+        "hint_order": 1,
+        "hint_text": "Em espanhol usamos 'tener años' para idade.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 902,
+        "hint_order": 2,
+        "hint_text": "Comece com '¿Cuántos años...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 903,
+        "hint_order": 3,
+        "hint_text": "¿Cuántos años tienes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "El libro cuesta veinte euros.",
+    "context_text": null,
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "costar - precios",
+    "difficulty_score": 2,
+    "xp_reward": 10,
+    "sort_order": 2,
+    "accepted_answers": [
+      {
+        "id": 1001,
+        "question_text": "¿Cuánto cuesta el libro?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1002,
+        "question_text": "¿Cuánto vale el libro?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1001,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre preço.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1002,
+        "hint_order": 2,
+        "hint_text": "Use 'Cuánto cuesta'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1003,
+        "hint_order": 3,
+        "hint_text": "¿Cuánto cuesta el libro?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

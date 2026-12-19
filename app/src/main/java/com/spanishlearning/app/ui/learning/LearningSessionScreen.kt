@@ -1,8 +1,14 @@
 package com.spanishlearning.app.ui.learning
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -12,25 +18,42 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.HelpOutline
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LightbulbCircle
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Mic
+import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.RecordVoiceOver
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.SportsSoccer
+import androidx.compose.material.icons.filled.Visibility
+import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Surface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -49,14 +72,19 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavBackStackEntry
@@ -69,8 +97,11 @@ import com.spanishlearning.app.domain.model.Hint
 import com.spanishlearning.app.domain.model.HintType
 import com.spanishlearning.app.domain.model.QuestionType
 import com.spanishlearning.app.ui.components.AchievementUnlockDialog
+import com.spanishlearning.app.ui.components.ExpressiveFloatingToolbar
 import com.spanishlearning.app.ui.components.LevelUnlockedDialog
+import com.spanishlearning.app.ui.components.expressivePressMotion
 import com.spanishlearning.app.ui.components.parseLevelNumberFromKey
+import com.spanishlearning.app.ui.components.rememberMorphingCornerShape
 
 const val LEARNING_SESSION_ROUTE = "learning_session/{levelId}/{categoryId}"
 
@@ -121,6 +152,7 @@ fun LearningSessionScreen(
                 state = state,
                 onSubmit = { answer -> viewModel.submitAnswer(answer) },
                 onHint = { viewModel.requestHint() },
+                onRevealAnswer = { viewModel.revealAnswer() },
                 onNext = { viewModel.moveToNext() },
                 onClearResult = { viewModel.clearLastResult() },
                 onAbandon = { navController.popBackStack() },
@@ -151,6 +183,7 @@ private fun ExerciseContent(
     state: LearningUiState.ExerciseActive,
     onSubmit: (String) -> Unit,
     onHint: () -> Unit,
+    onRevealAnswer: () -> Unit,
     onNext: () -> Unit,
     onClearResult: () -> Unit,
     onAbandon: () -> Unit = {},
@@ -219,6 +252,7 @@ private fun ExerciseContent(
             ExerciseTopBar(
                 currentIndex = state.currentIndex + 1,
                 totalExercises = state.totalExercises,
+                sessionXp = state.sessionXp,
                 onAbandon = { showAbandonDialog = true }
             )
         }
@@ -272,53 +306,30 @@ private fun ExerciseContent(
                     }
                 }
 
-                // Campo de texto + botão de microfone lado a lado
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    val inputLabel = if (isAnswerMode) "Digite ou fale a resposta em espanhol" else "Digite ou fale a pergunta em espanhol"
-                    val inputPlaceholder = if (isAnswerMode) "Ex.: Sí, ya tengo acceso a la VPN." else "Ex.: ¿Qué especificaciones tiene tu computadora?"
-                    OutlinedTextField(
-                        value = questionInput,
-                        onValueChange = { questionInput = it },
-                        modifier = Modifier
-                            .weight(1f)
-                            .focusRequester(focusRequester),
-                        label = { Text(inputLabel) },
-                        placeholder = { Text(inputPlaceholder) },
-                        enabled = !hasResult,
-                        singleLine = false,
-                        maxLines = 3,
-                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-                        keyboardActions = KeyboardActions(
-                            onDone = {
-                                if (questionInput.isNotBlank() && !hasResult) {
-                                    onSubmit(questionInput)
-                                }
+                // Campo de texto em largura total
+                val inputLabel = if (isAnswerMode) "Digite ou fale a resposta em espanhol" else "Digite ou fale a pergunta em espanhol"
+                val inputPlaceholder = if (isAnswerMode) "Ex.: Sí, me gusta. / No, gracias." else "Ex.: ¿Cuál es tu nombre?"
+                OutlinedTextField(
+                    value = questionInput,
+                    onValueChange = { questionInput = it },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .focusRequester(focusRequester),
+                    shape = RoundedCornerShape(18.dp),
+                    label = { Text(inputLabel) },
+                    placeholder = { Text(inputPlaceholder) },
+                    enabled = !hasResult,
+                    singleLine = false,
+                    maxLines = 3,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                    keyboardActions = KeyboardActions(
+                        onDone = {
+                            if (questionInput.isNotBlank() && !hasResult) {
+                                onSubmit(questionInput)
                             }
-                        )
+                        }
                     )
-
-                    Spacer(modifier = Modifier.width(8.dp))
-
-                    // Botão de microfone — desativado durante feedback
-                    IconButton(
-                        onClick = launchSpeech,
-                        enabled = !hasResult,
-                        modifier = Modifier.size(48.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Filled.Mic,
-                            contentDescription = "Responder por voz",
-                            tint = if (!hasResult)
-                                MaterialTheme.colorScheme.primary
-                            else
-                                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f),
-                            modifier = Modifier.size(28.dp)
-                        )
-                    }
-                }
+                )
 
                 Spacer(modifier = Modifier.height(4.dp))
 
@@ -326,9 +337,27 @@ private fun ExerciseContent(
                     SubmitHintButtons(
                         canSubmit = questionInput.isNotBlank(),
                         canShowHint = canRequestMoreHints,
+                        canRevealAnswer = !state.answerRevealed,
+                        onVoice = launchSpeech,
                         onSubmit = { onSubmit(questionInput) },
-                        onHint = onHint
+                        onHint = onHint,
+                        onRevealAnswer = onRevealAnswer
                     )
+                }
+
+                // Resposta revelada inline (antes de submeter)
+                if (state.answerRevealed && primaryAnswer != null && !hasResult) {
+                    AcceptedAnswerReveal(
+                        primaryAnswer = primaryAnswer,
+                        acceptedAnswers = exercise.acceptedAnswers
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    Button(
+                        onClick = onNext,
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Text("Próximo exercício →")
+                    }
                 }
 
                 // Dicas reveladas inline (antes de submeter a resposta)
@@ -346,6 +375,7 @@ private fun ExerciseContent(
                     attemptCount = state.attemptCount,
                     revealedHints = state.revealedHints,
                     primaryAnswer = primaryAnswer,
+                    acceptedAnswers = exercise.acceptedAnswers,
                     onNext = onNext,
                     onTryAgain = {
                         questionInput = ""
@@ -363,29 +393,72 @@ private fun ExerciseContent(
 private fun ExerciseTopBar(
     currentIndex: Int,
     totalExercises: Int,
+    sessionXp: Int = 0,
     onAbandon: () -> Unit = {}
 ) {
-    TopAppBar(
-        title = {
-            Text(
-                text = "Exercício $currentIndex de $totalExercises",
-                style = MaterialTheme.typography.titleMedium
+    val progress = (currentIndex.toFloat() / totalExercises.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
+    Column {
+        TopAppBar(
+            title = {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Text(
+                        text = "Exercício $currentIndex de $totalExercises",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                    if (sessionXp > 0) {
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = MaterialTheme.colorScheme.tertiaryContainer
+                        ) {
+                            Text(
+                                text = "⭐ +$sessionXp XP",
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer
+                            )
+                        }
+                    }
+                }
+            },
+            navigationIcon = {
+                IconButton(onClick = onAbandon) {
+                    Icon(
+                        imageVector = Icons.Filled.Close,
+                        contentDescription = "Abandonar sessão"
+                    )
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(
+                containerColor = MaterialTheme.colorScheme.surface,
+                titleContentColor = MaterialTheme.colorScheme.onSurface,
+                navigationIconContentColor = MaterialTheme.colorScheme.onSurface
             )
-        },
-        navigationIcon = {
-            IconButton(onClick = onAbandon) {
-                Icon(
-                    imageVector = Icons.Filled.Close,
-                    contentDescription = "Abandonar sessão"
-                )
-            }
-        },
-        colors = TopAppBarDefaults.topAppBarColors(
-            containerColor = MaterialTheme.colorScheme.primaryContainer,
-            titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-            navigationIconContentColor = MaterialTheme.colorScheme.onPrimaryContainer
         )
-    )
+        val animatedProgress by animateFloatAsState(
+            targetValue = progress,
+            animationSpec = spring(
+                dampingRatio = Spring.DampingRatioNoBouncy,
+                stiffness = Spring.StiffnessLow
+            ),
+            label = "session_progress_spring"
+        )
+        LinearProgressIndicator(
+            progress = { animatedProgress },
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(6.dp)
+                .padding(horizontal = 16.dp)
+                .clip(RoundedCornerShape(3.dp)),
+            color = MaterialTheme.colorScheme.primary,
+            trackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)
+        )
+        Spacer(modifier = Modifier.height(4.dp))
+    }
 }
 
 @Composable
@@ -425,6 +498,42 @@ private fun ContextCard(contextText: String) {
     }
 }
 
+private data class SessionCardVisual(
+    val icon: ImageVector,
+    val emojis: String,
+    val themeLabel: String,
+    val gradientColors: List<Color>
+)
+
+private fun resolveSessionVisual(text: String): SessionCardVisual {
+    val t = text.lowercase()
+    fun hasAny(vararg words: String) = words.any { t.contains(it) }
+    return when {
+        hasAny("dog", "cat", "bird", "animal", "horse", "cow", "sheep", "elephant", "mouse", "monkey", "fish", "tree", "flower", "garden") ->
+            SessionCardVisual(Icons.Filled.Pets, "🐶 🐱 🌳", "Nature & Animals", listOf(Color(0xFF1B5E20), Color(0xFF43A047)))
+        hasAny("best", "charlie", "kate", "family", "mother", "father", "son", "daughter", "wife", "husband", "friend", "work", "office", "team", "meeting", "boss") ->
+            SessionCardVisual(Icons.Filled.Groups, "👨‍👩‍👧‍👦 💼 💬", "People & Work", listOf(Color(0xFF0D47A1), Color(0xFF1E88E5)))
+        hasAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "pink", "brown") ->
+            SessionCardVisual(Icons.Filled.Palette, "🎨 🌈 🖍️", "Colours & Style", listOf(Color(0xFF4A148C), Color(0xFF8E24AA)))
+        hasAny("shirt", "trousers", "jacket", "shoe", "hat", "dress", "suit", "tie", "clothes", "wear") ->
+            SessionCardVisual(Icons.Filled.Checkroom, "👗 👔 👟", "Clothes & Wearing", listOf(Color(0xFF880E4F), Color(0xFFD81B60)))
+        hasAny("number", "plus", "minus", "hundred", "million", "money", "price", "cost", "pay", "salary", "budget") ->
+            SessionCardVisual(Icons.Filled.Calculate, "🔢 💳 📊", "Numbers & Finance", listOf(Color(0xFF283593), Color(0xFF3949AB)))
+        hasAny("head", "hand", "eye", "doctor", "hospital", "health", "sick", "medicine", "body") ->
+            SessionCardVisual(Icons.Filled.Favorite, "❤️ 🩺 🖐️", "Body & Health", listOf(Color(0xFFB71C1C), Color(0xFFE53935)))
+        hasAny("travel", "airport", "flight", "hotel", "train", "bus", "car", "city", "country", "brazil", "england", "world") ->
+            SessionCardVisual(Icons.Filled.Public, "✈️ 🌍 🗺️", "Travel & Places", listOf(Color(0xFF004D40), Color(0xFF00897B)))
+        hasAny("food", "eat", "drink", "coffee", "tea", "breakfast", "lunch", "dinner", "restaurant", "cake", "cook") ->
+            SessionCardVisual(Icons.Filled.Restaurant, "🍽️ ☕ 🎂", "Food & Dining", listOf(Color(0xFFE65100), Color(0xFFFB8C00)))
+        hasAny("sun", "rain", "weather", "winter", "summer", "morning", "tomorrow", "yesterday", "week", "month") ->
+            SessionCardVisual(Icons.Filled.WbSunny, "☀️ 📅 🌧️", "Time & Weather", listOf(Color(0xFF01579B), Color(0xFF039BE5)))
+        hasAny("football", "sport", "music", "guitar", "piano", "movie", "game", "play") ->
+            SessionCardVisual(Icons.Filled.SportsSoccer, "⚽ 🎸 🎮", "Leisure & Sports", listOf(Color(0xFF33691E), Color(0xFF7CB342)))
+        else ->
+            SessionCardVisual(Icons.Filled.RecordVoiceOver, "🗣️ 💬 ✨", "Active Conversation", listOf(Color(0xFF312E81), Color(0xFF4F46E5)))
+    }
+}
+
 @Composable
 private fun AnswerCard(
     displayText: String,
@@ -433,38 +542,104 @@ private fun AnswerCard(
     ttsManager: com.spanishlearning.app.ui.components.TtsManager? = null,
     ttsState: com.spanishlearning.app.ui.components.TtsState = com.spanishlearning.app.ui.components.TtsState.IDLE
 ) {
+    val visual = remember(displayText) { resolveSessionVisual(displayText) }
+    val modeBadge = if (label == "Pergunta") "💬 Formule a RESPOSTA" else "🗣️ Formule a PERGUNTA"
+
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
+        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
-        Column(
-            modifier = Modifier.fillMaxWidth().padding(16.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically
+        Column(modifier = Modifier.fillMaxWidth()) {
+            // Cabeçalho temático com gradiente e ícone
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.horizontalGradient(visual.gradientColors))
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
             ) {
-                Text(text = label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
-                if (ttsManager != null) {
-                    Spacer(modifier = Modifier.width(4.dp))
-                    TtsButton(
-                        text = displayText,
-                        manager = ttsManager,
-                        state = ttsState,
-                        size = 18.dp
-                    )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Surface(
+                            shape = CircleShape,
+                            color = Color.White.copy(alpha = 0.2f),
+                            modifier = Modifier.size(40.dp)
+                        ) {
+                            Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
+                                Icon(
+                                    imageVector = visual.icon,
+                                    contentDescription = visual.themeLabel,
+                                    tint = Color.White,
+                                    modifier = Modifier.size(22.dp)
+                                )
+                            }
+                        }
+                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(
+                                text = visual.themeLabel,
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White.copy(alpha = 0.9f)
+                            )
+                            Surface(
+                                shape = RoundedCornerShape(6.dp),
+                                color = Color.White.copy(alpha = 0.22f)
+                            ) {
+                                Text(
+                                    text = modeBadge,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = Color.White
+                                )
+                            }
+                        }
+                    }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(text = visual.emojis, fontSize = 18.sp)
+                        if (ttsManager != null) {
+                            Surface(
+                                shape = CircleShape,
+                                color = Color.White.copy(alpha = 0.85f)
+                            ) {
+                                TtsButton(
+                                    text = displayText,
+                                    manager = ttsManager,
+                                    state = ttsState,
+                                    size = 18.dp
+                                )
+                            }
+                        }
+                    }
                 }
             }
-            Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = displayText,
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-                textAlign = TextAlign.Center
-            )
+
+            // Corpo do texto principal
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp, vertical = 20.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = displayText,
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    textAlign = TextAlign.Center
+                )
+            }
         }
     }
 }
@@ -473,19 +648,75 @@ private fun AnswerCard(
 private fun SubmitHintButtons(
     canSubmit: Boolean,
     canShowHint: Boolean,
+    canRevealAnswer: Boolean,
+    onVoice: () -> Unit = {},
     onSubmit: () -> Unit,
-    onHint: () -> Unit
+    onHint: () -> Unit,
+    onRevealAnswer: () -> Unit
 ) {
-    Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = onSubmit, enabled = canSubmit, modifier = Modifier.fillMaxWidth()) {
-            Text(text = "Verificar", style = MaterialTheme.typography.labelLarge)
+    val micInteraction = remember { MutableInteractionSource() }
+    val submitInteraction = remember { MutableInteractionSource() }
+
+    ExpressiveFloatingToolbar {
+        FilledTonalIconButton(
+            onClick = onVoice,
+            interactionSource = micInteraction,
+            modifier = Modifier
+                .size(48.dp)
+                .expressivePressMotion(micInteraction, pressedScale = 0.9f)
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Mic,
+                contentDescription = "Responder por voz"
+            )
         }
+
         if (canShowHint) {
-            OutlinedButton(onClick = onHint, modifier = Modifier.fillMaxWidth()) {
-                Icon(imageVector = Icons.Filled.LightbulbCircle, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(modifier = Modifier.width(6.dp))
-                Text(text = "Dica", style = MaterialTheme.typography.labelLarge)
+            FilledTonalIconButton(
+                onClick = onHint,
+                modifier = Modifier.size(48.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.LightbulbCircle,
+                    contentDescription = "Dica"
+                )
             }
+        }
+
+        if (canRevealAnswer) {
+            FilledTonalIconButton(
+                onClick = onRevealAnswer,
+                modifier = Modifier.size(48.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Visibility,
+                    contentDescription = "Ver resposta"
+                )
+            }
+        }
+
+        Button(
+            onClick = onSubmit,
+            enabled = canSubmit,
+            interactionSource = submitInteraction,
+            shape = rememberMorphingCornerShape(
+                interactionSource = submitInteraction,
+                restingRadius = 26.dp,
+                pressedRadius = 14.dp
+            ),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+            modifier = Modifier
+                .weight(1f)
+                .height(50.dp)
+                .expressivePressMotion(submitInteraction)
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Check,
+                contentDescription = null,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(text = "Verificar", style = MaterialTheme.typography.labelLarge)
         }
     }
 }

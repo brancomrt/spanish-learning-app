@@ -135,7 +135,7 @@ fun Achievement.displayName(): String = when (achievementKey) {
  * Returns a short motivational description for the achievement.
  */
 fun Achievement.description(): String = when (achievementKey) {
-    "first_correct"        -> "Você acertou sua primeira pergunta em inglês!"
+    "first_correct"        -> "Você acertou sua primeira pergunta em espanhol!"
     "streak_7"             -> "Sete dias consecutivos de prática. Continue assim!"
     "streak_30"            -> "Trinta dias seguidos! Você é dedicado de verdade."
     "level_1_complete"     -> "Parabéns! Você completou o Nível 1."

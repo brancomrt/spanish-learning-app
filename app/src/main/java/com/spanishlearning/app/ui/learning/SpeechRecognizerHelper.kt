@@ -9,10 +9,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 
 /**
- * Encapsula o RecognizerIntent do Android para reconhecimento de voz em inglês.
+ * Encapsula o RecognizerIntent do Android para reconhecimento de voz em espanhol.
  *
  * Usa o reconhecedor de voz do sistema (Google Speech Services) com locale
- * fixado em "en-US", independente do idioma do dispositivo.
+ * fixado em "es-ES", independente do idioma do dispositivo.
  *
  * O texto transcrito é entregue via [onResult]. Em caso de erro ou cancelamento
  * [onResult] não é chamado.
@@ -37,11 +37,11 @@ fun rememberSpeechLauncher(onResult: (String) -> Unit): () -> Unit {
     return remember(launcher) {
         {
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-                // Reconhece em espanhol latino independente do idioma do dispositivo
-                putExtra(RecognizerIntent.EXTRA_LANGUAGE, "es-419")
-                putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "es-419")
+                // Reconhece em espanhol independente do idioma do dispositivo
+                putExtra(RecognizerIntent.EXTRA_LANGUAGE, "es-ES")
+                putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "es-ES")
                 // Mensagem exibida no diálogo de reconhecimento
-                putExtra(RecognizerIntent.EXTRA_PROMPT, "Hable en español (latinoamérica)")
+                putExtra(RecognizerIntent.EXTRA_PROMPT, "Fale a pergunta em espanhol")
                 // Retorna múltiplas hipóteses (usamos só a primeira/melhor)
                 putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
             }

@@ -1,0 +1,512 @@
+[
+  {
+    "id": 1,
+    "levelId": 1,
+    "grammarTopic": "Ser vs Estar",
+    "title": "Verbos Ser e Estar no Presente",
+    "explanation": "Em espanhol, 'ser' indica identidade, profissão, origem e características permanentes. 'Estar' indica localização física, estados temporários e emoções.",
+    "formula": "Ser: soy/eres/es/somos/son | Estar: estoy/estás/está/estamos/están",
+    "sortOrder": 1,
+    "iconEmoji": "📝",
+    "examples": [
+      {
+        "sentence": "Soy desarrollador y vivo en Bogotá.",
+        "translation": "Sou desenvolvedor e moro em Bogotá.",
+        "highlight": "Soy",
+        "note": "Use 'ser' para profissão e identidade.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Madrid está en España.",
+        "translation": "Madri fica na Espanha.",
+        "highlight": "está",
+        "note": "Localização geográfica sempre usa 'estar'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Madrid es en España.",
+        "translation": "Madri fica na Espanha.",
+        "highlight": "es",
+        "note": "Erro comum do português: localização usa 'estar', nunca 'ser'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "levelId": 1,
+    "grammarTopic": "Interrogativos",
+    "title": "Palavras Interrogativas e Sinais ¿...?",
+    "explanation": "Todas as perguntas em espanhol usam '¿' no início e '?' no fim. As palavras interrogativas (qué, dónde, cuándo, cómo, quién, por qué, cuánto, cuál) sempre levam acento gráfico.",
+    "formula": "¿Interrogativo + verbo conjugado + complemento?",
+    "sortOrder": 2,
+    "iconEmoji": "❓",
+    "examples": [
+      {
+        "sentence": "¿Dónde vives?",
+        "translation": "Onde você mora?",
+        "highlight": "¿Dónde",
+        "note": "Note o '¿' inicial e o acento em 'dónde'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Cómo te llamas?",
+        "translation": "Como você se chama?",
+        "highlight": "¿Cómo",
+        "note": "Use 'cómo' para perguntar o nome.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Por qué estudias español?",
+        "translation": "Por que você estuda espanhol?",
+        "highlight": "Por qué",
+        "note": "Em perguntas, 'por qué' é separado e com acento.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "levelId": 1,
+    "grammarTopic": "Presente Regular",
+    "title": "Presente do Indicativo (-ar, -er, -ir)",
+    "explanation": "Os verbos regulares no presente trocam a terminação do infinitivo conforme o sujeito. Na fala, o pronome sujeito geralmente é omitido.",
+    "formula": "-ar: -o, -as, -a, -amos, -an | -er/-ir: -o, -es, -e, -emos/-imos, -en",
+    "sortOrder": 3,
+    "iconEmoji": "🔤",
+    "examples": [
+      {
+        "sentence": "Trabajo en una empresa de tecnología.",
+        "translation": "Trabalho em uma empresa de tecnologia.",
+        "highlight": "Trabajo",
+        "note": "1ª pessoa do singular sempre termina em -o nos verbos regulares.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Ella habla español muy bien.",
+        "translation": "Ela fala espanhol muito bem.",
+        "highlight": "habla",
+        "note": "3ª pessoa de 'hablar'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "levelId": 2,
+    "grammarTopic": "Estar + Gerundio",
+    "title": "Presente Contínuo (Estar + Gerúndio)",
+    "explanation": "Para descrever ações acontecendo neste exato momento, combine 'estar' no presente com o gerúndio (-ando / -iendo).",
+    "formula": "estar (presente) + verbo (-ando / -iendo)",
+    "sortOrder": 1,
+    "iconEmoji": "⏳",
+    "examples": [
+      {
+        "sentence": "Estoy revisando el servidor ahora.",
+        "translation": "Estou revisando o servidor agora.",
+        "highlight": "revisando",
+        "note": "Verbos em -ar formam -ando.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "El sistema está funcionando bien.",
+        "translation": "O sistema está funcionando bem.",
+        "highlight": "funcionando",
+        "note": "Ação em andamento.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Estamos aprendiendo español rápido.",
+        "translation": "Estamos aprendendo espanhol rápido.",
+        "highlight": "aprendiendo",
+        "note": "Verbos em -er/-ir formam -iendo.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "levelId": 2,
+    "grammarTopic": "Verbo Gustar",
+    "title": "Verbos como Gustar, Doler e Encantar",
+    "explanation": "Em espanhol, o verbo concorda com o objeto que agrada ou dói, e a pessoa recebe o pronome indireto (me, te, le, nos, les).",
+    "formula": "(A mí) me / te / le + gusta(n) / duele(n) + sustantivo",
+    "sortOrder": 2,
+    "iconEmoji": "❤️",
+    "examples": [
+      {
+        "sentence": "Me gusta el café sin azúcar.",
+        "translation": "Eu gosto de café sem açúcar.",
+        "highlight": "Me gusta",
+        "note": "Objeto singular usa 'gusta'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Me gustan los libros de ciencia.",
+        "translation": "Eu gosto dos livros de ciência.",
+        "highlight": "gustan",
+        "note": "Objeto plural usa 'gustan'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Me duele la cabeza.",
+        "translation": "Minha cabeça está doendo.",
+        "highlight": "Me duele",
+        "note": "'Doler' segue a mesma estrutura.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "levelId": 2,
+    "grammarTopic": "Hay vs Estar",
+    "title": "Diferença entre Hay e Está/Están",
+    "explanation": "'Hay' (haver/ter existencial) indica existência de algo indefinido ('Hay un problema'). 'Está/Están' indica a localização de algo específico.",
+    "formula": "Hay + un/una/muchos | El/La + sustantivo + está/están",
+    "sortOrder": 3,
+    "iconEmoji": "📍",
+    "examples": [
+      {
+        "sentence": "Hay un error en la red.",
+        "translation": "Há um erro na rede.",
+        "highlight": "Hay",
+        "note": "'Hay' é invariável para singular e plural.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "El router está en la oficina.",
+        "translation": "O roteador está no escritório.",
+        "highlight": "está",
+        "note": "Objeto definido + localização usa 'estar'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "levelId": 3,
+    "grammarTopic": "Pretérito Indefinido",
+    "title": "Passado Pontual (Pretérito Indefinido)",
+    "explanation": "Usado para ações concluídas em um momento específico do passado (ayer, el año pasado, en 2024).",
+    "formula": "-ar: -é, -aste, -ó, -amos, -aron | -er/-ir: -í, -iste, -ió, -imos, -ieron",
+    "sortOrder": 1,
+    "iconEmoji": "⏪",
+    "examples": [
+      {
+        "sentence": "Ayer corregí el error en el código.",
+        "translation": "Ontem corrigi o erro no código.",
+        "highlight": "corregí",
+        "note": "1ª pessoa singular em -ir termina em -í.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Compraste el boleto ayer?",
+        "translation": "Você comprou a passagem ontem?",
+        "highlight": "Compraste",
+        "note": "2ª pessoa singular em -ar termina em -aste.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Fuimos al centro en metro.",
+        "translation": "Fomos ao centro de metrô.",
+        "highlight": "Fuimos",
+        "note": "'Ir' e 'ser' compartilham o irregular 'fui, fuiste, fue, fuimos'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "levelId": 3,
+    "grammarTopic": "Posesivos",
+    "title": "Adjetivos e Pronomes Possessivos",
+    "explanation": "Adjetivos possessivos vêm antes do substantivo (mi, tu, su, nuestro). Pronomes substituem o substantivo (mío, tuyo, suyo, nuestro) e concordam em gênero/número.",
+    "formula": "mi/mis + sustantivo | el/la + mío/a/os/as",
+    "sortOrder": 2,
+    "iconEmoji": "🎒",
+    "examples": [
+      {
+        "sentence": "Mi computadora está en la mesa.",
+        "translation": "Meu computador está na mesa.",
+        "highlight": "Mi",
+        "note": "Antes do substantivo, não muda entre masculino/feminino.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Ese cuaderno azul es mío.",
+        "translation": "Esse caderno azul é meu.",
+        "highlight": "mío",
+        "note": "Sem substantivo depois, use a forma tônica 'mío'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "levelId": 3,
+    "grammarTopic": "Pretérito Imperfecto",
+    "title": "Hábitos e Descrições no Passado (Imperfecto)",
+    "explanation": "Usado para ações habituais no passado, idade, hora e descrições de cenário. Muito usado junto com o Indefinido.",
+    "formula": "-ar: -aba, -abas, -aba, -ábamos, -aban | -er/-ir: -ía, -ías, -ía, -íamos, -ían",
+    "sortOrder": 3,
+    "iconEmoji": "🕰️",
+    "examples": [
+      {
+        "sentence": "Antes trabajaba en otra ciudad.",
+        "translation": "Antes eu trabalhava em outra cidade.",
+        "highlight": "trabajaba",
+        "note": "Rotina ou estado contínuo no passado.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Cuando era niño, jugaba al fútbol.",
+        "translation": "Quando era criança, jogava futebol.",
+        "highlight": "era",
+        "note": "'Ser' é irregular no imperfeito: era, eras, era, éramos, eran.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "levelId": 4,
+    "grammarTopic": "Por vs Para",
+    "title": "Diferença entre Por e Para",
+    "explanation": "'Por' indica causa, motivo, meio ou duração. 'Para' indica finalidade, destinatário, direção ou prazo.",
+    "formula": "por (causa/meio/duração) vs para (objetivo/destino/prazo)",
+    "sortOrder": 1,
+    "iconEmoji": "🧭",
+    "examples": [
+      {
+        "sentence": "Gracias por tu ayuda.",
+        "translation": "Obrigado pela sua ajuda.",
+        "highlight": "por",
+        "note": "Motivo/agradecimento usa 'por'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "El despliegue es para el viernes.",
+        "translation": "A implantação é para sexta-feira.",
+        "highlight": "para",
+        "note": "Prazo definido usa 'para'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Estudio español para trabajar en Latinoamérica.",
+        "translation": "Estudo espanhol para trabalhar na América Latina.",
+        "highlight": "para",
+        "note": "Finalidade usa 'para'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "levelId": 4,
+    "grammarTopic": "Comparativos e Superlativos",
+    "title": "Comparativos Regulares e Irregulares",
+    "explanation": "Use 'más/menos + adjetivo + que' e 'tan + adjetivo + como'. Formas irregulares: mejor (melhor), peor (pior), mayor, menor.",
+    "formula": "más + adj + que | tan + adj + como | mejor / peor",
+    "sortOrder": 2,
+    "iconEmoji": "⚖️",
+    "examples": [
+      {
+        "sentence": "La nueva arquitectura es más rápida que la anterior.",
+        "translation": "A nova arquitetura é mais rápida que a anterior.",
+        "highlight": "más rápida que",
+        "note": "Comparativo de superioridade.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Este hotel es mejor que el del centro.",
+        "translation": "Este hotel é melhor que o do centro.",
+        "highlight": "mejor",
+        "note": "Nunca use 'más bueno' para qualidade — use 'mejor'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "levelId": 4,
+    "grammarTopic": "Tag Questions",
+    "title": "Perguntas de Confirmação (¿verdad? / ¿no?)",
+    "explanation": "Em espanhol, confirmações ao final da frase são invariáveis: basta adicionar ', ¿verdad?', ', ¿no?' ou ', ¿cierto?'.",
+    "formula": "Afirmación + , + ¿verdad? / ¿no? / ¿cierto?",
+    "sortOrder": 3,
+    "iconEmoji": "💬",
+    "examples": [
+      {
+        "sentence": "El certificado SSL se renueva automáticamente, ¿verdad?",
+        "translation": "O certificado SSL renova automaticamente, não é?",
+        "highlight": "¿verdad?",
+        "note": "Funciona em qualquer tempo verbal.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Ustedes llevan las bebidas, ¿no?",
+        "translation": "Vocês levam as bebidas, né?",
+        "highlight": "¿no?",
+        "note": "Muito natural na conversa cotidiana.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "levelId": 5,
+    "grammarTopic": "Presente de Subjuntivo",
+    "title": "Presente de Subjuntivo (Desejos e Necessidade)",
+    "explanation": "O subjuntivo expressa desejos, dúvidas, conselhos ou necessidades após 'quiero que', 'espero que', 'es importante que'.",
+    "formula": "-ar → e/es/e/emos/en | -er/-ir → a/as/a/amos/an",
+    "sortOrder": 1,
+    "iconEmoji": "✨",
+    "examples": [
+      {
+        "sentence": "Espero que tengas un excelente día.",
+        "translation": "Espero que você tenha um excelente dia.",
+        "highlight": "tengas",
+        "note": "Desejo após 'espero que'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Es importante que reciclemos más en la oficina.",
+        "translation": "É importante que reciclemos mais no escritório.",
+        "highlight": "reciclemos",
+        "note": "Expressão impessoal de importância.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "levelId": 5,
+    "grammarTopic": "Preguntas Indirectas",
+    "title": "Perguntas Indiretas e Polidez",
+    "explanation": "Comece com expressões educadas como '¿Podrías decirme...?', '¿Sabes...?' ou 'Quisiera saber...'. Mantenha o acento no interrogativo interno.",
+    "formula": "¿Podrías decirme + dónde/qué/cuándo + verbo?",
+    "sortOrder": 2,
+    "iconEmoji": "🤝",
+    "examples": [
+      {
+        "sentence": "¿Podrías decirme dónde está el enlace?",
+        "translation": "Você poderia me dizer onde está o link?",
+        "highlight": "dónde",
+        "note": "Interrogativo mantém acento mesmo em pergunta indireta.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "¿Sabes cuándo empieza la reunión?",
+        "translation": "Você sabe quando começa a reunião?",
+        "highlight": "cuándo",
+        "note": "Tom educado e profissional.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "levelId": 5,
+    "grammarTopic": "Voz Pasiva con Se",
+    "title": "Pasiva Refleja com 'Se'",
+    "explanation": "No espanhol cotidiano e técnico, a voz passiva com 'se' (pasiva refleja) é muito mais comum do que 'ser + participio'. O verbo concorda com o sujeito.",
+    "formula": "Se + verbo (3ª sing/pl) + sustantivo",
+    "sortOrder": 3,
+    "iconEmoji": "🔄",
+    "examples": [
+      {
+        "sentence": "La documentación se genera automáticamente.",
+        "translation": "A documentação é gerada automaticamente.",
+        "highlight": "se genera",
+        "note": "Sujeito singular → verbo no singular.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Se buscan ingenieros con experiencia.",
+        "translation": "Procuram-se engenheiros com experiência.",
+        "highlight": "Se buscan",
+        "note": "Sujeito plural → verbo no plural.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "levelId": 6,
+    "grammarTopic": "Imperfecto de Subjuntivo",
+    "title": "Condicionais Hipotéticas (Si + Imp. Subjuntivo)",
+    "explanation": "Para situações hipotéticas ou improváveis no presente/futuro, use 'Si + imperfecto de subjuntivo (-ra/-se)' + 'condicional simple (-ía)'.",
+    "formula": "Si + verbo (-ra / -se), + verbo (-ía)",
+    "sortOrder": 1,
+    "iconEmoji": "🎯",
+    "examples": [
+      {
+        "sentence": "Si tuviéramos más tiempo, mejoraríamos la latencia.",
+        "translation": "Se tivéssemos mais tempo, melhoraríamos a latência.",
+        "highlight": "tuviéramos",
+        "note": "Hipótese irreal no presente.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Si pudiera elegir, usaría replicación asíncrona.",
+        "translation": "Se pudesse escolher, usaria replicação assíncrona.",
+        "highlight": "pudiera",
+        "note": "Muito usado em discussões de arquitetura.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "levelId": 6,
+    "grammarTopic": "Conectores Avanzados",
+    "title": "Conectores de Contraste e Concessão",
+    "explanation": "Em discursos formais e liderança técnica, use conectores como 'aunque' (embora), 'a pesar de que' (apesar de) e 'sin embargo' (no entanto).",
+    "formula": "Aunque + indicativo (fato) / subjuntivo (hipótese)",
+    "sortOrder": 2,
+    "iconEmoji": "🔗",
+    "examples": [
+      {
+        "sentence": "Aunque la migración fue compleja, el equipo cumplió el plazo.",
+        "translation": "Embora a migração tenha sido complexa, a equipe cumpriu o prazo.",
+        "highlight": "Aunque",
+        "note": "Com fato real passado, usa indicativo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "El sistema escaló bien; sin embargo, aumentó el costo.",
+        "translation": "O sistema escalou bem; no entanto, aumentou o custo.",
+        "highlight": "sin embargo",
+        "note": "Excelente conector para relatórios técnicos.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "levelId": 6,
+    "grammarTopic": "Modismos Latinos",
+    "title": "Expressões Idiomáticas no Trabalho e Cotidiano",
+    "explanation": "Expressões idiomáticas enriquecem a fluência em reuniões e conversas informais em espanhol.",
+    "formula": "ser pan comido | tomar el pelo | ponerse las pilas",
+    "sortOrder": 3,
+    "iconEmoji": "🌎",
+    "examples": [
+      {
+        "sentence": "Actualizar este módulo será pan comido.",
+        "translation": "Atualizar este módulo será moleza.",
+        "highlight": "pan comido",
+        "note": "Equivale a 'moleza' ou 'piece of cake'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Tenemos que ponernos las pilas antes del lanzamiento.",
+        "translation": "Temos que focar/dar o gás antes do lançamento.",
+        "highlight": "ponernos las pilas",
+        "note": "Expressão muito comum em toda a América Latina e Espanha.",
+        "isCorrect": true
+      }
+    ]
+  }
+]

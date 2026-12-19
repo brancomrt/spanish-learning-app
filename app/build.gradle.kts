@@ -15,8 +15,8 @@ android {
         applicationId = "com.spanishlearning.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.1.2"
+        versionCode = 59
+        versionName = "1.42.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -45,7 +45,7 @@ android {
         val variant = this
         variant.outputs.all {
             val output = this as com.android.build.gradle.internal.api.BaseVariantOutputImpl
-            output.outputFileName = "spanish-learning-app.apk"
+            output.outputFileName = "spanish-learning-app-v${variant.versionName}.apk"
         }
     }
 
@@ -75,6 +75,7 @@ android {
         unitTests.all {
             it.useJUnitPlatform()
         }
+        unitTests.isReturnDefaultValues = true
     }
 }
 
@@ -112,6 +113,12 @@ dependencies {
 
     // Coil (image loading)
     implementation(libs.coil.compose)
+
+    // Lottie (animations)
+    implementation(libs.lottie.compose)
+
+    // Splash Screen API
+    implementation(libs.androidx.splashscreen)
 
     // Kotlinx Serialization (for JSON asset parsing)
     implementation(libs.kotlinx.serialization.json)

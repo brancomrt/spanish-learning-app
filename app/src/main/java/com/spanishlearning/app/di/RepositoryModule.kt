@@ -1,12 +1,30 @@
 package com.spanishlearning.app.di
 
+import com.spanishlearning.app.data.repository.AudioCacheRepositoryImpl
 import com.spanishlearning.app.data.repository.ContentRepositoryImpl
+import com.spanishlearning.app.data.repository.ConversationChainRepositoryImpl
+import com.spanishlearning.app.data.repository.DailyChallengeRepositoryImpl
+import com.spanishlearning.app.data.repository.DictationRepositoryImpl
+import com.spanishlearning.app.data.repository.FlashcardRepositoryImpl
+import com.spanishlearning.app.data.repository.GrammarRepositoryImpl
 import com.spanishlearning.app.data.repository.ProgressRepositoryImpl
+import com.spanishlearning.app.data.repository.PronunciationRepositoryImpl
+import com.spanishlearning.app.data.repository.SpeechRecognitionRepositoryImpl
 import com.spanishlearning.app.data.repository.SrsRepositoryImpl
+import com.spanishlearning.app.data.repository.TtsRepositoryImpl
 import com.spanishlearning.app.domain.gamification.StreakCalculator
 import com.spanishlearning.app.domain.repository.ContentRepository
+import com.spanishlearning.app.domain.repository.ConversationChainRepository
+import com.spanishlearning.app.domain.repository.DailyChallengeRepository
+import com.spanishlearning.app.domain.repository.DictationRepository
+import com.spanishlearning.app.domain.repository.FlashcardRepository
+import com.spanishlearning.app.domain.repository.GrammarRepository
 import com.spanishlearning.app.domain.repository.ProgressRepository
+import com.spanishlearning.app.domain.repository.PronunciationRepository
+import com.spanishlearning.app.domain.repository.SpeechRecognitionRepository
 import com.spanishlearning.app.domain.repository.SrsRepository
+import com.spanishlearning.app.domain.repository.AudioCacheRepository
+import com.spanishlearning.app.domain.repository.TtsRepository
 import com.spanishlearning.app.domain.validation.GrammarParser
 import com.spanishlearning.app.domain.validation.QuestionValidationEngine
 import com.spanishlearning.app.domain.validation.QuestionValidationEngineImpl
@@ -58,6 +76,74 @@ abstract class RepositoryModule {
     @Binds
     @Singleton
     abstract fun bindSrsRepository(impl: SrsRepositoryImpl): SrsRepository
+
+    /**
+     * Vincula [DailyChallengeRepositoryImpl] à interface [DailyChallengeRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindDailyChallengeRepository(impl: DailyChallengeRepositoryImpl): DailyChallengeRepository
+
+    /**
+     * Vincula [ConversationChainRepositoryImpl] à interface [ConversationChainRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindConversationChainRepository(impl: ConversationChainRepositoryImpl): ConversationChainRepository
+
+    // ═══════════════════════════════════════════════════════════════════════
+    // v1.28.0 Repositories
+    // ═══════════════════════════════════════════════════════════════════════
+
+    /**
+     * Vincula [FlashcardRepositoryImpl] à interface [FlashcardRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindFlashcardRepository(impl: FlashcardRepositoryImpl): FlashcardRepository
+
+    /**
+     * Vincula [DictationRepositoryImpl] à interface [DictationRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindDictationRepository(impl: DictationRepositoryImpl): DictationRepository
+
+    /**
+     * Vincula [GrammarRepositoryImpl] à interface [GrammarRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindGrammarRepository(impl: GrammarRepositoryImpl): GrammarRepository
+
+    /**
+     * Vincula [PronunciationRepositoryImpl] à interface [PronunciationRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindPronunciationRepository(impl: PronunciationRepositoryImpl): PronunciationRepository
+
+    /**
+     * Vincula [SpeechRecognitionRepositoryImpl] à interface [SpeechRecognitionRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindSpeechRecognitionRepository(impl: SpeechRecognitionRepositoryImpl): SpeechRecognitionRepository
+
+    /**
+     * Vincula [TtsRepositoryImpl] à interface [TtsRepository].
+     */
+    @Binds
+    @Singleton
+    abstract fun bindTtsRepository(impl: TtsRepositoryImpl): TtsRepository
+
+    /**
+     * Vincula [AudioCacheRepositoryImpl] à interface [AudioCacheRepository].
+     * Gerencia cache de áudios de pronúncia nativa.
+     */
+    @Binds
+    @Singleton
+    abstract fun bindAudioCacheRepository(impl: AudioCacheRepositoryImpl): AudioCacheRepository
 
     companion object {
 

@@ -2296,5 +2296,52 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 306,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Este hotel es mejor que el del centro.",
+    "context_text": null,
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparativos irregulares",
+    "difficulty_score": 5,
+    "xp_reward": 25,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 30601,
+        "question_text": "¿Cuál hotel es mejor?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 30602,
+        "question_text": "¿Cuál de los dos hoteles prefieres?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 30601,
+        "hint_order": 1,
+        "hint_text": "Use o comparativo irregular 'mejor'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 30602,
+        "hint_order": 2,
+        "hint_text": "Use '¿Cuál hotel es mejor?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 30603,
+        "hint_order": 3,
+        "hint_text": "¿Cuál hotel es mejor?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

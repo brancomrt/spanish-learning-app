@@ -799,6 +799,22 @@
       "level_id": 4,
       "category_id": 24,
       "image_url": "local:vocab_people.xml"
+    },
+    {
+      "word": "mejor",
+      "definition": "melhor",
+      "example_sentence": "Esta solución es mejor que la anterior.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
+    },
+    {
+      "word": "peor",
+      "definition": "pior",
+      "example_sentence": "El tráfico hoy estuvo peor que ayer.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": null
     }
   ]
 }

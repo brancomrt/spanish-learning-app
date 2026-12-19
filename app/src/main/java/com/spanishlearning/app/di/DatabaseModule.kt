@@ -6,12 +6,19 @@ import com.spanishlearning.app.data.database.SpanishLearningDatabase
 import com.spanishlearning.app.data.database.dao.AcceptedAnswerDao
 import com.spanishlearning.app.data.database.dao.AchievementDao
 import com.spanishlearning.app.data.database.dao.CategoryDao
+import com.spanishlearning.app.data.database.dao.ConversationChainDao
+import com.spanishlearning.app.data.database.dao.DailyChallengeDao
+import com.spanishlearning.app.data.database.dao.DictationDao
 import com.spanishlearning.app.data.database.dao.ExerciseDao
+import com.spanishlearning.app.data.database.dao.FlashcardDao
+import com.spanishlearning.app.data.database.dao.GrammarLessonDao
 import com.spanishlearning.app.data.database.dao.HintDao
 import com.spanishlearning.app.data.database.dao.LevelDao
 import com.spanishlearning.app.data.database.dao.ProgressDao
+import com.spanishlearning.app.data.database.dao.PronunciationDao
 import com.spanishlearning.app.data.database.dao.SrsDao
 import com.spanishlearning.app.data.database.dao.StreakDao
+import com.spanishlearning.app.data.database.dao.SyncDao
 import com.spanishlearning.app.data.database.dao.UserProfileDao
 import com.spanishlearning.app.data.database.dao.VocabularyDao
 import dagger.Module
@@ -54,7 +61,15 @@ object DatabaseModule {
             SpanishLearningDatabase::class.java,
             SpanishLearningDatabase.DATABASE_NAME
         )
-            .addMigrations(SpanishLearningDatabase.MIGRATION_1_2, SpanishLearningDatabase.MIGRATION_2_3, SpanishLearningDatabase.MIGRATION_3_4)
+            .addMigrations(
+                SpanishLearningDatabase.MIGRATION_1_2,
+                SpanishLearningDatabase.MIGRATION_2_3,
+                SpanishLearningDatabase.MIGRATION_3_4,
+                SpanishLearningDatabase.MIGRATION_4_5,
+                SpanishLearningDatabase.MIGRATION_5_6,
+                SpanishLearningDatabase.MIGRATION_6_7,
+                SpanishLearningDatabase.MIGRATION_7_8
+            )
             .fallbackToDestructiveMigration()
             .build()
     }
@@ -94,4 +109,43 @@ object DatabaseModule {
     /** Provê [VocabularyDao] para operações com vocabulary cards. Requisito 16.9. */
     @Provides
     fun provideVocabularyDao(db: SpanishLearningDatabase): VocabularyDao = db.vocabularyDao()
+
+    /** Provê [DailyChallengeDao] para desafios diários. */
+    @Provides
+    fun provideDailyChallengeDao(db: SpanishLearningDatabase): DailyChallengeDao =
+        db.dailyChallengeDao()
+
+    /** Provê [ConversationChainDao] para conversation chains. */
+    @Provides
+    fun provideConversationChainDao(db: SpanishLearningDatabase): ConversationChainDao =
+        db.conversationChainDao()
+
+    // ═══════════════════════════════════════════════════════════════════════
+    // v1.28.0 DAOs
+    // ═══════════════════════════════════════════════════════════════════════
+
+    /** Provê [FlashcardDao] para flashcards de vocabulário. */
+    @Provides
+    fun provideFlashcardDao(db: SpanishLearningDatabase): FlashcardDao =
+        db.flashcardDao()
+
+    /** Provê [DictationDao] para exercícios de ditado. */
+    @Provides
+    fun provideDictationDao(db: SpanishLearningDatabase): DictationDao =
+        db.dictationDao()
+
+    /** Provê [GrammarLessonDao] para lições de gramática. */
+    @Provides
+    fun provideGrammarLessonDao(db: SpanishLearningDatabase): GrammarLessonDao =
+        db.grammarLessonDao()
+
+    /** Provê [PronunciationDao] para avaliação de pronúncia. */
+    @Provides
+    fun providePronunciationDao(db: SpanishLearningDatabase): PronunciationDao =
+        db.pronunciationDao()
+
+    /** Provê [SyncDao] para sincronização com a nuvem. */
+    @Provides
+    fun provideSyncDao(db: SpanishLearningDatabase): SyncDao =
+        db.syncDao()
 }

@@ -1,0 +1,237 @@
+[
+  {
+    "id": 1,
+    "stage": 1,
+    "title": "En la clase",
+    "text": "Esto es un bolígrafo. Es azul. El bolígrafo está encima de la mesa.",
+    "segments": [
+      "Esto es un bolígrafo.",
+      "Es azul.",
+      "El bolígrafo está encima de la mesa."
+    ],
+    "translation": "Isto é uma caneta. É azul. A caneta está em cima da mesa.",
+    "wordCount": 14,
+    "grammarFocus": "Ser vs Estar, Artículos"
+  },
+  {
+    "id": 2,
+    "stage": 1,
+    "title": "Presentación",
+    "text": "Me llamo Ana y vivo en Bogotá. Hablo español todos los días con mis amigos.",
+    "segments": [
+      "Me llamo Ana y vivo en Bogotá.",
+      "Hablo español todos los días con mis amigos."
+    ],
+    "translation": "Chamo-me Ana e moro em Bogotá. Falo espanhol todos os dias com meus amigos.",
+    "wordCount": 15,
+    "grammarFocus": "Presente simple, Llamarse"
+  },
+  {
+    "id": 3,
+    "stage": 2,
+    "title": "Por la mañana",
+    "text": "Me levanto a las siete cada día. Primero tomo café y después leo las noticias.",
+    "segments": [
+      "Me levanto a las siete cada día.",
+      "Primero tomo café y después leo las noticias."
+    ],
+    "translation": "Levanto-me às sete todos os dias. Primeiro tomo café e depois leio as notícias.",
+    "wordCount": 16,
+    "grammarFocus": "Rutina diaria, Reflexivos"
+  },
+  {
+    "id": 4,
+    "stage": 2,
+    "title": "En la oficina",
+    "text": "Trabajo desde casa los lunes. Mi computadora está sobre el escritorio junto a la ventana.",
+    "segments": [
+      "Trabajo desde casa los lunes.",
+      "Mi computadora está sobre el escritorio junto a la ventana."
+    ],
+    "translation": "Trabalho de casa às segundas. Meu computador está sobre a mesa perto da janela.",
+    "wordCount": 16,
+    "grammarFocus": "Presente, Preposiciones de lugar"
+  },
+  {
+    "id": 5,
+    "stage": 3,
+    "title": "Un viaje en tren",
+    "text": "Ayer viajé a Madrid en tren. La estación estaba llena, pero el viaje fue muy cómodo.",
+    "segments": [
+      "Ayer viajé a Madrid en tren.",
+      "La estación estaba llena, pero el viaje fue muy cómodo."
+    ],
+    "translation": "Ontem viajei para Madri de trem. A estação estava cheia, mas a viagem foi muito confortável.",
+    "wordCount": 16,
+    "grammarFocus": "Indefinido vs Imperfecto"
+  },
+  {
+    "id": 6,
+    "stage": 3,
+    "title": "El mercado local",
+    "text": "Fui al mercado por la tarde. Compré frutas frescas, pan y un poco de queso.",
+    "segments": [
+      "Fui al mercado por la tarde.",
+      "Compré frutas frescas, pan y un poco de queso."
+    ],
+    "translation": "Fui ao mercado à tarde. Comprei frutas frescas, pão e um pouco de queijo.",
+    "wordCount": 16,
+    "grammarFocus": "Pretérito indefinido, Al"
+  },
+  {
+    "id": 7,
+    "stage": 4,
+    "title": "Soporte técnico",
+    "text": "El servidor no respondía esta mañana. Reiniciamos el servicio y la red volvió a funcionar.",
+    "segments": [
+      "El servidor no respondía esta mañana.",
+      "Reiniciamos el servicio y la red volvió a funcionar."
+    ],
+    "translation": "O servidor não respondia esta manhã. Reiniciamos o serviço e a rede voltou a funcionar.",
+    "wordCount": 15,
+    "grammarFocus": "Imperfecto e Indefinido"
+  },
+  {
+    "id": 8,
+    "stage": 4,
+    "title": "Trabajo en equipo",
+    "text": "Nuestro equipo despliega actualizaciones cada semana. La documentación clara ayuda a todos.",
+    "segments": [
+      "Nuestro equipo despliega actualizaciones cada semana.",
+      "La documentación clara ayuda a todos."
+    ],
+    "translation": "Nossa equipe implanta atualizações toda semana. A documentação clara ajuda a todos.",
+    "wordCount": 13,
+    "grammarFocus": "Posesivos, Presente"
+  },
+  {
+    "id": 9,
+    "stage": 5,
+    "title": "Por y para",
+    "text": "Estudio español todos los días para comunicarme mejor con colegas de América Latina.",
+    "segments": [
+      "Estudio español todos los días",
+      "para comunicarme mejor con colegas de América Latina."
+    ],
+    "translation": "Estudo espanhol todos os dias para me comunicar melhor com colegas da América Latina.",
+    "wordCount": 14,
+    "grammarFocus": "Para + infinitivo"
+  },
+  {
+    "id": 10,
+    "stage": 5,
+    "title": "Base de datos",
+    "text": "Optimizamos las consultas más lentas. Ahora la aplicación responde en menos de cien milisegundos.",
+    "segments": [
+      "Optimizamos las consultas más lentas.",
+      "Ahora la aplicación responde en menos de cien milisegundos."
+    ],
+    "translation": "Otimizamos as consultas mais lentas. Agora o aplicativo responde em menos de cem milissegundos.",
+    "wordCount": 15,
+    "grammarFocus": "Comparativos, Números"
+  },
+  {
+    "id": 11,
+    "stage": 6,
+    "title": "Seguridad digital",
+    "text": "Todas las contraseñas deben guardarse cifradas. La auditoría de seguridad terminó el viernes pasado.",
+    "segments": [
+      "Todas las contraseñas deben guardarse cifradas.",
+      "La auditoría de seguridad terminó el viernes pasado."
+    ],
+    "translation": "Todas as senhas devem ser guardadas criptografadas. A auditoria de segurança terminou na sexta passada.",
+    "wordCount": 14,
+    "grammarFocus": "Modales, Pasiva refleja"
+  },
+  {
+    "id": 12,
+    "stage": 6,
+    "title": "Planes futuros",
+    "text": "Espero que tengamos tiempo para revisar el proyecto antes de la reunión del viernes.",
+    "segments": [
+      "Espero que tengamos tiempo para revisar el proyecto",
+      "antes de la reunión del viernes."
+    ],
+    "translation": "Espero que tenhamos tempo para revisar o projeto antes da reunião de sexta-feira.",
+    "wordCount": 15,
+    "grammarFocus": "Presente de subjuntivo"
+  },
+  {
+    "id": 13,
+    "stage": 7,
+    "title": "Arquitectura en la nube",
+    "text": "Cuando el tráfico crece, los servidores escalan de forma automática sin interrumpir a los usuarios.",
+    "segments": [
+      "Cuando el tráfico crece,",
+      "los servidores escalan de forma automática sin interrumpir a los usuarios."
+    ],
+    "translation": "Quando o tráfego cresce, os servidores escalam automaticamente sem interromper os usuários.",
+    "wordCount": 15,
+    "grammarFocus": "Oraciones temporales"
+  },
+  {
+    "id": 14,
+    "stage": 8,
+    "title": "Cultura y cine",
+    "text": "Aunque la película duró casi tres horas, mantuvo nuestra atención desde la primera escena.",
+    "segments": [
+      "Aunque la película duró casi tres horas,",
+      "mantuvo nuestra atención desde la primera escena."
+    ],
+    "translation": "Embora o filme tenha durado quase três horas, manteve nossa atenção desde a primeira cena.",
+    "wordCount": 15,
+    "grammarFocus": "Concesivas (aunque)"
+  },
+  {
+    "id": 15,
+    "stage": 9,
+    "title": "Confiabilidad SRE",
+    "text": "Si tuviéramos alertas más precisas, detectaríamos cualquier anomalía antes de que afecte a los clientes.",
+    "segments": [
+      "Si tuviéramos alertas más precisas,",
+      "detectaríamos cualquier anomalía antes de que afecte a los clientes."
+    ],
+    "translation": "Se tivéssemos alertas mais precisos, detectaríamos qualquer anomalia antes que afetasse os clientes.",
+    "wordCount": 15,
+    "grammarFocus": "Imperfecto de subjuntivo + Condicional"
+  },
+  {
+    "id": 16,
+    "stage": 10,
+    "title": "Liderazgo técnico",
+    "text": "Un buen líder escucha las propuestas del equipo y facilita decisiones claras bajo presión.",
+    "segments": [
+      "Un buen líder escucha las propuestas del equipo",
+      "y facilita decisiones claras bajo presión."
+    ],
+    "translation": "Um bom líder ouve as propostas da equipe e facilita decisões claras sob pressão.",
+    "wordCount": 15,
+    "grammarFocus": "Vocabulario de liderazgo"
+  },
+  {
+    "id": 17,
+    "stage": 11,
+    "title": "Diseño de sistemas",
+    "text": "La replicación asíncrona reduce la latencia de escritura, aunque exige estrategias cuidadosas contra conflictos.",
+    "segments": [
+      "La replicación asíncrona reduce la latencia de escritura,",
+      "aunque exige estrategias cuidadosas contra conflictos."
+    ],
+    "translation": "A replicação assíncrona reduz a latência de escrita, embora exija estratégias cuidadosas contra conflitos.",
+    "wordCount": 14,
+    "grammarFocus": "Conectores técnicos"
+  },
+  {
+    "id": 18,
+    "stage": 12,
+    "title": "Maestría comunicativa",
+    "text": "Pese a la complejidad del sistema distribuido, logramos explicar la solución con absoluta claridad.",
+    "segments": [
+      "Pese a la complejidad del sistema distribuido,",
+      "logramos explicar la solución con absoluta claridad."
+    ],
+    "translation": "Apesar da complexidade do sistema distribuído, conseguimos explicar a solução com absoluta clareza.",
+    "wordCount": 14,
+    "grammarFocus": "Registro formal avanzado"
+  }
+]

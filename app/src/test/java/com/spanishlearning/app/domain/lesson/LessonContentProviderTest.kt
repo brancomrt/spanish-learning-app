@@ -151,63 +151,63 @@ class LessonContentProviderTest {
     fun `WH_WHAT lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHAT)!!
         assertEquals(QuestionType.WH_WHAT, content.questionType)
-        assertTrue(content.examples.any { it.contains("What", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Qué", ignoreCase = true) })
     }
 
     @Test
     fun `WH_WHERE lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHERE)!!
         assertEquals(QuestionType.WH_WHERE, content.questionType)
-        assertTrue(content.examples.any { it.contains("Where", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Dónde", ignoreCase = true) })
     }
 
     @Test
     fun `WH_WHEN lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHEN)!!
         assertEquals(QuestionType.WH_WHEN, content.questionType)
-        assertTrue(content.examples.any { it.contains("When", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Cuándo", ignoreCase = true) })
     }
 
     @Test
     fun `WH_WHO lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHO)!!
         assertEquals(QuestionType.WH_WHO, content.questionType)
-        assertTrue(content.examples.any { it.contains("Who", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Quién", ignoreCase = true) })
     }
 
     @Test
     fun `WH_WHY lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHY)!!
         assertEquals(QuestionType.WH_WHY, content.questionType)
-        assertTrue(content.examples.any { it.contains("Why", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Por qué", ignoreCase = true) })
     }
 
     @Test
     fun `WH_HOW lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_HOW)!!
         assertEquals(QuestionType.WH_HOW, content.questionType)
-        assertTrue(content.examples.any { it.contains("How", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Cómo", ignoreCase = true) })
     }
 
     @Test
     fun `WH_HOW_MUCH lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_HOW_MUCH)!!
         assertEquals(QuestionType.WH_HOW_MUCH, content.questionType)
-        assertTrue(content.examples.any { it.contains("How much", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Cuánto", ignoreCase = true) })
     }
 
     @Test
     fun `WH_HOW_MANY lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_HOW_MANY)!!
         assertEquals(QuestionType.WH_HOW_MANY, content.questionType)
-        assertTrue(content.examples.any { it.contains("How many", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Cuántos", ignoreCase = true) || it.contains("Cuántas", ignoreCase = true) })
     }
 
     @Test
     fun `WH_WHICH lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.WH_WHICH)!!
         assertEquals(QuestionType.WH_WHICH, content.questionType)
-        assertTrue(content.examples.any { it.contains("Which", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains("Cuál", ignoreCase = true) || it.contains("Cuáles", ignoreCase = true) })
     }
 
     @Test
@@ -221,7 +221,6 @@ class LessonContentProviderTest {
     fun `TAG lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.TAG)!!
         assertEquals(QuestionType.TAG, content.questionType)
-        // tag questions have a comma separating the statement from the tag
         assertTrue(content.examples.any { it.contains(",") })
     }
 
@@ -236,7 +235,6 @@ class LessonContentProviderTest {
     fun `CHOICE lesson content is correct`() {
         val content = LessonContentProvider.forQuestionType(QuestionType.CHOICE)!!
         assertEquals(QuestionType.CHOICE, content.questionType)
-        // choice questions contain "or"
-        assertTrue(content.examples.any { it.contains(" or ", ignoreCase = true) })
+        assertTrue(content.examples.any { it.contains(" o ", ignoreCase = true) })
     }
 }

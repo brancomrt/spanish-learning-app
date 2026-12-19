@@ -2308,5 +2308,99 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 106,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Estoy abriendo la ventana porque hace calor.",
+    "context_text": null,
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "estar + gerundio",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 10601,
+        "question_text": "¿Qué estás haciendo?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 10602,
+        "question_text": "¿Qué haces con la ventana?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 10601,
+        "hint_order": 1,
+        "hint_text": "Pergunte o que a pessoa está fazendo agora.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10602,
+        "hint_order": 2,
+        "hint_text": "Use '¿Qué estás haciendo?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10603,
+        "hint_order": 3,
+        "hint_text": "¿Qué estás haciendo?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Normalmente desayuno a las siete.",
+    "context_text": null,
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "presente - rutinas",
+    "difficulty_score": 3,
+    "xp_reward": 15,
+    "sort_order": 1,
+    "accepted_answers": [
+      {
+        "id": 10701,
+        "question_text": "¿Cuándo desayunas normalmente?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 10702,
+        "question_text": "¿A qué hora desayunas?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 10701,
+        "hint_order": 1,
+        "hint_text": "Pergunte sobre horário habitual.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 10702,
+        "hint_order": 2,
+        "hint_text": "Use 'Cuándo' + 'desayunas'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 10703,
+        "hint_order": 3,
+        "hint_text": "¿Cuándo desayunas normalmente?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

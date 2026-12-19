@@ -799,6 +799,38 @@
       "level_id": 2,
       "category_id": 20,
       "image_url": "local:vocab_people.xml"
+    },
+    {
+      "word": "abrir",
+      "definition": "abrir",
+      "example_sentence": "¿Puedes abrir la ventana, por favor?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "cerrar",
+      "definition": "fechar",
+      "example_sentence": "Recuerda cerrar la puerta al salir.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "siempre",
+      "definition": "sempre",
+      "example_sentence": "Siempre repaso el vocabulario por la noche.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "ahora",
+      "definition": "agora",
+      "example_sentence": "Estoy practicando español ahora mismo.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
     }
   ]
 }

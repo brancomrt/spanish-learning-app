@@ -799,6 +799,38 @@
       "level_id": 3,
       "category_id": 22,
       "image_url": "local:vocab_travel.xml"
+    },
+    {
+      "word": "mío",
+      "definition": "meu (pronome)",
+      "example_sentence": "Este diccionario de español es mío.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "nuestro",
+      "definition": "nosso",
+      "example_sentence": "Nuestro equipo trabaja de forma remota.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": null
+    },
+    {
+      "word": "hermano",
+      "definition": "irmão",
+      "example_sentence": "Mi hermano mayor vive en Valencia.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
+    },
+    {
+      "word": "abuelo",
+      "definition": "avô",
+      "example_sentence": "Mi abuelo cocina el mejor arroz del mundo.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": null
     }
   ]
 }

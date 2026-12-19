@@ -250,5 +250,68 @@
     "icon": "💬",
     "theme_color_hex": "#FB8C00",
     "sort_order": 5
+  },
+  {
+    "id": 29,
+    "level_id": 1,
+    "name_key": "category_basic_objects",
+    "description_key": "Objetos básicos do dia a dia como bolígrafo, libro, mesa e silla",
+    "icon": "✏️",
+    "theme_color_hex": "#00897B",
+    "sort_order": 4
+  },
+  {
+    "id": 30,
+    "level_id": 1,
+    "name_key": "category_colors_numbers",
+    "description_key": "Cores, números, preços e idade em espanhol",
+    "icon": "🎨",
+    "theme_color_hex": "#8E24AA",
+    "sort_order": 5
+  },
+  {
+    "id": 31,
+    "level_id": 2,
+    "name_key": "category_actions_movements",
+    "description_key": "Ações e movimentos cotidianos com estar + gerúndio e verbos pronominais",
+    "icon": "🏃",
+    "theme_color_hex": "#43A047",
+    "sort_order": 6
+  },
+  {
+    "id": 32,
+    "level_id": 2,
+    "name_key": "category_present_tenses",
+    "description_key": "Diferença entre Presente de Indicativo e Estar + Gerúndio",
+    "icon": "⏱️",
+    "theme_color_hex": "#1E88E5",
+    "sort_order": 7
+  },
+  {
+    "id": 33,
+    "level_id": 3,
+    "name_key": "category_possessives",
+    "description_key": "Adjetivos e pronomes possessivos em espanhol (mi, tu, su, mío, tuyo)",
+    "icon": "🎒",
+    "theme_color_hex": "#FB8C00",
+    "sort_order": 6
+  },
+  {
+    "id": 34,
+    "level_id": 3,
+    "name_key": "category_family_people",
+    "description_key": "Vocabulário de família, parentesco e descrição de pessoas",
+    "icon": "👨‍👩‍👧",
+    "theme_color_hex": "#E53935",
+    "sort_order": 7
+  },
+  {
+    "id": 35,
+    "level_id": 4,
+    "name_key": "category_comparatives",
+    "description_key": "Comparativos e superlativos regulares e irregulares (mejor, peor)",
+    "icon": "⚖️",
+    "theme_color_hex": "#00897B",
+    "sort_order": 6
   }
 ]

@@ -3,6 +3,7 @@ package com.spanishlearning.app.domain.validation
 import com.spanishlearning.app.domain.model.AcceptedAnswer
 import com.spanishlearning.app.domain.model.ErrorType
 import com.spanishlearning.app.domain.model.Exercise
+import com.spanishlearning.app.domain.model.ExerciseMode
 import com.spanishlearning.app.domain.model.Hint
 import com.spanishlearning.app.domain.model.HintType
 import com.spanishlearning.app.domain.model.QuestionType
@@ -29,21 +30,19 @@ class QuestionValidationEngineImplTest {
         engine = QuestionValidationEngineImpl(textNormalizer, grammarParser, semanticMatcher)
     }
 
-    // --- Helper ---
-
     private fun makeExercise(
         questionType: QuestionType = QuestionType.WH_WHAT,
         difficultyScore: Int = 5,
-        answers: List<Pair<String, Float>> = listOf("What is your name?" to 0.85f),
+        answers: List<Pair<String, Float>> = listOf("¿Qué es esto?" to 0.85f),
         hints: List<Hint> = emptyList()
     ): Exercise = Exercise(
         id = 1L,
         levelId = 1,
         categoryId = 1,
-        answerText = "My name is Maria.",
+        answerText = "Esto es un libro.",
         contextText = null,
         questionType = questionType,
-        grammarFocus = "present simple - to be",
+        grammarFocus = "presente - ser",
         difficultyScore = difficultyScore,
         xpReward = 10,
         acceptedAnswers = answers.mapIndexed { idx, (text, threshold) ->
@@ -58,15 +57,10 @@ class QuestionValidationEngineImplTest {
         hints = hints
     )
 
-    // -------------------------------------------------------------------
-    // Requisito 2.3: tipo incorreto → INCORRECT + WRONG_QUESTION_TYPE
-    // -------------------------------------------------------------------
-
     @Test
     fun `validate - wrong question type returns INCORRECT with WRONG_QUESTION_TYPE error`() {
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT)
-        // Submeter uma YES_NO question quando se espera WH_WHAT
-        val result = engine.validate("Do you like coffee?", exercise)
+        val result = engine.validate("¿Te gusta el café?", exercise)
 
         assertEquals(ValidationStatus.INCORRECT, result.status)
         assertEquals(ErrorType.WRONG_QUESTION_TYPE, result.errorType)
@@ -75,17 +69,13 @@ class QuestionValidationEngineImplTest {
         assertTrue(result.corrections.isNotEmpty())
     }
 
-    // -------------------------------------------------------------------
-    // Requisito 2.7: resposta exata (verbatim) → CORRECT
-    // -------------------------------------------------------------------
-
     @Test
     fun `validate - verbatim accepted answer returns CORRECT`() {
         val exercise = makeExercise(
             questionType = QuestionType.WH_WHAT,
-            answers = listOf("What is your name?" to 0.85f)
+            answers = listOf("¿Qué es esto?" to 0.85f)
         )
-        val result = engine.validate("What is your name?", exercise)
+        val result = engine.validate("¿Qué es esto?", exercise)
 
         assertEquals(ValidationStatus.CORRECT, result.status)
         assertNotNull(result.matchedAnswer)
@@ -94,99 +84,80 @@ class QuestionValidationEngineImplTest {
         assertTrue(result.hints.isEmpty())
     }
 
-    // -------------------------------------------------------------------
-    // Requisito 2.9: score sempre em [0, 100]
-    // -------------------------------------------------------------------
+    @Test
+    fun `validate - accepts Spanish question without accent marks or inverted question mark`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_WHERE,
+            answers = listOf("¿Dónde vives?" to 0.85f)
+        )
+        val result = engine.validate("Donde vives?", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
 
     @Test
     fun `validate - score is always between 0 and 100 for any input`() {
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT)
 
         listOf(
-            "What is your name?",
-            "Do you like coffee?",     // wrong type
-            "What",                    // incomplete
-            "",                        // empty
-            "What is your name today and tomorrow forever ever" // extra words
+            "¿Qué es esto?",
+            "¿Te gusta el café?",
+            "Qué",
+            "",
+            "¿Qué es esto hoy y mañana por siempre jamás?"
         ).forEach { input ->
             val result = engine.validate(input, exercise)
-            assertTrue("Score ${result.score} out of range for input: \"$input\"",
-                result.score in 0..100)
+            assertTrue(
+                "Score ${result.score} out of range for input: \"$input\"",
+                result.score in 0..100
+            )
         }
     }
 
-    // -------------------------------------------------------------------
-    // Requisito 2.8: score entre 80-100% do threshold → TOO_CLOSE
-    // -------------------------------------------------------------------
-
     @Test
     fun `validate - near-match returns TOO_CLOSE`() {
-        // Use a high threshold to make a partial match hit the TOO_CLOSE zone
         val exercise = makeExercise(
             questionType = QuestionType.WH_WHAT,
-            answers = listOf("What is your name?" to 1.0f)  // threshold = 1.0 forces TOO_CLOSE for near matches
+            answers = listOf("¿Qué es esto?" to 1.0f)
         )
-        // "What is your name today" is similar but not identical
-        val result = engine.validate("What is your name today", exercise)
+        val result = engine.validate("¿Qué es esto ahora?", exercise)
 
-        // Should NOT be CORRECT (threshold is 1.0 — requires identical)
-        // Should be either TOO_CLOSE or INCORRECT depending on actual score
         assertTrue(result.status in listOf(ValidationStatus.TOO_CLOSE, ValidationStatus.INCORRECT))
         assertTrue(result.score in 0..100)
     }
-
-    // -------------------------------------------------------------------
-    // Requisito 2.6: low semantic match → INCORRECT
-    // -------------------------------------------------------------------
 
     @Test
     fun `validate - completely unrelated answer returns INCORRECT`() {
         val exercise = makeExercise(
             questionType = QuestionType.WH_WHAT,
-            answers = listOf("What is your name?" to 0.85f)
+            answers = listOf("¿Qué es esto?" to 0.85f)
         )
-        val result = engine.validate("What happened yesterday", exercise)
+        val result = engine.validate("¿Qué pasó ayer en la ciudad?", exercise)
 
-        // Semantically unrelated — should score low
         assertTrue(result.status in listOf(ValidationStatus.INCORRECT, ValidationStatus.TOO_CLOSE))
         assertTrue(result.score in 0..100)
     }
 
-    // -------------------------------------------------------------------
-    // Requisito 2.4: wrong structure → not CORRECT (structureResult fails)
-    // -------------------------------------------------------------------
-
     @Test
-    fun `validate - YES_NO without aux verb returns INCORRECT`() {
+    fun `validate - single word YES_NO returns not CORRECT`() {
         val exercise = makeExercise(
             questionType = QuestionType.YES_NO,
-            answers = listOf("Do you like coffee?" to 0.85f)
+            answers = listOf("¿Te gusta el café?" to 0.85f)
         )
-        // "you like coffee" is a YES_NO type but missing the aux verb at start
-        val result = engine.validate("you like coffee", exercise)
+        val result = engine.validate("café", exercise)
 
-        // Either INCORRECT (type mismatch — "you" isn't an aux) or NOT CORRECT due to structure
         assertTrue(result.status != ValidationStatus.CORRECT)
         assertTrue(result.score in 0..100)
     }
 
-    // -------------------------------------------------------------------
-    // Requisito 2.10: INCORRECT returns corrections
-    // -------------------------------------------------------------------
-
     @Test
     fun `validate - INCORRECT result includes corrections`() {
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT)
-        // Submit a YES/NO when WH_WHAT is expected
-        val result = engine.validate("Is she here?", exercise)
+        val result = engine.validate("¿Está ella aquí?", exercise)
 
         assertEquals(ValidationStatus.INCORRECT, result.status)
         assertTrue(result.corrections.isNotEmpty())
     }
-
-    // -------------------------------------------------------------------
-    // generateHints
-    // -------------------------------------------------------------------
 
     @Test
     fun `generateHints - returns hints sorted by hintOrder`() {
@@ -196,10 +167,8 @@ class QuestionValidationEngineImplTest {
             Hint(3L, 1L, 3, "Hint 3", HintType.ANSWER)
         )
         val exercise = makeExercise(hints = hints)
+        val result = engine.generateHints("¿Qué es esto?", exercise)
 
-        val result = engine.generateHints("What is your name?", exercise)
-
-        // Result should be sorted by hintOrder
         val orders = result.map { it.hintOrder }
         assertEquals(orders.sorted(), orders)
     }
@@ -212,9 +181,7 @@ class QuestionValidationEngineImplTest {
             Hint(3L, 1L, 3, "Third hint", HintType.ANSWER)
         )
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT, hints = hints)
-
-        // Submit wrong type (YES_NO)
-        val result = engine.generateHints("Do you like it?", exercise)
+        val result = engine.generateHints("¿Te gusta?", exercise)
 
         assertEquals(1, result.size)
     }
@@ -222,27 +189,22 @@ class QuestionValidationEngineImplTest {
     @Test
     fun `generateHints - returns empty list when exercise has no hints`() {
         val exercise = makeExercise(hints = emptyList())
-
-        val result = engine.generateHints("What is your name?", exercise)
+        val result = engine.generateHints("¿Qué es esto?", exercise)
 
         assertTrue(result.isEmpty())
     }
 
-    // -------------------------------------------------------------------
-    // scoreAnswer
-    // -------------------------------------------------------------------
-
     @Test
     fun `scoreAnswer - returns 0 for wrong question type`() {
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT)
-        val score = engine.scoreAnswer("Do you like it?", exercise)
+        val score = engine.scoreAnswer("¿Te gusta?", exercise)
         assertEquals(0, score)
     }
 
     @Test
     fun `scoreAnswer - returns value in range 0 to 100`() {
         val exercise = makeExercise(questionType = QuestionType.WH_WHAT)
-        val score = engine.scoreAnswer("What is your name?", exercise)
+        val score = engine.scoreAnswer("¿Qué es esto?", exercise)
         assertTrue(score in 0..100)
     }
 
@@ -250,17 +212,88 @@ class QuestionValidationEngineImplTest {
     fun `scoreAnswer - verbatim answer scores higher than unrelated answer`() {
         val exercise = makeExercise(
             questionType = QuestionType.WH_WHAT,
-            answers = listOf("What is your name?" to 0.85f)
+            answers = listOf("¿Qué es esto?" to 0.85f)
         )
-        val verbatimScore = engine.scoreAnswer("What is your name?", exercise)
-        val unrelatedScore = engine.scoreAnswer("What is the capital city of france", exercise)
+        val verbatimScore = engine.scoreAnswer("¿Qué es esto?", exercise)
+        val unrelatedScore = engine.scoreAnswer("¿Qué capital tiene Francia en Europa?", exercise)
 
         assertTrue(verbatimScore >= unrelatedScore)
     }
 
-    // -------------------------------------------------------------------
-    // Constants
-    // -------------------------------------------------------------------
+    @Test
+    fun `validate - accepts alternative acceptedAnswer with different QuestionType`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_HOW,
+            answers = listOf(
+                "¿Cómo te llamas?" to 0.85f,
+                "¿Cuál es tu nombre?" to 0.80f
+            )
+        )
+        val result = engine.validate("¿Cuál es tu nombre?", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+        assertEquals("¿Cuál es tu nombre?", result.matchedAnswer?.questionText)
+    }
+
+    @Test
+    fun `validate - accepts synonym variation via SemanticMatcher`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_WHICH,
+            answers = listOf("¿Cuál es tu trabajo?" to 0.85f)
+        )
+        val result = engine.validate("¿Cuál es tu profesión?", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
+
+    @Test
+    fun `validate - ANSWER_FROM_QUESTION accepts full-sentence expansion of short answer`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.YES_NO,
+            answers = listOf(
+                "Sí, estoy casado." to 0.90f,
+                "No, no estoy." to 0.90f
+            )
+        ).copy(
+            promptText = "¿Estás casado?",
+            exerciseMode = ExerciseMode.ANSWER_FROM_QUESTION
+        )
+        val result = engine.validate("Sí, estoy casado desde hace dos años.", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
+
+    @Test
+    fun `validate - accepts nosotros or ustedes when answerText uses nosotros`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_WHEN,
+            answers = listOf("¿Cuándo tienen reuniones de equipo?" to 0.85f)
+        ).copy(
+            answerText = "Nosotros tenemos reunión cada martes.",
+            acceptedAnswers = listOf(
+                AcceptedAnswer(1L, 1L, "¿Cuándo tienen reuniones?", true, 0.85f)
+            )
+        )
+        val unifiedExercise = exercise.copy(
+            acceptedAnswers = listOf(
+                AcceptedAnswer(1L, 1L, "¿Cuándo tienen ustedes reuniones?", true, 0.85f)
+            )
+        )
+
+        val result = engine.validate("¿Cuándo tienen nosotros reuniones?", unifiedExercise)
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
+
+    @Test
+    fun `validate - accepts prepositional Wh-questions like De donde and Para que`() {
+        val exercise = makeExercise(
+            questionType = QuestionType.WH_WHERE,
+            answers = listOf("¿De dónde eres?" to 0.85f)
+        )
+        val result = engine.validate("¿De dónde eres?", exercise)
+
+        assertEquals(ValidationStatus.CORRECT, result.status)
+    }
 
     @Test
     fun `constants have expected values`() {

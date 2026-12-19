@@ -1,5 +1,6 @@
 # Gradle
 .gradle/
+.kotlin/
 build/
 **/build/
 
@@ -12,7 +13,6 @@ local.properties
 
 # APK e keystore
 *.apk
-!/spanish-learning-app*.apk
 *.aab
 *.jks
 *.keystore

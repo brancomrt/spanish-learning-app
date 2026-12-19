@@ -1,3 +1,25 @@
 <resources>
-    <string name="app_name">Español Latino</string>
+    <string name="app_name">Spanish Learning</string>
+    
+    <!-- New Categories - Question-Answer Method -->
+    <string name="category_basic_objects">Basic Objects</string>
+    <string name="category_basic_objects_desc">Learn vocabulary for everyday objects like bolígrafo, libro, mesa, and more</string>
+    
+    <string name="category_colors_numbers">Colors &amp; Numbers</string>
+    <string name="category_colors_numbers_desc">Master colors and numbers through quick question-answer practice</string>
+    
+    <string name="category_actions_movements">Actions &amp; Movements</string>
+    <string name="category_actions_movements_desc">Practice verbs like estar de pie, sentarse, abrir, cerrar, and more</string>
+    
+    <string name="category_present_tenses">Present Tenses</string>
+    <string name="category_present_tenses_desc">Learn the difference between Presente de Indicativo and Estar + Gerundio</string>
+    
+    <string name="category_possessives">Possessives</string>
+    <string name="category_possessives_desc">Master possessive adjectives (mi, tu, su) and pronouns (mío, tuyo, suyo)</string>
+    
+    <string name="category_family_people">Family &amp; People</string>
+    <string name="category_family_people_desc">Learn vocabulary for family members and describing people</string>
+    
+    <string name="category_comparatives">Comparatives &amp; Superlatives</string>
+    <string name="category_comparatives_desc">Compare things using mejor, peor, el mejor, and el peor</string>
 </resources>

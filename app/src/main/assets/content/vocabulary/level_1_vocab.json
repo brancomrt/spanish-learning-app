@@ -599,6 +599,54 @@
       "level_id": 1,
       "category_id": 3,
       "image_url": "local:vocab_travel.xml"
+    },
+    {
+      "word": "bolígrafo",
+      "definition": "caneta esferográfica",
+      "example_sentence": "Escribo mis notas con un bolígrafo azul.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "cuaderno",
+      "definition": "caderno",
+      "example_sentence": "Tengo un cuaderno nuevo para español.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "mesa",
+      "definition": "mesa",
+      "example_sentence": "El libro está encima de la mesa.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": null
+    },
+    {
+      "word": "rojo",
+      "definition": "vermelho",
+      "example_sentence": "El coche rojo está estacionado afuera.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "azul",
+      "definition": "azul",
+      "example_sentence": "El cielo está completamente azul hoy.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
+    },
+    {
+      "word": "veinte",
+      "definition": "vinte",
+      "example_sentence": "Hay veinte estudiantes en esta clase.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": null
     }
   ]
 }

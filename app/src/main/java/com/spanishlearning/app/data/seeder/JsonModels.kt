@@ -145,3 +145,58 @@ data class VocabularyJsonModel(
     @SerialName("audio_path") val audioPath: String? = null,
     @SerialName("image_url") val imageUrl: String? = null
 )
+
+// ---------------------------------------------------------------------------
+// Grammar Lesson models (v1.28.0)
+// ---------------------------------------------------------------------------
+
+/**
+ * Modelo JSON para uma lição de gramática.
+ * Corresponde a [com.spanishlearning.app.data.database.entity.GrammarLessonEntity].
+ */
+@Serializable
+data class GrammarLessonJsonModel(
+    val id: Long,
+    val levelId: Int,
+    val grammarTopic: String,
+    val title: String,
+    val explanation: String,
+    val formula: String? = null,
+    val sortOrder: Int = 0,
+    val iconEmoji: String = "📚",
+    val examples: List<GrammarExampleJsonModel> = emptyList()
+)
+
+/**
+ * Modelo JSON para um exemplo de gramática.
+ * Corresponde a [com.spanishlearning.app.data.database.entity.GrammarExampleEntity].
+ */
+@Serializable
+data class GrammarExampleJsonModel(
+    val sentence: String,
+    val translation: String,
+    val highlight: String? = null,
+    val note: String? = null,
+    val isCorrect: Boolean = true,
+    val sortOrder: Int = 0
+)
+
+// ---------------------------------------------------------------------------
+// Dictation models (v1.30.0) - Callan Method Style
+// ---------------------------------------------------------------------------
+
+/**
+ * Modelo JSON para um exercício de ditado no estilo Callan.
+ * Corresponde a [com.spanishlearning.app.data.database.entity.DictationExerciseEntity].
+ */
+@Serializable
+data class DictationExerciseJsonModel(
+    val id: Long,
+    val stage: Int,
+    val title: String,
+    val text: String,
+    val segments: List<String> = emptyList(),
+    val translation: String? = null,
+    val wordCount: Int = 0,
+    val grammarFocus: String? = null
+)
